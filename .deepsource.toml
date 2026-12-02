@@ -15,7 +15,9 @@ exclude_patterns = [
 [[analyzers]]
 name = 'python'
 enabled = true
-dependency_file_paths = ["requirements.txt"]
+# No dependency_file_paths: requirements.txt was removed in the switch to uv
+# (dependencies live in pyproject.toml / uv.lock), and pointing DeepSource at a
+# missing file only produces a "Specified dependency file not found" warning.
 
   [analyzers.meta]
   runtime_version = "3.x.x"
