@@ -49,6 +49,7 @@ import json
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
@@ -102,14 +103,17 @@ class Versions:
 
 
 def _minor_key(version: str) -> tuple[int, ...]:
+    """Return a sort key for a dotted version, e.g. ``"3.10"`` -> ``(3, 10)``."""
     return tuple(int(part) for part in version.split("."))
 
 
 def _minor(version: str) -> str:
+    """Return the ``major.minor`` part of a version, e.g. ``"3.14.2"`` -> ``"3.14"``."""
     return ".".join(version.split(".")[:2])
 
 
 def _parse_date(value: object) -> datetime.date | None:
+    """Return ``value`` as a date if it is an ISO date string, otherwise ``None``."""
     if not isinstance(value, str):
         return None
     try:
@@ -197,6 +201,7 @@ def render_matrix(text: str, versions: Versions) -> str:
 
 
 def _tox_env(version: str) -> str:
+    """Return the tox/pyupgrade suffix for a version, e.g. ``"3.11"`` -> ``"311"``."""
     return version.replace(".", "")
 
 
@@ -260,9 +265,17 @@ def render_doc(text: str, versions: Versions) -> str:
 
 
 def _fetch_json(url: str) -> list[dict[str, Any]]:
+    """Download ``url`` and return its JSON body, which must be a list.
+
+    Only ``https://`` URLs are accepted, so ``urlopen`` can never be pointed at
+    ``file://`` or a custom scheme.
+    """
+    if urllib.parse.urlsplit(url).scheme != "https":
+        raise RuntimeError(f"refusing to fetch non-HTTPS URL: {url}")
     request = urllib.request.Request(url, headers={"User-Agent": "update-python-matrix"})
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
+        # The scheme is checked to be https above.
+        with urllib.request.urlopen(request, timeout=30) as response:  # skipcq: BAN-B310
             data = json.load(response)
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
         raise RuntimeError(f"failed to fetch {url}: {exc}") from exc
@@ -331,6 +344,7 @@ def render_changelog(text: str, bullet: str) -> str:
 
 
 def _cpython_from_matrix(matrix: list[str]) -> list[str]:
+    """Return the CPython entries of a ``matrix.json`` ``python`` list (no PyPy)."""
     return [v for v in matrix if not v.startswith("pypy")]
 
 

@@ -263,3 +263,9 @@ class TestRelease:
         assert "* New\n" in upm.render_changelog(
             upm.CHANGES_PATH.read_text(encoding="utf-8"), "* New\n"
         )
+
+
+@pytest.mark.parametrize("url", ["file:///etc/passwd", "http://example.com/x.json", "ftp://x/y"])
+def test_fetch_json_rejects_non_https(url: str) -> None:
+    with pytest.raises(RuntimeError, match="non-HTTPS"):
+        upm._fetch_json(url)
