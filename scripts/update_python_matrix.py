@@ -371,10 +371,10 @@ def main(argv: list[str] | None = None) -> int:
         PRECOMMIT_PATH: render_precommit,
         **dict.fromkeys(DOC_PATHS, render_doc),
     }
-    old_matrix = json.loads(MATRIX_PATH.read_text())["python"]
+    old_matrix = json.loads(MATRIX_PATH.read_text(encoding="utf-8"))["python"]
     stale = []
     for path, render in renderers.items():
-        current = path.read_text()
+        current = path.read_text(encoding="utf-8")
         try:
             updated = render(current, versions)
         except ValueError as exc:
@@ -383,7 +383,7 @@ def main(argv: list[str] | None = None) -> int:
         if updated != current:
             stale.append(path)
             if not args.check:
-                path.write_text(updated)
+                path.write_text(updated, encoding="utf-8", newline="\n")
 
     if not stale:
         print(f"Python matrix is up to date: {', '.join(versions.matrix())}", file=sys.stderr)
@@ -399,9 +399,13 @@ def main(argv: list[str] | None = None) -> int:
         release_version = ""
         if old_cpython != versions.cpython:
             try:
-                release_version = next_minor_version(VERSION_PATH.read_text())
+                release_version = next_minor_version(VERSION_PATH.read_text(encoding="utf-8"))
                 bullet = changelog_bullet(old_cpython, versions)
-                CHANGES_PATH.write_text(render_changelog(CHANGES_PATH.read_text(), bullet))
+                CHANGES_PATH.write_text(
+                    render_changelog(CHANGES_PATH.read_text(encoding="utf-8"), bullet),
+                    encoding="utf-8",
+                    newline="\n",
+                )
             except ValueError as exc:
                 print(f"update_python_matrix: error: {exc}", file=sys.stderr)
                 return 2
@@ -411,7 +415,7 @@ def main(argv: list[str] | None = None) -> int:
                 f"GitHub release `v{release_version}` is created automatically, which "
                 f"publishes the package to PyPI.\n"
             )
-        args.release_version_file.write_text(release_version)
+        args.release_version_file.write_text(release_version, encoding="utf-8")
     print(summary, end="")
     return 0
 

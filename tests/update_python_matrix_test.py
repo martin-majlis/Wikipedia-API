@@ -207,12 +207,12 @@ class TestRender:
 
     def test_repo_files_render(self) -> None:
         # The real files must contain the sections the script rewrites.
-        upm.render_matrix(upm.MATRIX_PATH.read_text(), VERSIONS)
-        upm.render_tox(upm.TOX_PATH.read_text(), VERSIONS)
-        upm.render_pyproject(upm.PYPROJECT_PATH.read_text(), VERSIONS)
-        upm.render_precommit(upm.PRECOMMIT_PATH.read_text(), VERSIONS)
+        upm.render_matrix(upm.MATRIX_PATH.read_text(encoding="utf-8"), VERSIONS)
+        upm.render_tox(upm.TOX_PATH.read_text(encoding="utf-8"), VERSIONS)
+        upm.render_pyproject(upm.PYPROJECT_PATH.read_text(encoding="utf-8"), VERSIONS)
+        upm.render_precommit(upm.PRECOMMIT_PATH.read_text(encoding="utf-8"), VERSIONS)
         for path in upm.DOC_PATHS:
-            assert "Python 3." in upm.render_doc(path.read_text(), VERSIONS)
+            assert "Python 3." in upm.render_doc(path.read_text(encoding="utf-8"), VERSIONS)
 
 
 def test_summarize() -> None:
@@ -259,5 +259,7 @@ class TestRelease:
             upm.render_changelog("no title here\n", "* New\n")
 
     def test_repo_files(self) -> None:
-        assert upm.next_minor_version(upm.VERSION_PATH.read_text()).endswith(".0")
-        assert "* New\n" in upm.render_changelog(upm.CHANGES_PATH.read_text(), "* New\n")
+        assert upm.next_minor_version(upm.VERSION_PATH.read_text(encoding="utf-8")).endswith(".0")
+        assert "* New\n" in upm.render_changelog(
+            upm.CHANGES_PATH.read_text(encoding="utf-8"), "* New\n"
+        )
