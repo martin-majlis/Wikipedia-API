@@ -165,7 +165,7 @@ TESTS=(
     # ── search command ───────────────────────────────────────────────────────
     "search_en|${UV_CMD} search \"Python programming\" ${RETRY_PARAMS}"
     "search_en_json|${UV_CMD} search \"Python programming\" --json ${RETRY_PARAMS}"
-    "search_de|${UV_CMD} search \"Python unterstützt mehrere Programmierparadigmen\" --language de ${RETRY_PARAMS}"
+    "search_de|${UV_CMD} search \"Python Programmiersprache\" --language de ${RETRY_PARAMS}"
     "search_sort_timestamp|${UV_CMD} search \"Python programming\" --search-sort create_timestamp_desc --limit 5 ${RETRY_PARAMS}"
     "search_sort_random|${UV_CMD} search \"Python programming\" --search-sort random --json ${RETRY_PARAMS}"
     "search_sort_title|${UV_CMD} search \"Python programming\" --search-sort title_natural_asc --limit 3 ${RETRY_PARAMS}"
@@ -380,6 +380,49 @@ record_mode() {
     echo -e "${GREEN}All ${total} fixtures saved to ${EXPECTED_DIR}/${NC}"
 }
 
+# Weak check for non-deterministic tests. Prints "PASS (...)" or "FAIL (...)"
+# and returns 0 on pass, 1 on failure:
+#   - the output is non-empty
+#   - for JSON tests: the output is valid JSON
+#   - for text tests: the line count is within ±50 % of the recorded fixture
+check_nondeterministic() {
+    local name="$1"
+    local actual="$2"
+    local expected="$3"
+
+    if [ -z "$actual" ]; then
+        echo "FAIL (empty output)"
+        return 1
+    fi
+
+    if [[ "$name" == *_json ]]; then
+        if echo "$actual" | python3 -m json.tool > /dev/null 2>&1; then
+            echo "PASS (non-deterministic, valid JSON)"
+            return 0
+        fi
+        echo "FAIL (invalid JSON)"
+        return 1
+    fi
+
+    local lines_actual
+    lines_actual=$(echo "$actual" | wc -l | tr -d ' ')
+    local lines_expected
+    lines_expected=$(echo "$expected" | wc -l | tr -d ' ')
+    if [ "$lines_expected" -eq 0 ]; then
+        echo "PASS (non-deterministic, non-empty)"
+        return 0
+    fi
+
+    local lo=$(( lines_expected / 2 ))
+    local hi=$(( lines_expected * 3 / 2 ))
+    if [ "$lines_actual" -ge "$lo" ] && [ "$lines_actual" -le "$hi" ]; then
+        echo "PASS (non-deterministic, ${lines_actual} lines)"
+        return 0
+    fi
+    echo "FAIL (expected ~${lines_expected} lines, got ${lines_actual})"
+    return 1
+}
+
 verify_mode() {
     local grep_pattern="$1"
     if [ ! -d "${EXPECTED_DIR}" ]; then
@@ -449,42 +492,23 @@ verify_mode() {
         expected=$(cat "$expected_file" | strip_whitespace)
 
         if is_nondeterministic "$name"; then
-            # Weak check: non-empty output + format validation
-            if [ -z "$actual" ]; then
-                echo -e "${RED}FAIL${NC} (empty output)"
+            # Live data can briefly return a degenerate result (e.g. search
+            # reporting 0 hits), so retry once before declaring a failure.
+            local nd_result
+            if ! nd_result=$(check_nondeterministic "$name" "$actual" "$expected"); then
+                sleep 5
+                actual=$(run_test "$name" "$cmd" "$error_file" | strip_whitespace)
+                if nd_result=$(check_nondeterministic "$name" "$actual" "$expected"); then
+                    nd_result="${nd_result} after retry"
+                fi
+            fi
+            if [[ "$nd_result" == PASS* ]]; then
+                echo -e "${GREEN}PASS${NC}${nd_result#PASS}"
+                passed=$((passed + 1))
+            else
+                echo -e "${RED}FAIL${NC}${nd_result#FAIL}"
                 failed=$((failed + 1))
                 failed_names+=("$name")
-            elif [[ "$name" == *_json ]]; then
-                # Validate JSON structure
-                if echo "$actual" | python3 -m json.tool > /dev/null 2>&1; then
-                    echo -e "${GREEN}PASS${NC} (non-deterministic, valid JSON)"
-                    passed=$((passed + 1))
-                else
-                    echo -e "${RED}FAIL${NC} (invalid JSON)"
-                    failed=$((failed + 1))
-                    failed_names+=("$name")
-                fi
-            else
-                # Check line count is within ±50% of fixture
-                local lines_actual
-                lines_actual=$(echo "$actual" | wc -l | tr -d ' ')
-                local lines_expected
-                lines_expected=$(echo "$expected" | wc -l | tr -d ' ')
-                if [ "$lines_expected" -eq 0 ]; then
-                    echo -e "${GREEN}PASS${NC} (non-deterministic, non-empty)"
-                    passed=$((passed + 1))
-                else
-                    local lo=$(( lines_expected / 2 ))
-                    local hi=$(( lines_expected * 3 / 2 ))
-                    if [ "$lines_actual" -ge "$lo" ] && [ "$lines_actual" -le "$hi" ]; then
-                        echo -e "${GREEN}PASS${NC} (non-deterministic, ${lines_actual} lines)"
-                        passed=$((passed + 1))
-                    else
-                        echo -e "${RED}FAIL${NC} (expected ~${lines_expected} lines, got ${lines_actual})"
-                        failed=$((failed + 1))
-                        failed_names+=("$name")
-                    fi
-                fi
             fi
         elif [ "$actual" = "$expected" ]; then
             echo -e "${GREEN}PASS${NC}"

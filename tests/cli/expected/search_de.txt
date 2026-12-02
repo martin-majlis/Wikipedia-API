@@ -1,13 +1,12 @@
-Total hits: 10
-Suggestion: python unterstützte mehnert programmierparadigmen
+Total hits: 935
 
 Python (Programmiersprache)
-R (Programmiersprache)
-JavaScript
-Rust (Programmiersprache)
-Ruby (Programmiersprache)
-Hybridsprache
-Objektorientierte Programmierung
-Scratch (Programmiersprache)
-Wolfram Language
-Tcl
+Anaconda (Python-Distribution)
+Python Software Foundation
+IronPython
+Guido van Rossum
+Python
+Nuitka
+Monty Python
+MicroPython
+Eric (Software)
