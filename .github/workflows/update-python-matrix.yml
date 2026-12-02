@@ -1,0 +1,180 @@
+name: Update Python version matrix
+
+# Dependabot cannot track .github/workflows/matrix.json, so this workflow
+# derives the supported Python versions (released, not end-of-life, installable
+# by actions/setup-python, plus the newest stable PyPy) and opens an
+# auto-approved, auto-merged PR when they change. When the oldest version is
+# dropped, it also raises requires-python / ty / ruff / pyupgrade targets,
+# re-locks uv.lock and upgrades the code with pyupgrade. The PR still has to
+# pass the required checks, which run on the new matrix.
+#
+# When the supported CPython versions change, the PR also prepares a minor
+# release (CHANGES.rst entry + `make set-version`) and gets the
+# `automated-release` label; automated-release.yml then creates the GitHub
+# release once the PR is merged, which publishes the package via release.yml.
+# A PyPy-only change is merged without a release.
+#
+# BOT_PAT must be allowed to push changes under .github/workflows/
+# (classic PAT: `workflow` scope; fine-grained PAT: Workflows read/write),
+# because matrix.json lives there.
+
+on:
+  schedule:
+    # Weekly on Monday at 05:00 UTC
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update-matrix:
+    name: Update Python version matrix
+    if: github.repository == 'martin-majlis/Wikipedia-API'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: update-python-matrix
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      MATRIX_BRANCH: automated/update-python-matrix
+    steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: "latest"
+
+      - name: Compute Python versions and update files
+        id: versions
+        run: |
+          uv run scripts/update_python_matrix.py \
+            --release-version-file "$RUNNER_TEMP/release-version" > "$RUNNER_TEMP/summary.md"
+          cat "$RUNNER_TEMP/summary.md"
+          RELEASE_VERSION=$(cat "$RUNNER_TEMP/release-version" 2>/dev/null || true)
+          echo "release_version=$RELEASE_VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Bump version for minor release
+        if: steps.versions.outputs.release_version
+        env:
+          RELEASE_VERSION: ${{ steps.versions.outputs.release_version }}
+        run: make set-version VERSION="$RELEASE_VERSION"
+
+      - name: Re-lock dependencies for the new minimum Python
+        run: uv lock
+
+      - name: Upgrade code to the new minimum Python
+        run: |
+          make requirements-dev
+          # The hooks exit non-zero when they modify files; that is expected.
+          uv run pre-commit run pyupgrade --all-files || true
+          uv run pre-commit run ruff --all-files || true
+          uv run pre-commit run ruff-format --all-files || true
+
+      - name: Set pull request title
+        id: title
+        env:
+          RELEASE_VERSION: ${{ steps.versions.outputs.release_version }}
+        run: |
+          if [ -n "$RELEASE_VERSION" ]; then
+            echo "title=Release $RELEASE_VERSION: update supported Python versions [automated]" >> "$GITHUB_OUTPUT"
+          else
+            echo "title=Update Python version matrix [automated]" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push updated matrix
+        id: commit
+        env:
+          GH_TOKEN: ${{ secrets.BOT_PAT }}
+          PR_TITLE: ${{ steps.title.outputs.title }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add --update
+          if git diff --cached --quiet; then
+            echo "Python version matrix is up to date."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # Always rebuild the branch from the current master, so it is up to
+          # date for the strict required status checks.
+          git checkout -b "$MATRIX_BRANCH"
+          git commit -m "$PR_TITLE"
+
+          # Push with BOT_PAT so the push is made by the repo owner, not
+          # github-actions[bot]. Pushes by github-actions[bot] leave the PR's
+          # workflow runs waiting for manual approval (action_required).
+          git push --force \
+            "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            "HEAD:refs/heads/${MATRIX_BRANCH}"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Create or update pull request
+        id: pr
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.BOT_PAT }}
+          PR_TITLE: ${{ steps.title.outputs.title }}
+          RELEASE_VERSION: ${{ steps.versions.outputs.release_version }}
+        run: |
+          gh label create "automated-python-matrix" --color "0E8A16" \
+            --description "Automated Python version matrix update" --force
+          gh label create "automated-release" --color "5319E7" \
+            --description "Merging this PR creates the GitHub release and publishes to PyPI" --force
+          PR_URL=$(gh pr list --head "$MATRIX_BRANCH" --state open --json url --jq '.[0].url // ""')
+          if [ -n "$PR_URL" ]; then
+            gh pr edit "$PR_URL" --title "$PR_TITLE" --body-file "$RUNNER_TEMP/summary.md"
+            echo "Updated existing PR: $PR_URL"
+          else
+            PR_URL=$(gh pr create \
+              --base master \
+              --head "$MATRIX_BRANCH" \
+              --label "automated-python-matrix" \
+              --title "$PR_TITLE" \
+              --body-file "$RUNNER_TEMP/summary.md")
+            echo "Created PR: $PR_URL"
+          fi
+          if [ -n "$RELEASE_VERSION" ]; then
+            gh pr edit "$PR_URL" --add-label "automated-release"
+          else
+            gh pr edit "$PR_URL" --remove-label "automated-release"
+          fi
+          echo "url=$PR_URL" >> "$GITHUB_OUTPUT"
+
+      # Approve with GITHUB_TOKEN (github-actions[bot]) - the PR author is the
+      # BOT_PAT owner, so this approval satisfies branch protection. Enable
+      # auto-merge with BOT_PAT so the merge commit triggers push workflows.
+      - name: Approve and enable auto-merge
+        if: steps.pr.outputs.url
+        env:
+          PR_URL: ${{ steps.pr.outputs.url }}
+          BOT_PAT: ${{ secrets.BOT_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          UNEXPECTED=$(GH_TOKEN="$BOT_PAT" gh pr diff "$PR_URL" --name-only \
+            | grep -v -x -E \
+                -e '\.github/workflows/matrix\.json' \
+                -e 'tox\.ini|pyproject\.toml|uv\.lock|\.pre-commit-config\.yaml' \
+                -e 'AGENTS\.md|CLAUDE\.md|CONTRIBUTING\.rst|DEVELOPMENT\.rst|CHANGES\.rst' \
+                -e '[^/].*\.py' \
+              || true)
+          if [ -n "$UNEXPECTED" ]; then
+            echo "::warning::PR touches unexpected files - not auto-approving."
+            GH_TOKEN="$BOT_PAT" gh pr comment "$PR_URL" \
+              --body "Not auto-approving: this PR changes files the Python matrix update should not touch."
+            exit 0
+          fi
+          GH_TOKEN="$GITHUB_TOKEN" gh pr review "$PR_URL" --approve \
+            --body "Auto-approving: this PR only updates the Python version matrix."
+          GH_TOKEN="$BOT_PAT" gh pr merge "$PR_URL" --auto --squash --delete-branch

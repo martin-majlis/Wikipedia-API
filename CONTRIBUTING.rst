@@ -88,9 +88,25 @@ This uses pytest with pytest-cov to generate coverage reports.
 Multi-Python Testing
 ~~~~~~~~~~~~~~~~~~~~~
 
-Run the test suite against Python 3.10–3.14 via tox::
+Run the test suite against every supported Python version via tox::
 
     make run-tox
+
+The supported versions are kept up to date by the weekly
+``update-python-matrix.yml`` workflow, which opens an auto-merged PR when a new
+Python is released or an old one reaches end-of-life. It updates
+``.github/workflows/matrix.json``, the ``tox.ini`` envlist, the ``pyproject.toml``
+classifiers, ``requires-python`` and the ty/ruff/pyupgrade targets, re-locks
+``uv.lock`` and upgrades the code with pyupgrade.
+
+When the set of supported CPython versions changes, the same PR also prepares a
+minor release (a ``CHANGES.rst`` entry plus ``make set-version``) and is labelled
+``automated-release``. After it is merged, ``automated-release.yml`` creates the
+GitHub release, which publishes the package to PyPI. Anything already listed under
+``Unreleased`` ships in that release too. A PyPy-only change is merged without a
+release. To run the update locally::
+
+    make run-update-python-matrix
 
 Linting & Type Checking
 ------------------------
