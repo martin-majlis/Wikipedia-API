@@ -228,7 +228,7 @@ class TestCoordinatesPropEdgeCases:
 
         # Enum values should be immutable
         with pytest.raises(AttributeError):
-            prop.value = "modified"
+            setattr(prop, "value", "modified")  # noqa: B010 - bypass type check on purpose
 
     def test_type_alias_annotations(self):
         """Test that type annotations work correctly."""

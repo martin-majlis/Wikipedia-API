@@ -9,6 +9,12 @@ description: >
 
 # Wikipedia-API Release
 
+> Releases that only add or drop supported Python versions are automated: the
+> weekly `update-python-matrix.yml` workflow opens a minor-release PR (label
+> `automated-release`) and `automated-release.yml` creates the GitHub release once
+> it is merged. Before releasing by hand, check that no such PR is open
+> (`gh pr list --label automated-release`), so the two don't race for the same version.
+
 ## Step 1 — Read current state
 
 Read two files:
