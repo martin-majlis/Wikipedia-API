@@ -1,85 +1,85 @@
 {
-"totalhits": 6099,
+"totalhits": 6117,
 "pages": [
 {
-"title": "JModelica.org",
-"pageid": 33883790,
-"size": 8308,
-"wordcount": 781,
-"timestamp": "2025-07-20T10:55:46Z",
-"snippet": "pseudospectral collocation methods. A <span class=\"searchmatch\">Python</span> package for user interaction. All parts of the platform are accessed from <span class=\"searchmatch\">Python</span>, including compiling and loading"
+"title": "Scope resolution operator",
+"pageid": 9334188,
+"size": 6623,
+"wordcount": 631,
+"timestamp": "2026-11-20T17:57:21Z",
+"snippet": "::. In some languages, notably those influenced by Modula-3 (including <span class=\"searchmatch\">Python</span> and Go), modules are objects, and scope resolution within modules is a special"
 },
 {
-"title": "Comparison of web-based genealogy software",
-"pageid": 29872009,
-"size": 16865,
-"wordcount": 288,
-"timestamp": "2026-08-21T20:28:25Z",
-"snippet": "This article compares several selected genealogy <span class=\"searchmatch\">programs</span> that run on a web server. Genealogy websites are not included. List of genealogy databases &quot;GeneWeb"
+"title": "Singin' in the Rain",
+"pageid": 1883157,
+"size": 67085,
+"wordcount": 7159,
+"timestamp": "2026-11-30T08:59:19Z",
+"snippet": "from the film. 2005 – The dance to the title song is parodied in the Monty <span class=\"searchmatch\">Python</span> Broadway musical Spamalot in the dance break to &quot;Always Look on the Bright"
 },
 {
-"title": "Multiomics",
-"pageid": 48284539,
-"size": 52409,
-"wordcount": 5542,
-"timestamp": "2026-10-15T05:20:24Z",
-"snippet": "interface for visualization of multiomic data Omics Pipe, a framework in <span class=\"searchmatch\">Python</span> for reproducibly automating multiomic data analysis A major limitation of"
+"title": "Continuous test-driven development",
+"pageid": 40949331,
+"size": 3852,
+"wordcount": 375,
+"timestamp": "2026-10-06T20:24:17Z",
+"snippet": "for JavaScript/TypeScript/CoffeeScript PyCrunch — continuous testing for <span class=\"searchmatch\">Python</span>, with PyCharm plugin Madeyski, L. and Kawalerowicz, M. Continuous Test-Driven"
 },
 {
-"title": "Non-cryptographic hash function",
-"pageid": 73914251,
-"size": 7075,
-"wordcount": 789,
-"timestamp": "2026-02-21T02:33:23Z",
-"snippet": "is fast and efficient during initialization. Many <span class=\"searchmatch\">programming</span> environments based on PHP 5, <span class=\"searchmatch\">Python</span>, and ASP.NET use variants of this hash. The hash is"
+"title": "Schwartzian transform",
+"pageid": 1345537,
+"size": 13331,
+"wordcount": 1705,
+"timestamp": "2026-11-12T15:33:10Z",
+"snippet": "applied solely to Perl <span class=\"searchmatch\">programming</span> for a number of years, but it has later been adopted by some users of other languages, such as <span class=\"searchmatch\">Python</span>, to refer to similar"
 },
 {
-"title": "Profiling (computer programming)",
-"pageid": 2310080,
-"size": 21830,
-"wordcount": 2373,
-"timestamp": "2026-06-08T16:34:32Z",
-"snippet": "agent can rewrite the target application&#039;s bytecode in arbitrary ways. <span class=\"searchmatch\">Python</span>: <span class=\"searchmatch\">Python</span> profiling includes the profile module, hotshot (which is call-graph"
+"title": "Alfred I. duPont–Columbia University Award",
+"pageid": 366684,
+"size": 91208,
+"wordcount": 10055,
+"timestamp": "2026-11-17T04:27:57Z",
+"snippet": "documentary <span class=\"searchmatch\">programming</span> WCCO, Minneapolis, Minnesota, David Moore, &quot;Moore on Sunday&quot; WCCO Radio, Minneapolis, for news and documentary <span class=\"searchmatch\">programming</span> WGBH, Boston"
 },
 {
-"title": "LAMMPS",
-"pageid": 6098774,
-"size": 13447,
-"wordcount": 1283,
-"timestamp": "2026-10-01T19:41:48Z",
-"snippet": "design is easy to extend or integrate with other codes or languages like <span class=\"searchmatch\">Python</span>. Users can define variables, use loops, and run multiple simulations simultaneously"
+"title": "Levene's test",
+"pageid": 4833235,
+"size": 8926,
+"wordcount": 942,
+"timestamp": "2026-11-18T21:15:09Z",
+"snippet": "localized variance discrepancies. Many spreadsheet <span class=\"searchmatch\">programs</span> and statistics packages, such as R, <span class=\"searchmatch\">Python</span>, Stata, Julia, and MATLAB include implementations"
 },
 {
-"title": "Coroutine",
-"pageid": 243800,
-"size": 56114,
-"wordcount": 5595,
-"timestamp": "2026-10-23T02:50:51Z",
-"snippet": "coroutines, <span class=\"searchmatch\">programming</span> languages that support them can also quite easily support coroutines. As of 2003[update], many of the most popular <span class=\"searchmatch\">programming</span> languages"
+"title": "Fast Walsh–Hadamard transform",
+"pageid": 17548051,
+"size": 3294,
+"wordcount": 312,
+"timestamp": "2026-02-03T01:52:15Z",
+"snippet": "In computational mathematics, the Hadamard ordered fast Walsh–Hadamard transform (FWHTh) is an efficient algorithm to compute the Walsh–Hadamard transform"
 },
 {
-"title": "Delphi (software)",
-"pageid": 349208,
-"size": 21359,
-"wordcount": 2178,
-"timestamp": "2026-09-29T05:48:06Z",
-"snippet": "is a general-purpose <span class=\"searchmatch\">programming</span> language and a software product that uses the Delphi dialect of the Object Pascal <span class=\"searchmatch\">programming</span> language and provides"
+"title": "Semgrep",
+"pageid": 66589695,
+"size": 8981,
+"wordcount": 730,
+"timestamp": "2026-11-28T23:36:12Z",
+"snippet": "open-source static code analysis tool semgrep, which supports over 30 <span class=\"searchmatch\">programming</span> languages. The name is a combination of semantic and grep, which refers"
 },
 {
-"title": "Variable (high-level programming language)",
-"pageid": 22284121,
-"size": 23125,
-"wordcount": 2910,
-"timestamp": "2026-07-07T00:12:55Z",
-"snippet": "variables in APL. Computer <span class=\"searchmatch\">programming</span> portal Attribute (object-oriented <span class=\"searchmatch\">programming</span>) Class (<span class=\"searchmatch\">programming</span>) Control variable (<span class=\"searchmatch\">programming</span>) Dynamic variable Expression"
+"title": "Sparse distributed memory",
+"pageid": 33547203,
+"size": 57317,
+"wordcount": 7381,
+"timestamp": "2026-12-01T14:01:54Z",
+"snippet": "Java: http://ccrg.cs.memphis.edu/framework.html <span class=\"searchmatch\">Python</span> implementation: https://github.com/msbrogli/sdm <span class=\"searchmatch\">Python</span> and OpenCL implementation: https://github"
 },
 {
-"title": "Glyph Lefkowitz",
-"pageid": 55654231,
-"size": 4928,
-"wordcount": 328,
-"timestamp": "2026-06-30T19:59:19Z",
-"snippet": "the Twisted network <span class=\"searchmatch\">programming</span> framework for <span class=\"searchmatch\">Python</span>. His work on asynchronous <span class=\"searchmatch\">programming</span> techniques influenced the core <span class=\"searchmatch\">Python</span> language, as well as"
+"title": "Parallel algorithm",
+"pageid": 148840,
+"size": 8397,
+"wordcount": 999,
+"timestamp": "2026-11-26T14:15:14Z",
+"snippet": "Borzunov, Sergei (2020). The discrete math workbook: a companion manual using <span class=\"searchmatch\">Python</span>. Texts in Computer Science (2nd ed.). Cham, Switzerland: Springer Naturel"
 }
 ],
 "suggestion": "python programing"

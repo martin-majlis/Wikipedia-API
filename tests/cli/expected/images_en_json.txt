@@ -41,13 +41,6 @@
 "pageid": 997810386308401850,
 "variant": null
 },
-"File:Bohuslav Svoboda (2022).jpg": {
-"title": "File:Bohuslav Svoboda (2022).jpg",
-"language": "en",
-"namespace": 6,
-"pageid": 751201308336477554,
-"variant": null
-},
 "File:Charles Bridge (Karlův most), Vltava River, Prague, 2015.jpg": {
 "title": "File:Charles Bridge (Karlův most), Vltava River, Prague, 2015.jpg",
 "language": "en",
@@ -60,6 +53,13 @@
 "language": "en",
 "namespace": 6,
 "pageid": 915105786399390665,
+"variant": null
+},
+"File:Codex icon map color-base.svg": {
+"title": "File:Codex icon map color-base.svg",
+"language": "en",
+"namespace": 6,
+"pageid": 743788581372997671,
 "variant": null
 },
 "File:Commons-logo.svg": {
@@ -172,6 +172,13 @@
 "language": "en",
 "namespace": 6,
 "pageid": 637775385714451124,
+"variant": null
+},
+"File:Flag of Greece.svg": {
+"title": "File:Flag of Greece.svg",
+"language": "en",
+"namespace": 6,
+"pageid": 875691238671333737,
 "variant": null
 },
 "File:Flag of Hungary.svg": {
@@ -508,6 +515,13 @@
 "language": "en",
 "namespace": 6,
 "pageid": 731545470800102427,
+"variant": null
+},
+"File:Petr Hlaváček 04.jpg": {
+"title": "File:Petr Hlaváček 04.jpg",
+"language": "en",
+"namespace": 6,
+"pageid": 744579753120915709,
 "variant": null
 },
 "File:PetrinObservationTower.jpg": {
