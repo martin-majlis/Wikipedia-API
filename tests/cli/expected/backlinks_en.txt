@@ -261,6 +261,7 @@
 20th century
 20th century in science
 21st century
+22 Kalliope
 229762 Gǃkúnǁʼhòmdímà
 2839 Annette
 28978 Ixion
@@ -290,7 +291,6 @@
 55565 Aya
 55637 Uni
 560s BC
-561 BC
 58534 Logos
 6235 Burney
 65489 Ceto
@@ -306,6 +306,7 @@
 90568 Goibniu
 9223 Leifandersson
 944 Hidalgo
+951 Gaspra
 A Glastonbury Romance
 AIDA (international space cooperation)
 ASTER (spacecraft)
@@ -395,7 +396,7 @@ Backyard Worlds
 Badoon
 Banstead
 Baret Montes
-Barycenter (astronomy)
+Barycenter
 Battlezone II: Combat Commander
 Belief
 Belton Regio
@@ -583,9 +584,12 @@ Double Asteroid Redirection Test
 Double planet
 Draft:174567 Varda
 Draft:184314 Mbabamwanawaresa
+Draft:2016 NY210
+Draft:2025 EA16
 Draft:Hangorer Kanna
 Draft:List of arachnoids on Venus
 Draft:Minnie's Midnight Massacre (2026 horror film)
+Draft:The list of dwarf planet candidates
 Draft:William M. Grundy
 Dragonaut: The Resonance
 Drakon (novel)
@@ -846,6 +850,7 @@ Jens Olsen's World Clock
 Jesuit names on the Moon craters
 Jet Propulsion Laboratory Development Ephemeris
 Jewish astrology
+Jocelyn Bell Burnell
 John Rose (socialist)
 Johns Hopkins University Applied Physics Laboratory
 Jonathan Lee Riches
@@ -1092,6 +1097,7 @@ List of unnumbered trans-Neptunian objects: 2021
 List of unnumbered trans-Neptunian objects: 2022
 List of unnumbered trans-Neptunian objects: 2023
 List of unnumbered trans-Neptunian objects: 2025
+List of unnumbered trans-Neptunian objects: 2026
 List of works influenced by the Cthulhu Mythos
 Lists of geological features of the Solar System
 Lists of minor planets
@@ -2369,7 +2375,7 @@ User talk:Ryulong/Archive 3
 User talk:Ryulong/Archive 4
 User talk:ST47/Archive1
 User talk:Sapphaline
-User talk:Scourgezoned
+User talk:Scourgezoned/Archive 1
 User talk:Sds6065
 User talk:Serendipodous/Solar System
 User talk:Serendipodous/User talk:Serendipodous archive 10
@@ -2596,6 +2602,8 @@ User:Asmodeus Draconis
 User:Astredita
 User:AstroHurricane001/Userboxes
 User:Astronautics~enwiki/cla204
+User:AstronomyFan101/Sandbox
+User:AstronomyFan101/Solar system Imaged objects
 User:AtTheNecropolis
 User:Atlas Þə Biologist/Panbiota theory
 User:Atlasrune
@@ -2689,6 +2697,7 @@ User:Bobby D. DS./Userboxes
 User:Bobby43255/List of Vlogmations episodes
 User:Bobbylon
 User:Boeingrules7478/sandbox
+User:Bogbody03
 User:Bogdan u Gabriel
 User:Bolegash
 User:BonesBrigade/Userboxes
@@ -2788,7 +2797,6 @@ User:Chrisyu357/userbox
 User:Chrome89
 User:ChromeWulf ZX/Userboxes
 User:Cineaste
-User:Cityscape01/sandbox
 User:Cjg d
 User:Clamless/UserboxCollection
 User:Clarince63
@@ -2798,7 +2806,6 @@ User:Cleat
 User:Clementi
 User:Clerks
 User:ClonedPickle
-User:ClueBot III/Detailed Indices/Wikipedia:Administrators' noticeboard/IncidentArchive131
 User:ClumsyOwlet
 User:Cmglee/2011
 User:Cmglee/HTML
@@ -2927,6 +2934,7 @@ User:Dmunkey
 User:DodoBot/Vandalism/All
 User:Dogman15
 User:Doin'Huh3.5/userboxen
+User:Dolly Freeman
 User:Donald.Ducker1
 User:Doodlepoodle
 User:Dopstar
@@ -3030,7 +3038,6 @@ User:Ferraridude100
 User:Fideliojoe/Books/Encyclopedia of The Solar System
 User:Fideliojoe/Books/Encyclopedia of The Solar System Vol 1
 User:Fife Club
-User:Finn Freeman
 User:Firenationprincess
 User:Fitzyp
 User:Fixious
@@ -3142,6 +3149,7 @@ User:Hayleyet
 User:HeartbeatSoldier
 User:Heila Al-Mogren
 User:Heila Al-Mogren/userboxes
+User:Heliocene
 User:Heraklitcnl
 User:HerbHG/Books/Basic Astronomy
 User:Herenthere
@@ -3171,7 +3179,6 @@ User:Hunterrepublicans
 User:Hurricane Devon/news
 User:Husond/Userboxes
 User:Hyakurei
-User:HyperionGod/sandbox/Revised ASTRO
 User:Hz.tiang
 User:I am a Wikipedian
 User:I am a Wikipedian/Userboxes/IAU disagree likes Pluto
@@ -3186,8 +3193,6 @@ User:Iagocasabiell/Books/Astronomy
 User:Iamthecockatoo
 User:IanOsgood/List of astronomical objects by angular size
 User:Ibehnoud/sandbox
-User:Icanthelpit
-User:Icanthelpit/plutosucks
 User:Iceblock/Oxford Dictionary of Astronomy
 User:IcemanStunts
 User:Idaltu
@@ -3201,6 +3206,7 @@ User:Ilovesims2
 User:Imagine Wizard
 User:Imasleepviking/Userboxes
 User:Imperator3733/Userboxes/Other
+User:Imsonicnoob
 User:Imthewinner
 User:InMooseWeTrust/Reading lists/Solar system
 User:InaVegt
@@ -3575,7 +3581,6 @@ User:Mitternacht90
 User:Mjsp rn
 User:Mlhooten
 User:Mmapgamerboy
-User:Mnm2006/sandbox
 User:Mo-Slimy~enwiki
 User:Mogthetormentor
 User:Mohamed Abdel Mageed/UserBoxes
@@ -3590,8 +3595,6 @@ User:Motomooda
 User:Mpprogram6771
 User:Mr. UnderhiIl
 User:Mr.Oliverrr
-User:MrAstronomy101/Sandbox
-User:MrAstronomy101/Solar system Imaged objects
 User:MrRogersLovesYou
 User:Mriya
 User:Mriya/UserBoxes
@@ -3606,7 +3609,7 @@ User:Murtaugh~enwiki
 User:MusicalScience
 User:Mustang6172
 User:Muthumaxk/Books/The Knowledge 2
-User:My planet is Homlos/sandbox
+User:My planet is Homlos/sandbox/2021 DR15
 User:N W
 User:NBardy34
 User:Nahallac Silverwinds/ZLiang user page
@@ -3827,6 +3830,7 @@ User:ReluctantPhilosopher
 User:Remember/Templates
 User:Remsense/c
 User:Renamed user QaFQqK56bnsHrz/vitalcat
+User:Renamed user dc97874b65459e90298c6af2c4e7f043/List of Baby Globe appearances
 User:Renerpho
 User:Renerpho/sandbox/V774104
 User:Reno vercetti
@@ -3891,6 +3895,7 @@ User:Ryanho0001
 User:S MD AMJAD/Books/solar system
 User:S-man/Userboxes
 User:SANTABABES
+User:SDZeroBot/AfD grid
 User:SDZeroBot/Featured articles
 User:SDZeroBot/Featured articles: maindate2
 User:SEJAMc
@@ -3912,7 +3917,6 @@ User:Saltedcake/Userboxes
 User:Sambelmont
 User:Samcan
 User:SamuelRiv/Archive
-User:Samuelinca/sandbox
 User:Samurai3
 User:Sanddrew
 User:Sandeli Tepi
@@ -4006,6 +4010,8 @@ User:Skyfall/sandbox
 User:Skywayman
 User:Sl1nk3
 User:Slapero/Books/Astronomy
+User:SlapstickHumor360!
+User:SlapstickHumor360!/Userboxes Interests
 User:Sldempster/Books/Solar System
 User:Sleddog116/Positions
 User:SlimJim/VandalismLog
@@ -4238,9 +4244,9 @@ User:Urion8/userboxes
 User:UsagiEriko
 User:Useight/Userboxes
 User:User226
+User:Valleybox/sandbox
 User:Van Nooz
 User:Vancemiller
-User:Vanillian/sandbox/Vanillian
 User:Vanished user 674827203/Books/Solar System
 User:Vastly Lynn
 User:Vastly Lynn/sandbox
@@ -4354,7 +4360,6 @@ User:Yume no Kishi
 User:Yuubel
 User:ZKang123
 User:ZLiang/userbox misc
-User:ZNomadYT/List of Baby Globe appearances
 User:ZabMilenko/wikipedia
 User:Zaferk
 User:Zanimum/Disney
@@ -4401,6 +4406,7 @@ Vesta (spacecraft)
 Vesto Slipher
 Viking Terra
 Voyager 1
+Voyager 2
 Voyager Golden Record
 Voyager Terra
 Voyager program
@@ -4427,9 +4433,9 @@ Western culture
 Weywot
 Wide-field Infrared Survey Explorer
 Wikipedia talk:2015 main page redesign proposal/draft/Guy Macon
-Wikipedia talk:Article Creation and Improvement Drive/Archive 6
 Wikipedia talk:Article titles/Archive 9
 Wikipedia talk:Articles for deletion/Log/2011 April 1
+Wikipedia talk:Articles for improvement/Archive 2
 Wikipedia talk:Did you know/Archive 168
 Wikipedia talk:External links/Archive 7
 Wikipedia talk:Featured and good topic questions/Archive 7
@@ -4500,6 +4506,7 @@ Wikipedia talk:WikiProject Languages/Archive 3
 Wikipedia talk:WikiProject Law/Archive 18
 Wikipedia talk:WikiProject Mathematics/Archive/2011/Sep
 Wikipedia talk:WikiProject Medicine/Archive 152
+Wikipedia talk:WikiProject Portals/Design/Archive 3
 Wikipedia talk:WikiProject Solar System/Archive 1
 Wikipedia talk:WikiProject Solar System/Archive 3
 Wikipedia talk:WikiProject Spaceflight/Timeline of spaceflight working group/Archive 1
@@ -4570,6 +4577,8 @@ Wikipedia:Articles for deletion/Pluto
 Wikipedia:Articles for deletion/Second planet (disambiguation)
 Wikipedia:Articles for deletion/Super Galaxy
 Wikipedia:Articles for deletion/Uranian
+Wikipedia:Articles for improvement
+Wikipedia:Articles for improvement/Accomplishments
 Wikipedia:Bilorv's Challenges
 Wikipedia:Bots/Requests for approval/OAbot
 Wikipedia:Categories for deletion/Log/2006 August 24
@@ -4999,8 +5008,8 @@ Wikipedia:Vital articles/List of all articles
 Wikipedia:Vital articles/List of all level 1–4 vital articles
 Wikipedia:Vital articles/Popular pages
 Wikipedia:WikiCup/Suggestions
-Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A46
-Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A48
+Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A47
+Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A49
 Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/Maintenance/Invalid titles
 Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/Maintenance/Patterns
 Wikipedia:WikiProject Astronomical objects/Did you know
@@ -5071,6 +5080,7 @@ Wikipedia:Wikipedia Signpost/Single/2025-05-01
 Wikipedia:Wikipedia articles written in the greatest number of languages
 Wikipedia:Wikipedia is not here to settle bar bets
 Wikipedia:You can be named after your son
+William B. McKinnon
 William Henry Pickering
 Wolf 1061b
 Wolf 1061c

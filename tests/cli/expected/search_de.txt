@@ -9,4 +9,4 @@ Python
 Nuitka
 Monty Python
 MicroPython
-Eric (Software)
+Stackless Python

@@ -4,9 +4,9 @@ File:2022-10-15 Václavské náměstí 1.jpg
 File:Archikatedra Świętych Wita, Wacława i Wojciecha w Pradze 20190816 1333 5260.jpg
 File:Astronomical Clock (8341899828).jpg
 File:Barrande bridge.JPG
-File:Bohuslav Svoboda (2022).jpg
 File:Charles Bridge (Karlův most), Vltava River, Prague, 2015.jpg
 File:Coat of arms of Prague.svg
+File:Codex icon map color-base.svg
 File:Commons-logo.svg
 File:Cs-Praha.ogg
 File:Europe relief laea location map.jpg
@@ -23,6 +23,7 @@ File:Flag of Europe.svg
 File:Flag of France.svg
 File:Flag of Georgia.svg
 File:Flag of Germany.svg
+File:Flag of Greece.svg
 File:Flag of Hungary.svg
 File:Flag of India.svg
 File:Flag of Israel.svg
@@ -71,6 +72,7 @@ File:Národní divadlo ze Střeleckého ostrova.jpg
 File:O2 Arena, od Českomoravské.jpg
 File:OOjs UI icon edit-ltr-progressive.svg
 File:Panorama von Prag – Vincenc Morstadt – 1835.jpg
+File:Petr Hlaváček 04.jpg
 File:PetrinObservationTower.jpg
 File:Pohled na Prahu Praga caput Regni Bohemiae Ouden Allen.jpg
 File:Prag Dom St. Veit 01.jpg

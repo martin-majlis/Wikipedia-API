@@ -1314,6 +1314,11 @@
 "language": "en",
 "ns": 0
 },
+"22 Kalliope": {
+"title": "22 Kalliope",
+"language": "en",
+"ns": 0
+},
 "229762 Gǃkúnǁʼhòmdímà": {
 "title": "229762 Gǃkúnǁʼhòmdímà",
 "language": "en",
@@ -1459,11 +1464,6 @@
 "language": "en",
 "ns": 0
 },
-"561 BC": {
-"title": "561 BC",
-"language": "en",
-"ns": 0
-},
 "58534 Logos": {
 "title": "58534 Logos",
 "language": "en",
@@ -1536,6 +1536,11 @@
 },
 "944 Hidalgo": {
 "title": "944 Hidalgo",
+"language": "en",
+"ns": 0
+},
+"951 Gaspra": {
+"title": "951 Gaspra",
 "language": "en",
 "ns": 0
 },
@@ -1984,8 +1989,8 @@
 "language": "en",
 "ns": 0
 },
-"Barycenter (astronomy)": {
-"title": "Barycenter (astronomy)",
+"Barycenter": {
+"title": "Barycenter",
 "language": "en",
 "ns": 0
 },
@@ -2924,6 +2929,16 @@
 "language": "en",
 "ns": 118
 },
+"Draft:2016 NY210": {
+"title": "Draft:2016 NY210",
+"language": "en",
+"ns": 118
+},
+"Draft:2025 EA16": {
+"title": "Draft:2025 EA16",
+"language": "en",
+"ns": 118
+},
 "Draft:Hangorer Kanna": {
 "title": "Draft:Hangorer Kanna",
 "language": "en",
@@ -2936,6 +2951,11 @@
 },
 "Draft:Minnie's Midnight Massacre (2026 horror film)": {
 "title": "Draft:Minnie's Midnight Massacre (2026 horror film)",
+"language": "en",
+"ns": 118
+},
+"Draft:The list of dwarf planet candidates": {
+"title": "Draft:The list of dwarf planet candidates",
 "language": "en",
 "ns": 118
 },
@@ -4239,6 +4259,11 @@
 "language": "en",
 "ns": 0
 },
+"Jocelyn Bell Burnell": {
+"title": "Jocelyn Bell Burnell",
+"language": "en",
+"ns": 0
+},
 "John Rose (socialist)": {
 "title": "John Rose (socialist)",
 "language": "en",
@@ -5466,6 +5491,11 @@
 },
 "List of unnumbered trans-Neptunian objects: 2025": {
 "title": "List of unnumbered trans-Neptunian objects: 2025",
+"language": "en",
+"ns": 0
+},
+"List of unnumbered trans-Neptunian objects: 2026": {
+"title": "List of unnumbered trans-Neptunian objects: 2026",
 "language": "en",
 "ns": 0
 },
@@ -11854,8 +11884,8 @@
 "language": "en",
 "ns": 3
 },
-"User talk:Scourgezoned": {
-"title": "User talk:Scourgezoned",
+"User talk:Scourgezoned/Archive 1": {
+"title": "User talk:Scourgezoned/Archive 1",
 "language": "en",
 "ns": 3
 },
@@ -12989,6 +13019,16 @@
 "language": "en",
 "ns": 2
 },
+"User:AstronomyFan101/Sandbox": {
+"title": "User:AstronomyFan101/Sandbox",
+"language": "en",
+"ns": 2
+},
+"User:AstronomyFan101/Solar system Imaged objects": {
+"title": "User:AstronomyFan101/Solar system Imaged objects",
+"language": "en",
+"ns": 2
+},
 "User:AtTheNecropolis": {
 "title": "User:AtTheNecropolis",
 "language": "en",
@@ -13451,6 +13491,11 @@
 },
 "User:Boeingrules7478/sandbox": {
 "title": "User:Boeingrules7478/sandbox",
+"language": "en",
+"ns": 2
+},
+"User:Bogbody03": {
+"title": "User:Bogbody03",
 "language": "en",
 "ns": 2
 },
@@ -13949,11 +13994,6 @@
 "language": "en",
 "ns": 2
 },
-"User:Cityscape01/sandbox": {
-"title": "User:Cityscape01/sandbox",
-"language": "en",
-"ns": 2
-},
 "User:Cjg d": {
 "title": "User:Cjg d",
 "language": "en",
@@ -13996,11 +14036,6 @@
 },
 "User:ClonedPickle": {
 "title": "User:ClonedPickle",
-"language": "en",
-"ns": 2
-},
-"User:ClueBot III/Detailed Indices/Wikipedia:Administrators' noticeboard/IncidentArchive131": {
-"title": "User:ClueBot III/Detailed Indices/Wikipedia:Administrators' noticeboard/IncidentArchive131",
 "language": "en",
 "ns": 2
 },
@@ -14644,6 +14679,11 @@
 "language": "en",
 "ns": 2
 },
+"User:Dolly Freeman": {
+"title": "User:Dolly Freeman",
+"language": "en",
+"ns": 2
+},
 "User:Donald.Ducker1": {
 "title": "User:Donald.Ducker1",
 "language": "en",
@@ -15156,11 +15196,6 @@
 },
 "User:Fife Club": {
 "title": "User:Fife Club",
-"language": "en",
-"ns": 2
-},
-"User:Finn Freeman": {
-"title": "User:Finn Freeman",
 "language": "en",
 "ns": 2
 },
@@ -15719,6 +15754,11 @@
 "language": "en",
 "ns": 2
 },
+"User:Heliocene": {
+"title": "User:Heliocene",
+"language": "en",
+"ns": 2
+},
 "User:Heraklitcnl": {
 "title": "User:Heraklitcnl",
 "language": "en",
@@ -15864,11 +15904,6 @@
 "language": "en",
 "ns": 2
 },
-"User:HyperionGod/sandbox/Revised ASTRO": {
-"title": "User:HyperionGod/sandbox/Revised ASTRO",
-"language": "en",
-"ns": 2
-},
 "User:Hz.tiang": {
 "title": "User:Hz.tiang",
 "language": "en",
@@ -15939,16 +15974,6 @@
 "language": "en",
 "ns": 2
 },
-"User:Icanthelpit": {
-"title": "User:Icanthelpit",
-"language": "en",
-"ns": 2
-},
-"User:Icanthelpit/plutosucks": {
-"title": "User:Icanthelpit/plutosucks",
-"language": "en",
-"ns": 2
-},
 "User:Iceblock/Oxford Dictionary of Astronomy": {
 "title": "User:Iceblock/Oxford Dictionary of Astronomy",
 "language": "en",
@@ -16011,6 +16036,11 @@
 },
 "User:Imperator3733/Userboxes/Other": {
 "title": "User:Imperator3733/Userboxes/Other",
+"language": "en",
+"ns": 2
+},
+"User:Imsonicnoob": {
+"title": "User:Imsonicnoob",
 "language": "en",
 "ns": 2
 },
@@ -17884,11 +17914,6 @@
 "language": "en",
 "ns": 2
 },
-"User:Mnm2006/sandbox": {
-"title": "User:Mnm2006/sandbox",
-"language": "en",
-"ns": 2
-},
 "User:Mo-Slimy~enwiki": {
 "title": "User:Mo-Slimy~enwiki",
 "language": "en",
@@ -17956,16 +17981,6 @@
 },
 "User:Mr.Oliverrr": {
 "title": "User:Mr.Oliverrr",
-"language": "en",
-"ns": 2
-},
-"User:MrAstronomy101/Sandbox": {
-"title": "User:MrAstronomy101/Sandbox",
-"language": "en",
-"ns": 2
-},
-"User:MrAstronomy101/Solar system Imaged objects": {
-"title": "User:MrAstronomy101/Solar system Imaged objects",
 "language": "en",
 "ns": 2
 },
@@ -18039,8 +18054,8 @@
 "language": "en",
 "ns": 2
 },
-"User:My planet is Homlos/sandbox": {
-"title": "User:My planet is Homlos/sandbox",
+"User:My planet is Homlos/sandbox/2021 DR15": {
+"title": "User:My planet is Homlos/sandbox/2021 DR15",
 "language": "en",
 "ns": 2
 },
@@ -19144,6 +19159,11 @@
 "language": "en",
 "ns": 2
 },
+"User:Renamed user dc97874b65459e90298c6af2c4e7f043/List of Baby Globe appearances": {
+"title": "User:Renamed user dc97874b65459e90298c6af2c4e7f043/List of Baby Globe appearances",
+"language": "en",
+"ns": 2
+},
 "User:Renerpho": {
 "title": "User:Renerpho",
 "language": "en",
@@ -19464,6 +19484,11 @@
 "language": "en",
 "ns": 2
 },
+"User:SDZeroBot/AfD grid": {
+"title": "User:SDZeroBot/AfD grid",
+"language": "en",
+"ns": 2
+},
 "User:SDZeroBot/Featured articles": {
 "title": "User:SDZeroBot/Featured articles",
 "language": "en",
@@ -19566,11 +19591,6 @@
 },
 "User:SamuelRiv/Archive": {
 "title": "User:SamuelRiv/Archive",
-"language": "en",
-"ns": 2
-},
-"User:Samuelinca/sandbox": {
-"title": "User:Samuelinca/sandbox",
 "language": "en",
 "ns": 2
 },
@@ -20036,6 +20056,16 @@
 },
 "User:Slapero/Books/Astronomy": {
 "title": "User:Slapero/Books/Astronomy",
+"language": "en",
+"ns": 2
+},
+"User:SlapstickHumor360!": {
+"title": "User:SlapstickHumor360!",
+"language": "en",
+"ns": 2
+},
+"User:SlapstickHumor360!/Userboxes Interests": {
+"title": "User:SlapstickHumor360!/Userboxes Interests",
 "language": "en",
 "ns": 2
 },
@@ -21199,6 +21229,11 @@
 "language": "en",
 "ns": 2
 },
+"User:Valleybox/sandbox": {
+"title": "User:Valleybox/sandbox",
+"language": "en",
+"ns": 2
+},
 "User:Van Nooz": {
 "title": "User:Van Nooz",
 "language": "en",
@@ -21206,11 +21241,6 @@
 },
 "User:Vancemiller": {
 "title": "User:Vancemiller",
-"language": "en",
-"ns": 2
-},
-"User:Vanillian/sandbox/Vanillian": {
-"title": "User:Vanillian/sandbox/Vanillian",
 "language": "en",
 "ns": 2
 },
@@ -21779,11 +21809,6 @@
 "language": "en",
 "ns": 2
 },
-"User:ZNomadYT/List of Baby Globe appearances": {
-"title": "User:ZNomadYT/List of Baby Globe appearances",
-"language": "en",
-"ns": 2
-},
 "User:ZabMilenko/wikipedia": {
 "title": "User:ZabMilenko/wikipedia",
 "language": "en",
@@ -22014,6 +22039,11 @@
 "language": "en",
 "ns": 0
 },
+"Voyager 2": {
+"title": "Voyager 2",
+"language": "en",
+"ns": 0
+},
 "Voyager Golden Record": {
 "title": "Voyager Golden Record",
 "language": "en",
@@ -22144,11 +22174,6 @@
 "language": "en",
 "ns": 5
 },
-"Wikipedia talk:Article Creation and Improvement Drive/Archive 6": {
-"title": "Wikipedia talk:Article Creation and Improvement Drive/Archive 6",
-"language": "en",
-"ns": 5
-},
 "Wikipedia talk:Article titles/Archive 9": {
 "title": "Wikipedia talk:Article titles/Archive 9",
 "language": "en",
@@ -22156,6 +22181,11 @@
 },
 "Wikipedia talk:Articles for deletion/Log/2011 April 1": {
 "title": "Wikipedia talk:Articles for deletion/Log/2011 April 1",
+"language": "en",
+"ns": 5
+},
+"Wikipedia talk:Articles for improvement/Archive 2": {
+"title": "Wikipedia talk:Articles for improvement/Archive 2",
 "language": "en",
 "ns": 5
 },
@@ -22509,6 +22539,11 @@
 "language": "en",
 "ns": 5
 },
+"Wikipedia talk:WikiProject Portals/Design/Archive 3": {
+"title": "Wikipedia talk:WikiProject Portals/Design/Archive 3",
+"language": "en",
+"ns": 5
+},
 "Wikipedia talk:WikiProject Solar System/Archive 1": {
 "title": "Wikipedia talk:WikiProject Solar System/Archive 1",
 "language": "en",
@@ -22856,6 +22891,16 @@
 },
 "Wikipedia:Articles for deletion/Uranian": {
 "title": "Wikipedia:Articles for deletion/Uranian",
+"language": "en",
+"ns": 4
+},
+"Wikipedia:Articles for improvement": {
+"title": "Wikipedia:Articles for improvement",
+"language": "en",
+"ns": 4
+},
+"Wikipedia:Articles for improvement/Accomplishments": {
+"title": "Wikipedia:Articles for improvement/Accomplishments",
 "language": "en",
 "ns": 4
 },
@@ -25004,13 +25049,13 @@
 "language": "en",
 "ns": 4
 },
-"Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A46": {
-"title": "Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A46",
+"Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A47": {
+"title": "Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A47",
 "language": "en",
 "ns": 4
 },
-"Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A48": {
-"title": "Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A48",
+"Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A49": {
+"title": "Wikipedia:WikiProject Academic Journals/Journals cited by Wikipedia/A49",
 "language": "en",
 "ns": 4
 },
@@ -25363,6 +25408,11 @@
 "title": "Wikipedia:You can be named after your son",
 "language": "en",
 "ns": 4
+},
+"William B. McKinnon": {
+"title": "William B. McKinnon",
+"language": "en",
+"ns": 0
 },
 "William Henry Pickering": {
 "title": "William Henry Pickering",
