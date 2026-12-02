@@ -30,7 +30,7 @@ jobs:
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - id: set-matrix
-        run: echo "matrix=$(jq -c . < .github/workflows/matrix.json)" >> $GITHUB_OUTPUT
+        run: echo "matrix=$(jq -c -f .github/workflows/matrix.jq .github/workflows/matrix.json)" >> "$GITHUB_OUTPUT"
 
   code-quality:
     name: Code quality
@@ -67,9 +67,10 @@ jobs:
     needs: [code-quality, setup]
     runs-on: ${{ matrix.os }}
     strategy:
-      matrix:
-        os: ${{ fromJSON(needs.setup.outputs.matrix).os }}
-        python: ${{ fromJSON(needs.setup.outputs.matrix).python }}
+      # Run every combination even if one fails, so a single flaky or
+      # never-acquired runner does not cancel the rest of the matrix.
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.setup.outputs.matrix) }}
     steps:
       - name: Harden the runner (Audit all outbound calls)
         uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0

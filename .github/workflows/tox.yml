@@ -21,6 +21,7 @@ jobs:
     needs: setup
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         python: ${{ fromJSON(needs.setup.outputs.matrix).python }}
 
