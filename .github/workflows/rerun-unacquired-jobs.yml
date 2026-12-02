@@ -1,0 +1,75 @@
+name: Re-run jobs that never got a runner
+
+# GitHub-hosted runners (macOS arm64 in particular) sometimes run out of
+# capacity. The job then fails after ~15 minutes with "The job was not acquired
+# by Runner of type hosted even after multiple attempts" without running a
+# single step. This workflow re-runs the failed jobs of such a run, but only
+# when every failure is of that kind, and at most twice per run.
+#
+# No code from the triggering run is checked out or executed; the job only
+# reads job annotations and calls the re-run API.
+
+on:
+  # workflow_run runs with a write token even for fork PRs. That is safe here:
+  # nothing from the triggering run is checked out, executed or echoed (job and
+  # run names are attacker-controlled for fork PRs, so only numeric IDs are
+  # printed).
+  workflow_run: # zizmor: ignore[dangerous-triggers]
+    workflows:
+      - Check code quality
+      - Upload Python Package
+      - Tests - TOX
+      - CLI Integration Tests
+    types:
+      - completed
+
+permissions: {}
+
+jobs:
+  rerun:
+    name: Re-run unacquired jobs
+    if: >
+      github.event.workflow_run.conclusion == 'failure' &&
+      github.event.workflow_run.run_attempt < 3
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      checks: read
+    steps:
+      - name: Harden the runner (Audit all outbound calls)
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
+      - name: Re-run if every failure is an unacquired runner
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          JOBS=$(gh api "repos/$REPO/actions/runs/$RUN_ID/attempts/$ATTEMPT/jobs?per_page=100" \
+            --jq '.jobs[] | select(.conclusion == "failure" or .conclusion == "cancelled")
+                  | [.id, .conclusion] | @tsv')
+          UNACQUIRED=0
+          OTHER_FAILURES=0
+          while IFS=$'\t' read -r JOB_ID CONCLUSION; do
+            [ -n "$JOB_ID" ] || continue
+            if gh api "repos/$REPO/check-runs/$JOB_ID/annotations" --jq '.[].message' \
+                | grep -q "was not acquired by Runner"; then
+              echo "Not acquired: job $JOB_ID"
+              UNACQUIRED=$((UNACQUIRED + 1))
+            elif [ "$CONCLUSION" = "failure" ]; then
+              echo "Real failure: job $JOB_ID"
+              OTHER_FAILURES=$((OTHER_FAILURES + 1))
+            fi
+          done <<< "$JOBS"
+
+          if [ "$UNACQUIRED" -eq 0 ]; then
+            echo "No unacquired jobs in run $RUN_ID attempt $ATTEMPT - nothing to do."
+          elif [ "$OTHER_FAILURES" -gt 0 ]; then
+            echo "::warning::run $RUN_ID has $OTHER_FAILURES real failure(s) - not re-running."
+          else
+            echo "Re-running $UNACQUIRED unacquired job(s) of run $RUN_ID (attempt $ATTEMPT)."
+            gh run rerun "$RUN_ID" --failed --repo "$REPO"
+          fi

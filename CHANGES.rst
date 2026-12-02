@@ -1,6 +1,13 @@
 Changelog
 =========
 
+Unreleased
+----------
+
+* CI: test macOS only on the oldest and newest CPython, don't cancel the test matrix on the first failure, re-run jobs that never got a hosted runner, and add an ``All tests passed`` job to use as the single required status check - `PR 734`_
+
+.. _PR 734: https://github.com/martin-majlis/Wikipedia-API/pull/734
+
 0.16.0
 ----------
 
