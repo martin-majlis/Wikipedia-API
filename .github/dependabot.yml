@@ -29,6 +29,16 @@ updates:
         update-types:
           - "minor"
           - "patch"
+  # The hook revisions in .pre-commit-config.yaml. Local hooks run from uv.lock
+  # and are covered by the "uv" ecosystem above.
+  - package-ecosystem: "pre-commit"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      pre-commit:
+        patterns:
+          - "*"
   - package-ecosystem: "github-actions" # See documentation for possible values
     directory: "/" # Location of package manifests
     schedule:

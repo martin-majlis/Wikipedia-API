@@ -102,12 +102,6 @@ requirements-doc: process-readme
 requirements-build: process-readme
 	uv sync -v --group build
 
-update-pre-commit:
-	for repo in `grep "repo: " .pre-commit-config.yaml | grep http | cut -f5 -d" "`; do \
-		echo $$repo; \
-		uv run pre-commit autoupdate --repo "$${repo}"; \
-	done;
-
 pre-release-check: run-pre-commit run-type-check run-ruff run-coverage run-tox run-example-sync run-example-async run-validate-attributes-mappping
 	echo "Pre-release check was successful"
 
