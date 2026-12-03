@@ -4,7 +4,7 @@ Changelog
 Unreleased
 ----------
 
-* Dependabot: update the ``pre-commit`` hooks weekly, update ``gitleaks`` to v8.30.1, and remove ``make update-pre-commit`` - `PR 748`_
+* Dependabot: update the ``pre-commit`` hooks weekly, update ``gitleaks`` to v8.30.1, drop the ``prettier`` hook, whose repository is archived, and remove ``make update-pre-commit`` - `PR 748`_
 * Bump the development tools (``ruff`` 0.17.6, ``ty`` 0.0.114, ``pytest-asyncio`` 1.5.0, ``pytest-recording`` 0.15.0, ``anyio`` 4.16.0, ``types-setuptools``, and their indirect dependencies) and adjust the ``ty`` rule names and ``ty: ignore`` comments for the new diagnostics - `PR 745`_
 * Dependabot: update indirect dependencies in ``uv.lock``, group ``uv`` minor and patch updates, and name the security update group explicitly - `PR 737`_
 * DeepSource: drop the stale ``requirements.txt`` dependency file path - `PR 735`_
