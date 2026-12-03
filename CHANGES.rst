@@ -4,6 +4,7 @@ Changelog
 Unreleased
 ----------
 
+* Bump the development tools (``ruff`` 0.17.6, ``ty`` 0.0.114, ``pytest-asyncio`` 1.5.0, ``pytest-recording`` 0.15.0, ``anyio`` 4.16.0, ``types-setuptools``, and their indirect dependencies) and adjust the ``ty`` rule names and ``ty: ignore`` comments for the new diagnostics - `PR 745`_
 * Dependabot: update indirect dependencies in ``uv.lock``, group ``uv`` minor and patch updates, and name the security update group explicitly - `PR 737`_
 * DeepSource: drop the stale ``requirements.txt`` dependency file path - `PR 735`_
 * CI: test macOS only on the oldest and newest CPython, don't cancel the test matrix on the first failure, re-run jobs that never got a hosted runner, and add an ``All tests passed`` job to use as the single required status check - `PR 734`_
@@ -11,6 +12,7 @@ Unreleased
 * Extract ``make set-version`` from ``make prepare-release`` - `PR 733`_
 * Replace ``rst2html`` (removed from PyPI) with ``docutils`` in the ``build`` dependency group - `PR 733`_
 
+.. _PR 745: https://github.com/martin-majlis/Wikipedia-API/pull/745
 .. _PR 737: https://github.com/martin-majlis/Wikipedia-API/pull/737
 .. _PR 734: https://github.com/martin-majlis/Wikipedia-API/pull/734
 .. _PR 735: https://github.com/martin-majlis/Wikipedia-API/pull/735
