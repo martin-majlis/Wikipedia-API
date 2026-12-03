@@ -25,7 +25,9 @@ Getting Started
    Or install individual dependency groups:
 
    * **Runtime dependencies:** ``make requirements`` (installs core dependencies)
-   * **Dev dependencies:** ``make requirements-dev`` (installs ruff, coverage, ty, pre-commit, tox, etc.)
+   * **Dev dependencies:** ``make requirements-dev`` (installs ruff, coverage, ty, pre-commit, tox, etc.;
+     pre-commit and tox only on Python 3.11+, because the fixed releases of their
+     dependency ``filelock`` need it, so use Python 3.11+ for ``.venv/``)
    * **Doc dependencies:** ``make requirements-doc`` (installs sphinx)
    * **Build dependencies:** ``make requirements-build`` (installs rst2html, setuptools, wheel)
 
@@ -91,6 +93,9 @@ Multi-Python Testing
 Run the test suite against every supported Python version via tox::
 
     make run-tox
+
+tox itself needs Python 3.11+, but it still tests Python 3.10 when
+``python3.10`` is on ``PATH``.
 
 The supported versions are kept up to date by the weekly
 ``update-python-matrix.yml`` workflow, which opens an auto-merged PR when a new
