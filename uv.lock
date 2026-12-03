@@ -1788,7 +1788,11 @@ doc = [
 ]
 testing = [
     { name = "anyio", extra = ["trio"] },
+    { name = "pytest" },
+    { name = "pytest-asyncio" },
+    { name = "pytest-recording" },
     { name = "respx" },
+    { name = "vcrpy" },
 ]
 
 [package.metadata]
@@ -1825,7 +1829,11 @@ dev = [
 doc = [{ name = "sphinx", marker = "python_full_version >= '3.12'", specifier = "==9.1.0" }]
 testing = [
     { name = "anyio", extras = ["trio"], specifier = "==4.16.0" },
+    { name = "pytest", specifier = "==9.2.0" },
+    { name = "pytest-asyncio", specifier = "==1.5.0" },
+    { name = "pytest-recording", specifier = "==0.15.0" },
     { name = "respx", specifier = "==0.23.1" },
+    { name = "vcrpy", specifier = "==8.5.0" },
 ]
 
 [[package]]
