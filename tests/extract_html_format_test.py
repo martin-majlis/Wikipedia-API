@@ -143,6 +143,18 @@ class TestHtmlFormatExtracts:
         assert "<p>Text 1.2</p>" in page.text
         assert "Heading 1.2" in repr(heading)
 
+    def test_skipped_heading_levels_are_nested_below_lower_level(self):
+        page = self.wiki.page("Test_Skipped_Levels")
+        assert [s.title for s in page.sections] == ["A", "B"]
+        section_a, section_b = page.sections
+        # Two <h4> after an <h2> are siblings, not nested in each other.
+        assert [s.title for s in section_a.sections] == ["A.1", "A.2"]
+        assert section_a.sections[0].sections == []
+        # An <h4> after an <h5> belongs to the preceding <h2>.
+        assert [s.title for s in section_b.sections] == ["B.1", "B.2"]
+        assert section_b.sections[0].sections == []
+        assert section_b.sections[1].text == "<p>Text B.2</p>"
+
     def test_unclosed_heading_is_parsed_quickly(self):
         page = self.wiki.page("Test_Unclosed_Heading")
         started = time.monotonic()

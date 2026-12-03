@@ -249,6 +249,48 @@ _MOCK_DATA: dict[str, Any] = {
             },
         },
     },
+    "en:action=query&format=json&prop=extracts&redirects=1&titles=Test_Skipped_Levels&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test Skipped Levels",
+                    "extract": (
+                        "<p>Summary</p>\n"
+                        + "<h2>A</h2>\n<p>Text A</p>\n"
+                        + "<h4>A.1</h4>\n<p>Text A.1</p>\n"
+                        + "<h4>A.2</h4>\n<p>Text A.2</p>\n"
+                        + "<h2>B</h2>\n<p>Text B</p>\n"
+                        + "<h5>B.1</h5>\n<p>Text B.1</p>\n"
+                        + "<h4>B.2</h4>\n<p>Text B.2</p>"
+                    ),
+                }
+            },
+        },
+    },
+    "en:action=query&explaintext=1&exsectionformat=wiki&format=json&prop=extracts&redirects=1&titles=Test_Skipped_Levels&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test Skipped Levels",
+                    "extract": (
+                        "Summary\n\n"
+                        + "== A ==\nText A\n\n"
+                        + "==== A.1 ====\nText A.1\n\n"
+                        + "==== A.2 ====\nText A.2\n\n"
+                        + "== B ==\nText B\n\n"
+                        + "===== B.1 =====\nText B.1\n\n"
+                        + "==== B.2 ====\nText B.2"
+                    ),
+                }
+            },
+        },
+    },
     "en:action=query&format=json&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles&prop=info&redirects=1&titles=Test_1&": {
         "batchcomplete": "",
         "query": {

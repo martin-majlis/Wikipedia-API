@@ -95,3 +95,15 @@ class TestWikiFormatExtracts:
         self.maxDiff = None
         assert page.text == ("Summary text")
         assert page.summary == ("Summary text")
+
+    def test_skipped_heading_levels_are_nested_below_lower_level(self):
+        page = self.wiki.page("Test_Skipped_Levels")
+        assert [s.title for s in page.sections] == ["A", "B"]
+        section_a, section_b = page.sections
+        # Two level-3 headings after a level-1 heading are siblings.
+        assert [s.title for s in section_a.sections] == ["A.1", "A.2"]
+        assert section_a.sections[0].sections == []
+        # A level-3 heading after a level-4 one belongs to the level-1 heading.
+        assert [s.title for s in section_b.sections] == ["B.1", "B.2"]
+        assert section_b.sections[0].sections == []
+        assert section_b.sections[1].text == "Text B.2"
