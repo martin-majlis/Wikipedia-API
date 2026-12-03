@@ -4,6 +4,7 @@ Changelog
 Unreleased
 ----------
 
+* Security: upgrade ``certifi`` in ``uv.lock`` to 2026.11.20, which drops the compromised emSign root CA (GHSA-6q48-6c7w-9gw2) - `PR 736`_
 * DeepSource: drop the stale ``requirements.txt`` dependency file path - `PR 735`_
 * CI: test macOS only on the oldest and newest CPython, don't cancel the test matrix on the first failure, re-run jobs that never got a hosted runner, and add an ``All tests passed`` job to use as the single required status check - `PR 734`_
 * Keep the supported Python versions up to date with a weekly automated, auto-merged PR: CI matrix, ``tox.ini``, classifiers, ``requires-python``, ty/ruff/pyupgrade targets, and the code itself via pyupgrade; a change of the supported CPython versions also prepares a minor release that is published automatically once the PR is merged - `PR 733`_
@@ -12,6 +13,7 @@ Unreleased
 
 .. _PR 734: https://github.com/martin-majlis/Wikipedia-API/pull/734
 .. _PR 735: https://github.com/martin-majlis/Wikipedia-API/pull/735
+.. _PR 736: https://github.com/martin-majlis/Wikipedia-API/pull/736
 .. _PR 733: https://github.com/martin-majlis/Wikipedia-API/pull/733
 
 0.16.0
