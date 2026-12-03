@@ -9,6 +9,26 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    # Also update the indirect dependencies pinned in uv.lock, not only the
+    # ones listed in pyproject.toml.
+    allow:
+      - dependency-type: "all"
+    groups:
+      # Security fixes. The explicit name replaces the implicit "uv" group,
+      # which Dependabot kept tying to the already merged PR 687.
+      uv-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+      # One weekly PR for minor and patch updates, so that indirect
+      # dependencies do not open a PR each. Major updates stay separate.
+      uv-minor-patch:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
   - package-ecosystem: "github-actions" # See documentation for possible values
     directory: "/" # Location of package manifests
     schedule:

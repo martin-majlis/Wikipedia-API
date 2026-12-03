@@ -4,12 +4,14 @@ Changelog
 Unreleased
 ----------
 
+* Dependabot: update indirect dependencies in ``uv.lock``, group ``uv`` minor and patch updates, and name the security update group explicitly - `PR 737`_
 * DeepSource: drop the stale ``requirements.txt`` dependency file path - `PR 735`_
 * CI: test macOS only on the oldest and newest CPython, don't cancel the test matrix on the first failure, re-run jobs that never got a hosted runner, and add an ``All tests passed`` job to use as the single required status check - `PR 734`_
 * Keep the supported Python versions up to date with a weekly automated, auto-merged PR: CI matrix, ``tox.ini``, classifiers, ``requires-python``, ty/ruff/pyupgrade targets, and the code itself via pyupgrade; a change of the supported CPython versions also prepares a minor release that is published automatically once the PR is merged - `PR 733`_
 * Extract ``make set-version`` from ``make prepare-release`` - `PR 733`_
 * Replace ``rst2html`` (removed from PyPI) with ``docutils`` in the ``build`` dependency group - `PR 733`_
 
+.. _PR 737: https://github.com/martin-majlis/Wikipedia-API/pull/737
 .. _PR 734: https://github.com/martin-majlis/Wikipedia-API/pull/734
 .. _PR 735: https://github.com/martin-majlis/Wikipedia-API/pull/735
 .. _PR 733: https://github.com/martin-majlis/Wikipedia-API/pull/733
