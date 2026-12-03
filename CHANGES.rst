@@ -4,7 +4,7 @@ Changelog
 Unreleased
 ----------
 
-* Security: update the development dependency ``filelock`` to 4.3.2 on Python 3.11 and later, which fixes its known vulnerabilities; Python 3.10 moves to 4.1.0, the newest release it can install, which is still affected - `PR 755`_
+* Security: update the development dependency ``filelock`` to 4.3.2 on Python 3.11 and later, which fixes its known vulnerabilities; Python 3.10 stays on 3.32.7, which is still affected, because no fixed release supports it - `PR 755`_
 * Dependabot: update the ``pre-commit`` hooks weekly, update ``gitleaks`` to v8.30.1, drop the ``prettier`` hook, whose repository is archived, and remove ``make update-pre-commit`` - `PR 748`_
 * Define the version of each Python tool only once, in ``pyproject.toml``: the ``ruff`` pre-commit hooks run the locked ``ruff``, and tox installs the pinned ``testing`` dependency group - `PR 747`_
 * Bump the development tools (``ruff`` 0.17.6, ``ty`` 0.0.114, ``pytest-asyncio`` 1.5.0, ``pytest-recording`` 0.15.0, ``anyio`` 4.16.0, ``types-setuptools``, and their indirect dependencies) and adjust the ``ty`` rule names and ``ty: ignore`` comments for the new diagnostics - `PR 745`_
