@@ -266,16 +266,16 @@ class TestSearchEnums:
 
         # Enums should be immutable
         with pytest.raises(AttributeError):
-            SearchProp.SIZE = "invalid"
+            SearchProp.SIZE = "invalid"  # ty: ignore[invalid-assignment]
 
         with pytest.raises(AttributeError):
-            SearchInfo.TOTAL_HITS = "invalid"
+            SearchInfo.TOTAL_HITS = "invalid"  # ty: ignore[invalid-assignment]
 
         with pytest.raises(AttributeError):
-            SearchWhat.TEXT = "invalid"
+            SearchWhat.TEXT = "invalid"  # ty: ignore[invalid-assignment]
 
         with pytest.raises(AttributeError):
-            SearchQiProfile.ENGINE_AUTO_SELECT = "invalid"
+            SearchQiProfile.ENGINE_AUTO_SELECT = "invalid"  # ty: ignore[invalid-assignment]
 
     def test_enum_completeness(self):
         """Test all expected enum values are present."""
