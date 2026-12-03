@@ -199,6 +199,56 @@ _MOCK_DATA: dict[str, Any] = {
             },
         },
     },
+    "en:action=query&format=json&prop=extracts&redirects=1&titles=Test_H1&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test H1",
+                    "extract": (
+                        "<p>Summary</p>\n"
+                        + "<h1>Heading 1</h1>\n"
+                        + "<p>Text 1</p>\n"
+                        + "<h4>Heading 1.1</h4>\n"
+                        + "<p>Text 1.1</p>\n"
+                        + "<h3>Heading 1.2</h3>\n"
+                        + "<p>Text 1.2</p>"
+                    ),
+                }
+            },
+        },
+    },
+    "en:action=query&format=json&prop=extracts&redirects=1&titles=Test_Unclosed_Heading&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test Unclosed Heading",
+                    "extract": ("<p>Summary</p>\n<h2>" + " " * 80),
+                }
+            },
+        },
+    },
+    "en:action=query&format=json&prop=extracts&redirects=1&titles=Test_Padded_Heading&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test Padded Heading",
+                    "extract": (
+                        "<p>Summary</p>\n  <h2><span></span>  <span id='a'>  <span></span>  "
+                        + "Padded  </span><span>Edit</span></h2>\n<p>Text</p>"
+                    ),
+                }
+            },
+        },
+    },
     "en:action=query&format=json&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles&prop=info&redirects=1&titles=Test_1&": {
         "batchcomplete": "",
         "query": {

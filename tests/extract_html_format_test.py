@@ -1,3 +1,5 @@
+import time
+
 import wikipediaapi
 from tests.mock_data import user_agent
 from tests.mock_data import wikipedia_api_request
@@ -131,3 +133,26 @@ class TestHtmlFormatExtracts:
             "<h3>Section with Edit</h3>\n" + "<p>Text for section with edit\n\n\n</p>"
         )
         assert page.text == expected
+
+    def test_h1_heading_is_not_its_own_subsection(self):
+        page = self.wiki.page("Test_H1")
+        assert [s.title for s in page.sections] == ["Heading 1"]
+        heading = page.sections[0]
+        assert heading.level == 0
+        assert [s.title for s in heading.sections] == ["Heading 1.1", "Heading 1.2"]
+        assert "<p>Text 1.2</p>" in page.text
+        assert "Heading 1.2" in repr(heading)
+
+    def test_unclosed_heading_is_parsed_quickly(self):
+        page = self.wiki.page("Test_Unclosed_Heading")
+        started = time.monotonic()
+        assert page.sections == []
+        # Backtracking in the heading pattern used to take several seconds here.
+        assert time.monotonic() - started < 1
+        assert page.summary == "<p>Summary</p>\n<h2>"
+
+    def test_heading_padded_with_spaces(self):
+        page = self.wiki.page("Test_Padded_Heading")
+        assert [s.title for s in page.sections] == ["Padded"]
+        assert page.summary == "<p>Summary</p>"
+        assert page.sections[0].text == "<p>Text</p>"

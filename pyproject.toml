@@ -59,6 +59,11 @@ build = [
     "twine==7.0.0",
     "wheel==0.48.0",
 ]
+# Fuzzing, see fuzz/. Kept out of dev, because atheris publishes wheels only for
+# some platforms.
+fuzz = [
+    "atheris==3.1.0; python_version >= '3.12' and sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
 # Everything needed to run the tests; used by tox.ini and included in dev.
 testing = [
     "anyio[trio]==4.16.0",

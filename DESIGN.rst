@@ -857,6 +857,36 @@ Strongly-typed enums for API parameters:
   the wiki client and require no network call on the page itself.
 
 
+Fuzzing
+-------
+
+The code that handles data received from the server is fuzzed with
+`Atheris <https://github.com/google/atheris>`_.  The targets live in
+``fuzz/`` and never touch the network:
+
+* ``fuzz_extracts.py`` — splitting of wiki and HTML extracts into the
+  summary and the section tree.
+* ``fuzz_responses.py`` — the ``_build_*`` response parsers and the
+  pagination in the dispatch helpers.
+* ``fuzz_http.py`` — title handling and the processing of status codes,
+  headers, and response bodies, which may only raise
+  ``WikipediaException`` subclasses.
+
+``.github/workflows/fuzz.yml`` runs every target for 60 seconds on pull
+requests and pushes to ``master``, and for 5 minutes once a week.  An
+input that makes a target fail is uploaded as a workflow artifact; add a
+regression test based on it to ``tests/``.
+
+To run the targets locally::
+
+    make requirements-fuzz
+    make run-fuzz FUZZ_TIME=60
+
+``atheris`` is in the separate ``fuzz`` dependency group, which is
+installed only on x86-64 Linux with Python 3.12 or newer, because it does
+not publish wheels for all supported platforms.
+
+
 Command Line Interface
 ---------------------
 

@@ -1,3 +1,6 @@
+# Inputs that made a fuzz target fail
+fuzz/artifacts/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
