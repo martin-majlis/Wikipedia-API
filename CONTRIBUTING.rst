@@ -118,6 +118,14 @@ This runs ruff (lint + format), ty, pyupgrade, and other checks (trailing whites
 
     make run-pre-commit
 
+Tool Versions
+~~~~~~~~~~~~~
+
+The versions of the Python tools (ruff, ty, pyupgrade, pytest, ...) are pinned
+only in ``pyproject.toml`` and locked in ``uv.lock``. The pre-commit hooks run
+them via ``uv run`` and tox installs the ``testing`` dependency group, so do not
+repeat a version in ``.pre-commit-config.yaml`` or ``tox.ini``.
+
 Individual Checks
 ~~~~~~~~~~~~~~~~~
 

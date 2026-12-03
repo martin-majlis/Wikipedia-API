@@ -26,17 +26,21 @@ repos:
     hooks:
       - id: prettier
 
-  - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: "v0.15.9"
+  # Python tools run from the uv environment, so that their versions are
+  # defined only once, in pyproject.toml / uv.lock.
+  - repo: local
     hooks:
       - id: ruff
+        name: ruff
+        entry: uv run ruff check --force-exclude
+        language: system
         args: [--fix]
         types: [file, python]
       - id: ruff-format
+        name: ruff format
+        entry: uv run ruff format --force-exclude
+        language: system
         types: [file, python]
-
-  - repo: local
-    hooks:
       - id: ty
         name: Run ty
         entry: uv run ty check wikipediaapi/ tests/
