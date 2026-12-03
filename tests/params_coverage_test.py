@@ -17,7 +17,7 @@ class TestParamsCoverage:
     def test_base_params_bool_true(self):
         """Test line 79: boolean True handling."""
         params = _BaseParams()
-        params.test_bool = True  # ty: ignore[unresolved-attribute]
+        params.test_bool = True  # ty: ignore[missing-attribute]
         params.FIELD_MAP = {"test_bool": "test_bool"}  # ty: ignore[invalid-attribute-access]
         result = params.to_api()
         assert result["test_bool"] == "1"
@@ -25,7 +25,7 @@ class TestParamsCoverage:
     def test_base_params_bool_false(self):
         """Test boolean False handling (should not be included)."""
         params = _BaseParams()
-        params.test_bool = False  # ty: ignore[unresolved-attribute]
+        params.test_bool = False  # ty: ignore[missing-attribute]
         params.FIELD_MAP = {"test_bool": "test_bool"}  # ty: ignore[invalid-attribute-access]
         result = params.to_api()
         assert "test_bool" not in result
@@ -38,7 +38,7 @@ class TestParamsCoverage:
             VALUE = "test_value"
 
         params = _BaseParams()
-        params.test_enum = TestEnum.VALUE  # ty: ignore[unresolved-attribute]
+        params.test_enum = TestEnum.VALUE  # ty: ignore[missing-attribute]
         params.FIELD_MAP = {"test_enum": "test_enum"}  # ty: ignore[invalid-attribute-access]
         result = params.to_api()
         assert result["test_enum"] == "test_value"
