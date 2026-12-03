@@ -32,27 +32,27 @@ classifiers = [
 ]
 requires-python = ">=3.10"
 dependencies = [
-    "click==8.5.0",
-    "httpx==0.28.1",
+    "click==8.5.1",
+    "httpx==0.29.0",
     "tenacity==9.2.1",
 ]
 
 [dependency-groups]
 dev = [
     "coverage==7.16.2",
-    "ruff==0.17.2",
-    "ty==0.0.80",
+    "ruff==0.17.6",
+    "ty==0.0.113",
     "pre-commit==4.6.2",
     "pygments==2.21.0",
     "pyupgrade==3.21.2",
     "pytest==9.2.0",
-    "pytest-asyncio==1.4.1",
+    "pytest-asyncio==1.5.0",
     "pytest-cov==7.1.0",
     "tox==4.65.0",
-    "anyio[trio]==4.15.1",
+    "anyio[trio]==4.16.0",
     "respx==0.23.1",
-    "types-setuptools==84.0.0.20261006",
-    "pytest-recording==0.14.0",
+    "types-setuptools==84.2.0.20261122",
+    "pytest-recording==0.15.0",
     "vcrpy==8.5.0",
 ]
 doc = [
@@ -65,7 +65,7 @@ build = [
     "wheel==0.48.0",
 ]
 testing = [
-    "anyio[trio]==4.15.1",
+    "anyio[trio]==4.16.0",
     "respx==0.23.1",
 ]
 
