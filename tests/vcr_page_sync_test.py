@@ -91,20 +91,19 @@ class TestVcrPageInfoProps:
     @pytest.mark.vcr
     def test_fullurl(self, sync_wiki):
         page = sync_wiki.page("Python_(programming_language)")
-        assert isinstance(page.fullurl, str)
-        assert "wikipedia.org" in page.fullurl
+        assert page.fullurl == "https://en.wikipedia.org/wiki/Python_(programming_language)"
 
     @pytest.mark.vcr
     def test_editurl(self, sync_wiki):
         page = sync_wiki.page("Python_(programming_language)")
-        assert isinstance(page.editurl, str)
-        assert "wikipedia.org" in page.editurl
+        assert page.editurl == (
+            "https://en.wikipedia.org/w/index.php?title=Python_(programming_language)&action=edit"
+        )
 
     @pytest.mark.vcr
     def test_canonicalurl(self, sync_wiki):
         page = sync_wiki.page("Python_(programming_language)")
-        assert isinstance(page.canonicalurl, str)
-        assert "wikipedia.org" in page.canonicalurl
+        assert page.canonicalurl == "https://en.wikipedia.org/wiki/Python_(programming_language)"
 
     @pytest.mark.vcr
     def test_readable(self, sync_wiki):

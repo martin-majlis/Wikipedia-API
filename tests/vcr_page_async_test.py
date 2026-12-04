@@ -98,22 +98,21 @@ class TestVcrAsyncPageInfoProps:
     async def test_fullurl(self, async_wiki):
         page = async_wiki.page("Python_(programming_language)")
         fullurl = await page.fullurl
-        assert isinstance(fullurl, str)
-        assert "wikipedia.org" in fullurl
+        assert fullurl == "https://en.wikipedia.org/wiki/Python_(programming_language)"
 
     @pytest.mark.vcr
     async def test_editurl(self, async_wiki):
         page = async_wiki.page("Python_(programming_language)")
         editurl = await page.editurl
-        assert isinstance(editurl, str)
-        assert "wikipedia.org" in editurl
+        assert editurl == (
+            "https://en.wikipedia.org/w/index.php?title=Python_(programming_language)&action=edit"
+        )
 
     @pytest.mark.vcr
     async def test_canonicalurl(self, async_wiki):
         page = async_wiki.page("Python_(programming_language)")
         curl = await page.canonicalurl
-        assert isinstance(curl, str)
-        assert "wikipedia.org" in curl
+        assert curl == "https://en.wikipedia.org/wiki/Python_(programming_language)"
 
     @pytest.mark.vcr
     async def test_readable(self, async_wiki):
