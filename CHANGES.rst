@@ -4,7 +4,6 @@ Changelog
 Unreleased
 ----------
 
-* CI: restrict the ``GITHUB_TOKEN`` permissions: nothing or read-only at the workflow level, write scopes only on the jobs that need them, and no ``contents: write`` for recording the CLI fixtures and updating the Python version matrix - `PR 753`_
 * Dependabot: update the ``pre-commit`` hooks weekly, update ``gitleaks`` to v8.30.1, drop the ``prettier`` hook, whose repository is archived, and remove ``make update-pre-commit`` - `PR 748`_
 * Define the version of each Python tool only once, in ``pyproject.toml``: the ``ruff`` pre-commit hooks run the locked ``ruff``, and tox installs the pinned ``testing`` dependency group - `PR 747`_
 * Bump the development tools (``ruff`` 0.17.6, ``ty`` 0.0.114, ``pytest-asyncio`` 1.5.0, ``pytest-recording`` 0.15.0, ``anyio`` 4.16.0, ``types-setuptools``, and their indirect dependencies) and adjust the ``ty`` rule names and ``ty: ignore`` comments for the new diagnostics - `PR 745`_
@@ -15,7 +14,6 @@ Unreleased
 * Extract ``make set-version`` from ``make prepare-release`` - `PR 733`_
 * Replace ``rst2html`` (removed from PyPI) with ``docutils`` in the ``build`` dependency group - `PR 733`_
 
-.. _PR 753: https://github.com/martin-majlis/Wikipedia-API/pull/753
 .. _PR 748: https://github.com/martin-majlis/Wikipedia-API/pull/748
 .. _PR 747: https://github.com/martin-majlis/Wikipedia-API/pull/747
 .. _PR 745: https://github.com/martin-majlis/Wikipedia-API/pull/745
