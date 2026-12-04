@@ -185,7 +185,7 @@ make requirements-all
 Or install individual dependency groups:
 
 - **Runtime dependencies:** `make requirements` (installs core dependencies)
-- **Dev dependencies:** `make requirements-dev` (installs ruff, coverage, ty, pre-commit, tox, etc.)
+- **Dev dependencies:** `make requirements-dev` (installs ruff, coverage, ty, pre-commit, tox, etc.; pre-commit and tox only on Python 3.11+, because the fixed releases of their dependency `filelock` need it)
 - **Doc dependencies:** `make requirements-doc` (installs sphinx)
 - **Build dependencies:** `make requirements-build` (installs rst2html, setuptools, wheel)
 
@@ -385,7 +385,7 @@ Common issues to fix:
 make run-tox
 ```
 
-Runs the test suite against Python 3.10–3.14 via tox.
+Runs the test suite against Python 3.10–3.14 via tox. tox runs only on Python 3.11+, but still tests Python 3.10.
 
 ## Lint & Type Checking
 

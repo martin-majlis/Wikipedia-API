@@ -50,6 +50,12 @@ jobs:
         with:
           persist-credentials: false
 
+      # pre-commit is installed only on Python 3.11+ (see pyproject.toml).
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.x"
+
       - name: Set up uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
@@ -76,6 +82,8 @@ jobs:
       - name: Upgrade code to the new minimum Python
         run: |
           make requirements-dev
+          # Fail here if pre-commit is missing; `|| true` below would hide it.
+          uv run pre-commit --version
           # The hooks exit non-zero when they modify files; that is expected.
           uv run pre-commit run pyupgrade --all-files || true
           uv run pre-commit run ruff --all-files || true

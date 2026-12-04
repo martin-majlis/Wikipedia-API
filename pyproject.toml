@@ -42,11 +42,13 @@ dev = [
     "coverage==7.16.2",
     "ruff==0.17.6",
     "ty==0.0.114",
-    "pre-commit==4.6.2",
+    # pre-commit and tox pull in filelock, whose fixed releases (>= 4.2.1) need
+    # Python 3.11. On Python 3.10 only the tests run (see tox.yml).
+    "pre-commit==4.6.2; python_version >= '3.11'",
     "pygments==2.21.0",
     "pyupgrade==3.21.2",
     "pytest-cov==7.1.0",
-    "tox==4.65.0",
+    "tox==4.65.0; python_version >= '3.11'",
     "types-setuptools==84.2.0.20261122",
     {include-group = "testing"},
 ]
@@ -68,6 +70,11 @@ testing = [
     "respx==0.23.1",
     "vcrpy==8.5.0",
 ]
+
+[tool.uv]
+# Keep vulnerable filelock releases out of uv.lock. If a dependency ever needs
+# filelock on Python 3.10, `uv lock` fails instead of locking a vulnerable one.
+constraint-dependencies = ["filelock>=4.2.1"]
 
 [project.urls]
 Homepage = "https://github.com/martin-majlis/Wikipedia-API"

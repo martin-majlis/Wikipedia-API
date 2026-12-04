@@ -62,9 +62,11 @@ run-tox:
 	uv run tox --version
 	uv run tox
 
+# tox and pre-commit are installed only on Python 3.11+ (see pyproject.toml);
+# run them from a 3.11+ environment, tox still tests Python 3.10.
 run-tox-ci:
 	uv run tox --version
-	uv run tox -e py
+	uv run tox -e $(or $(TOX_ENV),py)
 
 run-coverage:
 	uv run pytest --cov=wikipediaapi --cov-report=term-missing --cov-report=xml tests/

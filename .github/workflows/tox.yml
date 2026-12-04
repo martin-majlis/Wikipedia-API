@@ -7,6 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.set-matrix.outputs.matrix }}
+      host-python: ${{ steps.set-matrix.outputs.host-python }}
     steps:
       - name: Harden the runner (Audit all outbound calls)
         uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
@@ -15,7 +16,13 @@ jobs:
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - id: set-matrix
-        run: echo "matrix=$(jq -c . < .github/workflows/matrix.json)" >> $GITHUB_OUTPUT
+        run: |
+          echo "matrix=$(jq -c . < .github/workflows/matrix.json)" >> "$GITHUB_OUTPUT"
+          # tox runs on the newest CPython: it is not installed on Python 3.10
+          # (see pyproject.toml), so it creates the test environment for the
+          # matrix version from this host instead of running on it.
+          echo "host-python=$(jq -r '[.python[] | select(startswith("pypy") | not)] | last' \
+            .github/workflows/matrix.json)" >> "$GITHUB_OUTPUT"
 
   build:
     needs: setup
@@ -35,7 +42,10 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: ${{ matrix.python }}
+          # The last version is the default `python`, which runs tox.
+          python-version: |
+            ${{ matrix.python }}
+            ${{ needs.setup.outputs.host-python }}
       - name: Set up uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
@@ -44,5 +54,7 @@ jobs:
       - name: Install Tox and any other packages
         run: make requirements-dev
       - name: Run Tox
-        # Run tox using the version of Python in `PATH`
-        run: make run-tox-ci
+        # Test the matrix version: "3.10" -> py310, "pypy3.10" -> pypy310
+        env:
+          PYTHON: ${{ matrix.python }}
+        run: make run-tox-ci TOX_ENV="$(echo "$PYTHON" | sed -E 's/^([0-9])/py\1/; s/\.//')"
