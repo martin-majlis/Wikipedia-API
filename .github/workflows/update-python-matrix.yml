@@ -36,8 +36,8 @@ jobs:
       group: update-python-matrix
       cancel-in-progress: false
     permissions:
-      contents: write
-      pull-requests: write
+      contents: read # checkout; the branch is pushed and merged with BOT_PAT
+      pull-requests: write # approve the PR opened with BOT_PAT
     env:
       MATRIX_BRANCH: automated/update-python-matrix
     steps:
