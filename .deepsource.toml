@@ -8,6 +8,8 @@ test_patterns = [
 
 exclude_patterns = [
   'tests/**',
+  # Fuzz targets are test code: they assert invariants and call internals.
+  'fuzz/**',
   'example_sync.py',
   'example_async.py'
 ]

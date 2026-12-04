@@ -18,6 +18,7 @@ Makefile targets
 * ``make run-tests`` - run unit tests (pytest)
 * ``make run-tests-integration`` - run VCR integration tests (pytest)
 * ``make run-coverage`` - run code coverage (pytest-cov)
+* ``make requirements-fuzz`` and ``make run-fuzz FUZZ_TIME=60`` - run each fuzz target in ``fuzz/`` for the given number of seconds (x86-64 Linux, Python 3.12+; see ``DESIGN.rst``)
 * ``make pypi-html`` - generates single HTML documentation into ``pypi-doc.html``
 * ``make html`` - generates HTML documentation similar to RTFD into folder ``_build/html/``
 * ``make prepare-release VERSION='1.2.3'`` - bumps version files, runs full pre-release checks, and opens a PR from a ``release/1.2.3`` branch

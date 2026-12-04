@@ -127,3 +127,29 @@ class TestAsyncHTTPClientRetry:
         result = await self.client._get("en", {"action": "query"})
         assert result == success
         assert route.call_count == 2
+
+
+class TestAsyncMalformedResponses:
+    """Hostile response data must only raise library exceptions."""
+
+    def setup_method(self):
+        self.client = AsyncHTTPClient(user_agent, "en", max_retries=0, retry_wait=0.0)
+
+    @pytest.mark.parametrize(
+        "retry_after",
+        [b"\xb2", b"9" * 400, b"9" * 5000, b"-1", b"Wed, 21 Oct 2015 07:28:00 GMT"],
+    )
+    @respx.mock
+    async def test_unusable_retry_after_is_ignored(self, retry_after):
+        respx.get(API_URL).mock(
+            return_value=httpx.Response(429, headers=[(b"Retry-After", retry_after)])
+        )
+        with pytest.raises(wikipediaapi.WikiRateLimitError) as exc_info:
+            await self.client._get("en", {"action": "query"})
+        assert exc_info.value.retry_after is None
+
+    @respx.mock
+    async def test_deeply_nested_json_raises_invalid_json(self):
+        respx.get(API_URL).mock(return_value=httpx.Response(200, content=b"[" * 200_000))
+        with pytest.raises(wikipediaapi.WikiInvalidJsonError):
+            await self.client._get("en", {"action": "query"})

@@ -199,6 +199,98 @@ _MOCK_DATA: dict[str, Any] = {
             },
         },
     },
+    "en:action=query&format=json&prop=extracts&redirects=1&titles=Test_H1&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test H1",
+                    "extract": (
+                        "<p>Summary</p>\n"
+                        + "<h1>Heading 1</h1>\n"
+                        + "<p>Text 1</p>\n"
+                        + "<h4>Heading 1.1</h4>\n"
+                        + "<p>Text 1.1</p>\n"
+                        + "<h3>Heading 1.2</h3>\n"
+                        + "<p>Text 1.2</p>"
+                    ),
+                }
+            },
+        },
+    },
+    "en:action=query&format=json&prop=extracts&redirects=1&titles=Test_Unclosed_Heading&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test Unclosed Heading",
+                    "extract": ("<p>Summary</p>\n<h2>" + " " * 80),
+                }
+            },
+        },
+    },
+    "en:action=query&format=json&prop=extracts&redirects=1&titles=Test_Padded_Heading&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test Padded Heading",
+                    "extract": (
+                        "<p>Summary</p>\n  <h2><span></span>  <span id='a'>  <span></span>  "
+                        + "Padded  </span><span>Edit</span></h2>\n<p>Text</p>"
+                    ),
+                }
+            },
+        },
+    },
+    "en:action=query&format=json&prop=extracts&redirects=1&titles=Test_Skipped_Levels&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test Skipped Levels",
+                    "extract": (
+                        "<p>Summary</p>\n"
+                        + "<h2>A</h2>\n<p>Text A</p>\n"
+                        + "<h4>A.1</h4>\n<p>Text A.1</p>\n"
+                        + "<h4>A.2</h4>\n<p>Text A.2</p>\n"
+                        + "<h2>B</h2>\n<p>Text B</p>\n"
+                        + "<h5>B.1</h5>\n<p>Text B.1</p>\n"
+                        + "<h4>B.2</h4>\n<p>Text B.2</p>"
+                    ),
+                }
+            },
+        },
+    },
+    "en:action=query&explaintext=1&exsectionformat=wiki&format=json&prop=extracts&redirects=1&titles=Test_Skipped_Levels&": {
+        "batchcomplete": "",
+        "query": {
+            "pages": {
+                "4": {
+                    "pageid": 4,
+                    "ns": 0,
+                    "title": "Test Skipped Levels",
+                    "extract": (
+                        "Summary\n\n"
+                        + "== A ==\nText A\n\n"
+                        + "==== A.1 ====\nText A.1\n\n"
+                        + "==== A.2 ====\nText A.2\n\n"
+                        + "== B ==\nText B\n\n"
+                        + "===== B.1 =====\nText B.1\n\n"
+                        + "==== B.2 ====\nText B.2"
+                    ),
+                }
+            },
+        },
+    },
     "en:action=query&format=json&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles&prop=info&redirects=1&titles=Test_1&": {
         "batchcomplete": "",
         "query": {

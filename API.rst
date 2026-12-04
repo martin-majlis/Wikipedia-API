@@ -302,7 +302,8 @@ constructor parameters:
 * ``max_retries`` (default: ``3``) - maximum number of retry attempts; set to ``0`` to disable
 * ``retry_wait`` (default: ``1.0``) - base wait time in seconds; actual wait is ``retry_wait * 2^attempt``
 
-For HTTP 429, the ``Retry-After`` header is honored when present.
+For HTTP 429, the ``Retry-After`` header is honored when it contains a number of seconds
+(at most 9 digits); otherwise the exponential backoff is used.
 
 Non-retryable errors (HTTP 4xx other than 429, invalid JSON) raise immediately.
 

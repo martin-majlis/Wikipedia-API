@@ -28,6 +28,8 @@ USER_AGENT = (
 
 MIN_USER_AGENT_LEN = 5
 MAX_LANG_LEN = 5
+# Longer ``Retry-After`` values are ignored; they would overflow the sleep call.
+MAX_RETRY_AFTER_DIGITS = 9
 
 log = logging.getLogger(__name__)
 
@@ -179,7 +181,7 @@ class BaseHTTPClient(ABC):
           (with ``retry_after`` from ``Retry-After`` header)
         * ``>= 500`` → :class:`~wikipediaapi.WikiHttpError`
         * other non-200 → :class:`~wikipediaapi.WikiHttpError`
-        * ``200`` with invalid JSON →
+        * ``200`` with invalid or too deeply nested JSON →
           :class:`~wikipediaapi.WikiInvalidJsonError`
 
         :param r: ``httpx.Response`` object
@@ -190,19 +192,33 @@ class BaseHTTPClient(ABC):
         :raises WikiInvalidJsonError: when 200 body is not valid JSON
         """
         if r.status_code == 429:
-            retry_after = r.headers.get("Retry-After")
-            raise WikiRateLimitError(
-                url,
-                int(retry_after) if retry_after and retry_after.isdigit() else None,
-            )
+            raise WikiRateLimitError(url, self._parse_retry_after(r.headers.get("Retry-After")))
         if r.status_code >= 500:
             raise WikiHttpError(r.status_code, url)
         if r.status_code != 200:
             raise WikiHttpError(r.status_code, url)
         try:
             return r.json()  # type: ignore[no-any-return]
-        except ValueError as err:
+        except (ValueError, RecursionError) as err:
+            # RecursionError: the body is nested too deeply to be decoded
             raise WikiInvalidJsonError(url) from err
+
+    @staticmethod
+    def _parse_retry_after(value: str | None) -> int | None:
+        """
+        Parse the value of a ``Retry-After`` header given in seconds.
+
+        :param value: raw header value, or ``None`` when the header is absent
+        :return: number of seconds, or ``None`` when the value is not a
+            plain non-negative integer of a usable size (e.g. an HTTP date)
+        """
+        if not value or len(value) > MAX_RETRY_AFTER_DIGITS:
+            return None
+        # str.isdigit() alone also accepts characters such as "\u00b2",
+        # which int() rejects.
+        if not (value.isascii() and value.isdigit()):
+            return None
+        return int(value)
 
     @staticmethod
     def _check_and_correct_params(
