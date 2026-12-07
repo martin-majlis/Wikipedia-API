@@ -46,7 +46,7 @@ repos:
         name: Run pyupgrade
         entry: uv run pyupgrade
         language: system
-        args: ["--py310"]
+        args: ["--py311-plus"]
         types: [file, python]
   - repo: https://github.com/gitleaks/gitleaks
     rev: v8.30.1

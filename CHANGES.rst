@@ -1,9 +1,10 @@
 Changelog
 =========
 
-Unreleased
+0.17.0
 ----------
 
+* Add support for Python 3.15; drop support for end-of-life Python 3.10 - supported versions are now Python 3.11-3.15 (``requires-python >= 3.11``)
 * Fix ``<h1>`` headings in HTML extracts causing ``RecursionError``, catastrophic backtracking on runs of spaces in HTML headings, wrong nesting of sections when heading levels are skipped, and unusable ``Retry-After`` values and deeply nested JSON raising non-library exceptions - `PR 756`_
 * Dependabot: update the ``pre-commit`` hooks weekly, update ``gitleaks`` to v8.30.1, drop the ``prettier`` hook, whose repository is archived, and remove ``make update-pre-commit`` - `PR 748`_
 * Define the version of each Python tool only once, in ``pyproject.toml``: the ``ruff`` pre-commit hooks run the locked ``ruff``, and tox installs the pinned ``testing`` dependency group - `PR 747`_
