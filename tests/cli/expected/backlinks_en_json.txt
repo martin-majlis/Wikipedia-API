@@ -1324,6 +1324,11 @@
 "language": "en",
 "ns": 0
 },
+"243 Ida": {
+"title": "243 Ida",
+"language": "en",
+"ns": 0
+},
 "2839 Annette": {
 "title": "2839 Annette",
 "language": "en",
@@ -2951,6 +2956,11 @@
 },
 "Draft:Minnie's Midnight Massacre (2026 horror film)": {
 "title": "Draft:Minnie's Midnight Massacre (2026 horror film)",
+"language": "en",
+"ns": 118
+},
+"Draft:SDSS J074521.78+734336.1": {
+"title": "Draft:SDSS J074521.78+734336.1",
 "language": "en",
 "ns": 118
 },
@@ -7789,6 +7799,11 @@
 "language": "en",
 "ns": 100
 },
+"Portal:Physics": {
+"title": "Portal:Physics",
+"language": "en",
+"ns": 100
+},
 "Portal:Physics/2012 Selected pictures": {
 "title": "Portal:Physics/2012 Selected pictures",
 "language": "en",
@@ -9539,13 +9554,13 @@
 "language": "en",
 "ns": 1
 },
-"Talk:List of minor planets/Archive 1": {
-"title": "Talk:List of minor planets/Archive 1",
+"Talk:List of minor planets: 134001–135000": {
+"title": "Talk:List of minor planets: 134001–135000",
 "language": "en",
 "ns": 1
 },
-"Talk:List of minor planets: 134001–135000": {
-"title": "Talk:List of minor planets: 134001–135000",
+"Talk:Lists of minor planets/Archive 1": {
+"title": "Talk:Lists of minor planets/Archive 1",
 "language": "en",
 "ns": 1
 },
@@ -16939,6 +16954,11 @@
 "language": "en",
 "ns": 2
 },
+"User:Kirpi Dikenlizâde": {
+"title": "User:Kirpi Dikenlizâde",
+"language": "en",
+"ns": 2
+},
 "User:Kirrydragons/Books/Astronomy Sweg": {
 "title": "User:Kirrydragons/Books/Astronomy Sweg",
 "language": "en",
@@ -20239,6 +20259,11 @@
 "language": "en",
 "ns": 2
 },
+"User:Space Asparagus/sandbox/List of Celestial Bodies of Interest": {
+"title": "User:Space Asparagus/sandbox/List of Celestial Bodies of Interest",
+"language": "en",
+"ns": 2
+},
 "User:Spaceinvaderscrab": {
 "title": "User:Spaceinvaderscrab",
 "language": "en",
@@ -22536,11 +22561,6 @@
 },
 "Wikipedia talk:WikiProject Medicine/Archive 152": {
 "title": "Wikipedia talk:WikiProject Medicine/Archive 152",
-"language": "en",
-"ns": 5
-},
-"Wikipedia talk:WikiProject Portals/Design/Archive 3": {
-"title": "Wikipedia talk:WikiProject Portals/Design/Archive 3",
 "language": "en",
 "ns": 5
 },
