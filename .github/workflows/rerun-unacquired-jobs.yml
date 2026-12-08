@@ -40,8 +40,8 @@ jobs:
     # Room for the back-off sleep below (at most 10 minutes) plus the API calls.
     timeout-minutes: 15
     permissions:
-      actions: write
-      checks: read
+      actions: write # list the run's jobs and re-run the failed ones
+      checks: read # read the job annotations
     steps:
       - name: Harden the runner (Audit all outbound calls)
         uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0

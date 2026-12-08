@@ -1,5 +1,6 @@
 """Integration tests for CLI commands using Click's testing utilities."""
 
+import json
 from unittest.mock import MagicMock
 from unittest.mock import patch
 
@@ -512,7 +513,9 @@ class TestCLICommands:
         )
 
         assert result.exit_code == 0
-        assert '"imageinfo_url": "https://example.com/Image1.jpg"' in result.output
+        assert json.loads(result.output) == {
+            "Image 1": {"title": "Image 1", "imageinfo_url": "https://example.com/Image1.jpg"}
+        }
 
     @patch("wikipediaapi.commands.image_commands.create_wikipedia_instance")
     @patch("wikipediaapi.commands.image_commands.get_page_images")

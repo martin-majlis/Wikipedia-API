@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "Wikipedia-API"
-version = "0.16.0"
+version = "0.17.0"
 description = "Python Wrapper for Wikipedia"
 readme = {file = "README_processed.rst", content-type = "text/x-rst"}
 license = {text = "MIT"}
@@ -18,11 +18,11 @@ classifiers = [
     "Intended Audience :: Developers",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: Implementation :: CPython",
     "Programming Language :: Python :: Implementation :: PyPy",
     "License :: OSI Approved :: MIT License",
@@ -30,30 +30,25 @@ classifiers = [
     "Topic :: Communications :: Email",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "click==8.5.0",
-    "httpx==0.28.1",
+    "click==8.5.1",
+    "httpx==0.29.0",
     "tenacity==9.2.1",
 ]
 
 [dependency-groups]
 dev = [
     "coverage==7.16.2",
-    "ruff==0.17.2",
-    "ty==0.0.80",
+    "ruff==0.17.6",
+    "ty==0.0.114",
     "pre-commit==4.6.2",
     "pygments==2.21.0",
     "pyupgrade==3.21.2",
-    "pytest==9.2.0",
-    "pytest-asyncio==1.4.1",
     "pytest-cov==7.1.0",
     "tox==4.65.0",
-    "anyio[trio]==4.15.1",
-    "respx==0.23.1",
-    "types-setuptools==84.0.0.20261006",
-    "pytest-recording==0.14.0",
-    "vcrpy==8.5.0",
+    "types-setuptools==84.2.0.20261122",
+    {include-group = "testing"},
 ]
 doc = [
     "sphinx==9.1.0; python_version >= '3.12'",
@@ -64,9 +59,19 @@ build = [
     "twine==7.0.0",
     "wheel==0.48.0",
 ]
+# Fuzzing, see fuzz/. Kept out of dev, because atheris publishes wheels only for
+# some platforms.
+fuzz = [
+    "atheris==3.1.0; python_version >= '3.12' and sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+# Everything needed to run the tests; used by tox.ini and included in dev.
 testing = [
-    "anyio[trio]==4.15.1",
+    "anyio[trio]==4.16.0",
+    "pytest==9.2.0",
+    "pytest-asyncio==1.5.0",
+    "pytest-recording==0.15.0",
     "respx==0.23.1",
+    "vcrpy==8.5.0",
 ]
 
 [project.urls]
@@ -130,7 +135,7 @@ packages = ["wikipediaapi"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "W", "F", "B", "C4", "ASYNC", "I"]
@@ -172,7 +177,7 @@ markers = [
 
 
 [tool.ty.environment]
-python-version = "3.10"
+python-version = "3.11"
 
 # Make ty more lenient for complex async resource patterns
 # These would require major architectural refactoring to fix properly
@@ -180,7 +185,7 @@ python-version = "3.10"
 [tool.ty.rules]
 # Disable strict rules that cause issues with complex async patterns
 "invalid-argument-type" = "warn"
-"invalid-return-type" = "warn"
-"unresolved-attribute" = "warn"
+"invalid-explicit-return" = "warn"
+"missing-attribute" = "warn"
 "invalid-await" = "warn"
-"empty-body" = "warn"
+"invalid-implicit-return-in-function-with-stub-body" = "warn"

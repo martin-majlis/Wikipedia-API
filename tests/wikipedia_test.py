@@ -101,7 +101,7 @@ class TestWikipedia:
         def mock_get(language, params):
             return {"query": {"pages": {"-1": {}}}}
 
-        wiki._get = mock_get  # ty: ignore[invalid-assignment]
+        wiki._get = mock_get
 
         result = wiki.extracts(page)
         assert result == ""
@@ -121,7 +121,7 @@ class TestWikipedia:
         def mock_get(language, params):
             return {"query": {"pages": {"-1": {}}}}
 
-        wiki._get = mock_get  # ty: ignore[invalid-assignment]
+        wiki._get = mock_get
 
         result = wiki.info(page)
         assert result == page
@@ -138,7 +138,7 @@ class TestWikipedia:
         def mock_get(language, params):
             return {"query": {"pages": {"-1": {}}}}
 
-        wiki._get = mock_get  # ty: ignore[invalid-assignment]
+        wiki._get = mock_get
 
         result = wiki.langlinks(page)
         assert result == {}
@@ -158,7 +158,7 @@ class TestWikipedia:
         def mock_get(language, params):
             return {"query": {"pages": {"-1": {}}}}
 
-        wiki._get = mock_get  # ty: ignore[invalid-assignment]
+        wiki._get = mock_get
 
         result = wiki.links(page)
         assert result == {}
@@ -178,7 +178,7 @@ class TestWikipedia:
         def mock_get(language, params):
             return {"query": {"pages": {"-1": {}}}}
 
-        wiki._get = mock_get  # ty: ignore[invalid-assignment]
+        wiki._get = mock_get
 
         result = wiki.backlinks(page)
         assert result == {}
@@ -195,7 +195,7 @@ class TestWikipedia:
         def mock_get(language, params):
             return {"query": {"pages": {"-1": {}}}}
 
-        wiki._get = mock_get  # ty: ignore[invalid-assignment]
+        wiki._get = mock_get
 
         result = wiki.categories(page)
         assert result == {}
@@ -212,7 +212,7 @@ class TestWikipedia:
         def mock_get(language, params):
             return {"query": {"pages": {"-1": {}}}}
 
-        wiki._get = mock_get  # ty: ignore[invalid-assignment]
+        wiki._get = mock_get
 
         result = wiki.categorymembers(page)
         assert result == {}

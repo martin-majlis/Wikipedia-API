@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Wikipedia-API is a Python wrapper for the MediaWiki API. It provides both synchronous (`Wikipedia`) and asynchronous (`AsyncWikipedia`) clients. Published on PyPI as `wikipedia-api`. Requires Python 3.10+.
+Wikipedia-API is a Python wrapper for the MediaWiki API. It provides both synchronous (`Wikipedia`) and asynchronous (`AsyncWikipedia`) clients. Published on PyPI as `wikipedia-api`. Requires Python 3.11+.
 
 ## Commands
 

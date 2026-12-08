@@ -33,9 +33,14 @@ _PageP = TypeVar("_PageP", bound=BaseWikipediaPage)
 
 RE_SECTION = {
     ExtractFormat.WIKI: re.compile(r"\n\n *(==+) (.*?) (==+) *\n"),
+    # No two parts of this pattern may be able to consume the same run of spaces,
+    # otherwise malformed input causes catastrophic backtracking. Therefore a
+    # match cannot start in the middle of a run (``(?<! )``), every run is
+    # consumed as a whole (``(?! )``), and spaces after the title are left in
+    # group 5, which is stripped by ``_create_section``.
     ExtractFormat.HTML: re.compile(
-        r"\n? *<h([1-9])[^>]*?>(<span[^>]*></span>)? *"
-        + "(<span[^>]*>)? *(<span[^>]*></span>)? *(.*?) *"
+        r"\n?(?<! ) *<h([1-9])[^>]*?>(<span[^>]*></span>)? *(?! )"
+        + r"(?:(<span[^>]*>) *(?! ))?(?:(<span[^>]*></span>) *(?! ))?(.*?)"
         + "(</span>)?(<span>Edit</span>)?</h[1-9]>\n?"
         #                  ^^^^
         # Example page with 'Edit' erroneous links: https://bit.ly/2ui4FWs
@@ -276,20 +281,13 @@ class BaseWikipediaResource(ABC):
                 section._text = (extract["extract"][prev_pos : match.start()]).strip()
 
             section = self._create_section(match)
-            sec_level = section.level + 1
 
-            if sec_level > len(section_stack):
-                section_stack.append(section)
-            elif sec_level == len(section_stack):
+            # The parent is the closest preceding heading of a lower level, or
+            # the page itself (always at the bottom of the stack).
+            while len(section_stack) > 1 and section_stack[-1].level >= section.level:
                 section_stack.pop()
-                section_stack.append(section)
-            else:
-                for _ in range(len(section_stack) - sec_level + 1):
-                    section_stack.pop()
-                section_stack.append(section)
-
-            section_stack[len(section_stack) - 2]._section.append(section)
-            # section_stack[sec_level - 1]._section.append(section)
+            section_stack[-1]._section.append(section)
+            section_stack.append(section)
 
             prev_pos = match.end()
             page._section_mapping[section.title].append(section)

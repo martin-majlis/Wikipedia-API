@@ -33,6 +33,17 @@ run-tests-integration:
 	uv run pytest tests/vcr_page_sync_test.py tests/vcr_page_async_test.py tests/vcr_wiki_client_sync_test.py tests/vcr_wiki_client_async_test.py tests/vcr_pages_dict_sync_test.py tests/vcr_pages_dict_async_test.py --record-mode=none -v
 	$(MAKE) extract-vcr-json
 
+# Seconds spent on each fuzz target; needs "make requirements-fuzz".
+FUZZ_TIME ?= 60
+
+run-fuzz:
+	mkdir -p fuzz/artifacts
+	for name in extracts responses http; do \
+		uv run --no-sync python fuzz/fuzz_$$name.py -max_total_time=$(FUZZ_TIME) \
+			-max_len=4096 -timeout=10 -print_final_stats=1 \
+			-artifact_prefix=fuzz/artifacts/$$name- || exit 1; \
+	done
+
 run-test-cli-verify:
 	uv run ./tests/cli/test_cli.sh verify
 
@@ -96,17 +107,14 @@ requirements: process-readme
 requirements-dev: process-readme
 	uv sync -v --group dev
 
+requirements-fuzz: process-readme
+	uv sync -v --locked --no-default-groups --group fuzz
+
 requirements-doc: process-readme
 	uv sync -v --group doc
 
 requirements-build: process-readme
 	uv sync -v --group build
-
-update-pre-commit:
-	for repo in `grep "repo: " .pre-commit-config.yaml | grep http | cut -f5 -d" "`; do \
-		echo $$repo; \
-		uv run pre-commit autoupdate --repo "$${repo}"; \
-	done;
 
 pre-release-check: run-pre-commit run-type-check run-ruff run-coverage run-tox run-example-sync run-example-async run-validate-attributes-mappping
 	echo "Pre-release check was successful"

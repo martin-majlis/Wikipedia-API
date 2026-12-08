@@ -1,10 +1,15 @@
 Changelog
 =========
 
-Unreleased
+0.17.0
 ----------
 
 * Security: upgrade ``certifi`` in ``uv.lock`` to 2026.11.20, which drops the ``emSign ECC Root CA - G3`` root, under which intermediate CA keys were compromised (GHSA-6q48-6c7w-9gw2) - `PR 736`_
+* Add support for Python 3.15; drop support for end-of-life Python 3.10 - supported versions are now Python 3.11-3.15 (``requires-python >= 3.11``)
+* Fix ``<h1>`` headings in HTML extracts causing ``RecursionError``, catastrophic backtracking on runs of spaces in HTML headings, wrong nesting of sections when heading levels are skipped, and unusable ``Retry-After`` values and deeply nested JSON raising non-library exceptions - `PR 756`_
+* Dependabot: update the ``pre-commit`` hooks weekly, update ``gitleaks`` to v8.30.1, drop the ``prettier`` hook, whose repository is archived, and remove ``make update-pre-commit`` - `PR 748`_
+* Define the version of each Python tool only once, in ``pyproject.toml``: the ``ruff`` pre-commit hooks run the locked ``ruff``, and tox installs the pinned ``testing`` dependency group - `PR 747`_
+* Bump the development tools (``ruff`` 0.17.6, ``ty`` 0.0.114, ``pytest-asyncio`` 1.5.0, ``pytest-recording`` 0.15.0, ``anyio`` 4.16.0, ``types-setuptools``, and their indirect dependencies) and adjust the ``ty`` rule names and ``ty: ignore`` comments for the new diagnostics - `PR 745`_
 * Dependabot: update indirect dependencies in ``uv.lock``, group ``uv`` minor and patch updates, and name the security update group explicitly - `PR 737`_
 * DeepSource: drop the stale ``requirements.txt`` dependency file path - `PR 735`_
 * CI: test macOS only on the oldest and newest CPython, don't cancel the test matrix on the first failure, re-run jobs that never got a hosted runner, and add an ``All tests passed`` job to use as the single required status check - `PR 734`_
@@ -12,6 +17,10 @@ Unreleased
 * Extract ``make set-version`` from ``make prepare-release`` - `PR 733`_
 * Replace ``rst2html`` (removed from PyPI) with ``docutils`` in the ``build`` dependency group - `PR 733`_
 
+.. _PR 756: https://github.com/martin-majlis/Wikipedia-API/pull/756
+.. _PR 748: https://github.com/martin-majlis/Wikipedia-API/pull/748
+.. _PR 747: https://github.com/martin-majlis/Wikipedia-API/pull/747
+.. _PR 745: https://github.com/martin-majlis/Wikipedia-API/pull/745
 .. _PR 737: https://github.com/martin-majlis/Wikipedia-API/pull/737
 .. _PR 734: https://github.com/martin-majlis/Wikipedia-API/pull/734
 .. _PR 735: https://github.com/martin-majlis/Wikipedia-API/pull/735

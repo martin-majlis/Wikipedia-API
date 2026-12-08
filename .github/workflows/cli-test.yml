@@ -105,8 +105,8 @@ jobs:
       group: cli-fixtures-record
       cancel-in-progress: false
     permissions:
-      contents: write
-      pull-requests: write
+      contents: read # checkout; the branch is pushed and merged with BOT_PAT
+      pull-requests: write # approve the PR opened with BOT_PAT
     env:
       FIXTURES_BRANCH: automated/update-cli-fixtures
     steps:

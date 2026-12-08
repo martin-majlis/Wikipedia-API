@@ -226,21 +226,25 @@ class TestExceptionHierarchy:
 
     def test_exception_messages(self):
         e = wikipediaapi.WikiHttpError(404, "http://example.com")
-        assert "404" in str(e)
-        assert "http://example.com" in str(e)
+        assert e.status_code == 404
+        assert e.url == "http://example.com"
+        assert str(e) == "(404, 'http://example.com')"
 
         e = wikipediaapi.WikiRateLimitError("http://example.com", retry_after=5)
         assert e.retry_after == 5
         assert e.status_code == 429
 
         e = wikipediaapi.WikiHttpTimeoutError("http://example.com")
-        assert "http://example.com" in str(e)
+        assert e.url == "http://example.com"
+        assert str(e) == "http://example.com"
 
         e = wikipediaapi.WikiInvalidJsonError("http://example.com")
-        assert "http://example.com" in str(e)
+        assert e.url == "http://example.com"
+        assert str(e) == "http://example.com"
 
         e = wikipediaapi.WikiConnectionError("http://example.com")
-        assert "http://example.com" in str(e)
+        assert e.url == "http://example.com"
+        assert str(e) == "http://example.com"
 
     def test_exceptions_do_not_expose_httpx(self):
         """Ensure our exceptions don't inherit from httpx exceptions."""
