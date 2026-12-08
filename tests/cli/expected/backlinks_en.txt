@@ -263,6 +263,7 @@
 21st century
 22 Kalliope
 229762 Gǃkúnǁʼhòmdímà
+243 Ida
 2839 Annette
 28978 Ixion
 2I/Borisov
@@ -589,6 +590,7 @@ Draft:2025 EA16
 Draft:Hangorer Kanna
 Draft:List of arachnoids on Venus
 Draft:Minnie's Midnight Massacre (2026 horror film)
+Draft:SDSS J074521.78+734336.1
 Draft:The list of dwarf planet candidates
 Draft:William M. Grundy
 Dragonaut: The Resonance
@@ -1556,6 +1558,7 @@ Portal:Outer space/Selected article/30
 Portal:Outer space/Selected article/34
 Portal:Outer space/Selected article/39
 Portal:Outer space/Selected article/7
+Portal:Physics
 Portal:Physics/2012 Selected pictures
 Portal:Physics/News/Archive
 Portal:Physics/Selected images
@@ -1906,8 +1909,8 @@ Talk:List of largest empires/Archive 10
 Talk:List of largest empires/Archive 7
 Talk:List of largest empires/Archive 9
 Talk:List of minor planets and comets visited by spacecraft
-Talk:List of minor planets/Archive 1
 Talk:List of minor planets: 134001–135000
+Talk:Lists of minor planets/Archive 1
 Talk:Lists of planets
 Talk:Makemake/Archive 1
 Talk:Mandarin Chinese/Archive 2
@@ -3386,6 +3389,7 @@ User:Kingoftheworld134
 User:Kirakiwibug
 User:Kiraroshi1976
 User:Kirkmona
+User:Kirpi Dikenlizâde
 User:Kirrydragons/Books/Astronomy Sweg
 User:Kithburd/Userboxes
 User:Kiwi-chan
@@ -4046,6 +4050,7 @@ User:SoulCandy/Books/Solar System
 User:Soulrevolution
 User:Sourav bhattacharyya
 User:SoylentPurple/sandbox
+User:Space Asparagus/sandbox/List of Celestial Bodies of Interest
 User:Spaceinvaderscrab
 User:Spacepotato/Unsorted
 User:Spaokobb/sandbox/sandbox2
@@ -4506,7 +4511,6 @@ Wikipedia talk:WikiProject Languages/Archive 3
 Wikipedia talk:WikiProject Law/Archive 18
 Wikipedia talk:WikiProject Mathematics/Archive/2011/Sep
 Wikipedia talk:WikiProject Medicine/Archive 152
-Wikipedia talk:WikiProject Portals/Design/Archive 3
 Wikipedia talk:WikiProject Solar System/Archive 1
 Wikipedia talk:WikiProject Solar System/Archive 3
 Wikipedia talk:WikiProject Spaceflight/Timeline of spaceflight working group/Archive 1

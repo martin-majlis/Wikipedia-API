@@ -489,6 +489,11 @@
 "language": "en",
 "ns": 0
 },
+"Atmosphere": {
+"title": "Atmosphere",
+"language": "en",
+"ns": 0
+},
 "Atmosphere of Earth": {
 "title": "Atmosphere of Earth",
 "language": "en",
@@ -964,6 +969,11 @@
 "language": "en",
 "ns": 0
 },
+"Climate science": {
+"title": "Climate science",
+"language": "en",
+"ns": 0
+},
 "Climate system": {
 "title": "Climate system",
 "language": "en",
@@ -971,11 +981,6 @@
 },
 "Climate variability and change": {
 "title": "Climate variability and change",
-"language": "en",
-"ns": 0
-},
-"Climatology": {
-"title": "Climatology",
 "language": "en",
 "ns": 0
 },
@@ -6151,11 +6156,6 @@
 },
 "Water distribution on Earth": {
 "title": "Water distribution on Earth",
-"language": "en",
-"ns": 0
-},
-"Water hemisphere": {
-"title": "Water hemisphere",
 "language": "en",
 "ns": 0
 },

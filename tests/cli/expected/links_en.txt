@@ -96,6 +96,7 @@ Asymptotic giant branch
 Aten asteroid
 Atira asteroid
 Atlantic Ocean
+Atmosphere
 Atmosphere of Earth
 Atmospheric chemistry
 Atmospheric circulation
@@ -191,9 +192,9 @@ Claude Jaupart
 Climate
 Climate change
 Climate region
+Climate science
 Climate system
 Climate variability and change
-Climatology
 Cloud
 Cloud cover
 Co-orbital configuration
@@ -1229,7 +1230,6 @@ WMO
 Walter H. F. Smith
 Water cycle
 Water distribution on Earth
-Water hemisphere
 Water vapor
 Wayback Machine
 Weather

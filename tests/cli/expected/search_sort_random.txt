@@ -1,85 +1,85 @@
 {
-"totalhits": 6117,
+"totalhits": 6123,
 "pages": [
 {
-"title": "Scope resolution operator",
-"pageid": 9334188,
-"size": 6623,
-"wordcount": 631,
-"timestamp": "2026-11-20T17:57:21Z",
-"snippet": "::. In some languages, notably those influenced by Modula-3 (including <span class=\"searchmatch\">Python</span> and Go), modules are objects, and scope resolution within modules is a special"
+"title": "TensorFlow Hub",
+"pageid": 81330704,
+"size": 5052,
+"wordcount": 409,
+"timestamp": "2026-11-29T00:29:58Z",
+"snippet": " 2018 (2018-03-06) Stable release 0.16.1 / January 30, 2024 Written in <span class=\"searchmatch\">Python</span> Operating system cross-platform Platform TensorFlow Type Machine learning"
 },
 {
-"title": "Singin' in the Rain",
-"pageid": 1883157,
-"size": 67085,
-"wordcount": 7159,
-"timestamp": "2026-11-30T08:59:19Z",
-"snippet": "from the film. 2005 – The dance to the title song is parodied in the Monty <span class=\"searchmatch\">Python</span> Broadway musical Spamalot in the dance break to &quot;Always Look on the Bright"
+"title": "Peter Murphy (musician)",
+"pageid": 6391602,
+"size": 84664,
+"wordcount": 10253,
+"timestamp": "2026-11-22T02:08:18Z",
+"snippet": "Secret Camera&quot; with Eddie Branch. One of the tracks called &quot;Socrates The <span class=\"searchmatch\">Python</span>&quot; was improvised. Rogers explained this improvisation: &quot;That was pretty much"
 },
 {
-"title": "Continuous test-driven development",
-"pageid": 40949331,
-"size": 3852,
-"wordcount": 375,
-"timestamp": "2026-10-06T20:24:17Z",
-"snippet": "for JavaScript/TypeScript/CoffeeScript PyCrunch — continuous testing for <span class=\"searchmatch\">Python</span>, with PyCharm plugin Madeyski, L. and Kawalerowicz, M. Continuous Test-Driven"
+"title": "Multiple inheritance",
+"pageid": 19550,
+"size": 21414,
+"wordcount": 2491,
+"timestamp": "2026-07-09T20:32:23Z",
+"snippet": "Multiple inheritance is a feature of some object-oriented computer <span class=\"searchmatch\">programming</span> languages in which an object or class can inherit features from more than"
 },
 {
-"title": "Schwartzian transform",
-"pageid": 1345537,
-"size": 13331,
-"wordcount": 1705,
-"timestamp": "2026-11-12T15:33:10Z",
-"snippet": "applied solely to Perl <span class=\"searchmatch\">programming</span> for a number of years, but it has later been adopted by some users of other languages, such as <span class=\"searchmatch\">Python</span>, to refer to similar"
+"title": "Twitch Plays Pokémon",
+"pageid": 41975031,
+"size": 87568,
+"wordcount": 5886,
+"timestamp": "2026-12-03T22:02:56Z",
+"snippet": "colloquially known as the &quot;Streamer&quot;, consisting of an IRC bot written in <span class=\"searchmatch\">Python</span> and the Game Boy emulator VisualBoyAdvance. The script captures specific"
 },
 {
-"title": "Alfred I. duPont–Columbia University Award",
-"pageid": 366684,
-"size": 91208,
-"wordcount": 10055,
-"timestamp": "2026-11-17T04:27:57Z",
-"snippet": "documentary <span class=\"searchmatch\">programming</span> WCCO, Minneapolis, Minnesota, David Moore, &quot;Moore on Sunday&quot; WCCO Radio, Minneapolis, for news and documentary <span class=\"searchmatch\">programming</span> WGBH, Boston"
+"title": "User story",
+"pageid": 2656549,
+"size": 32410,
+"wordcount": 3200,
+"timestamp": "2026-12-03T20:55:29Z",
+"snippet": "published the first edition of the book Extreme <span class=\"searchmatch\">Programming</span> Explained, introducing Extreme <span class=\"searchmatch\">Programming</span> (XP), and the usage of user stories in the planning"
 },
 {
-"title": "Levene's test",
-"pageid": 4833235,
-"size": 8926,
-"wordcount": 942,
-"timestamp": "2026-11-18T21:15:09Z",
-"snippet": "localized variance discrepancies. Many spreadsheet <span class=\"searchmatch\">programs</span> and statistics packages, such as R, <span class=\"searchmatch\">Python</span>, Stata, Julia, and MATLAB include implementations"
+"title": "Comparison of parser generators",
+"pageid": 3959734,
+"size": 54567,
+"wordcount": 1185,
+"timestamp": "2026-11-09T03:11:49Z",
+"snippet": "&quot;The REX Parser Generator supports C, C++, Java, JavaScript, C#, Go, Haxe, <span class=\"searchmatch\">Python</span>, Scala, Typescript, XQuery, and XSLT&quot;. &quot;The SLK Parser Generator supports"
 },
 {
-"title": "Fast Walsh–Hadamard transform",
-"pageid": 17548051,
-"size": 3294,
-"wordcount": 312,
-"timestamp": "2026-02-03T01:52:15Z",
-"snippet": "In computational mathematics, the Hadamard ordered fast Walsh–Hadamard transform (FWHTh) is an efficient algorithm to compute the Walsh–Hadamard transform"
+"title": "De Wolfe Music",
+"pageid": 15164295,
+"size": 18746,
+"wordcount": 2072,
+"timestamp": "2026-06-12T05:23:42Z",
+"snippet": "library has been used in a number of well-known productions, including Monty <span class=\"searchmatch\">Python</span>, Emmanuelle, Dawn of the Dead, American Gangster, The Simpsons Movie, Death"
 },
 {
-"title": "Semgrep",
-"pageid": 66589695,
-"size": 8981,
-"wordcount": 730,
-"timestamp": "2026-11-28T23:36:12Z",
-"snippet": "open-source static code analysis tool semgrep, which supports over 30 <span class=\"searchmatch\">programming</span> languages. The name is a combination of semantic and grep, which refers"
+"title": "Television Centre, London",
+"pageid": 670465,
+"size": 62467,
+"wordcount": 6868,
+"timestamp": "2026-11-12T08:51:41Z",
+"snippet": "Britain&#039;s best known television programmes including Fawlty Towers, Monty <span class=\"searchmatch\">Python&#039;s</span> Flying Circus, Blue Peter, Absolutely Fabulous, the original Doctor Who"
 },
 {
-"title": "Sparse distributed memory",
-"pageid": 33547203,
-"size": 57317,
-"wordcount": 7381,
-"timestamp": "2026-12-01T14:01:54Z",
-"snippet": "Java: http://ccrg.cs.memphis.edu/framework.html <span class=\"searchmatch\">Python</span> implementation: https://github.com/msbrogli/sdm <span class=\"searchmatch\">Python</span> and OpenCL implementation: https://github"
+"title": "Node.js",
+"pageid": 26415635,
+"size": 42164,
+"wordcount": 3875,
+"timestamp": "2026-11-28T20:34:27Z",
+"snippet": "development around a single <span class=\"searchmatch\">programming</span> language, as opposed to using different languages for the server- versus client-side <span class=\"searchmatch\">programming</span>. Node.js has an event-driven"
 },
 {
-"title": "Parallel algorithm",
-"pageid": 148840,
-"size": 8397,
-"wordcount": 999,
-"timestamp": "2026-11-26T14:15:14Z",
-"snippet": "Borzunov, Sergei (2020). The discrete math workbook: a companion manual using <span class=\"searchmatch\">Python</span>. Texts in Computer Science (2nd ed.). Cham, Switzerland: Springer Naturel"
+"title": "Jeepney",
+"pageid": 884965,
+"size": 44232,
+"wordcount": 4549,
+"timestamp": "2026-10-24T12:30:25Z",
+"snippet": "Cup, in particular the Manila host city logo, features a jeepney. Monty <span class=\"searchmatch\">Python</span> member Michael Palin drove a jeepney while in the Philippines for his 1997"
 }
 ],
 "suggestion": "python programing"
