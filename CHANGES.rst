@@ -4,6 +4,7 @@ Changelog
 0.17.0
 ----------
 
+* Security: upgrade ``certifi`` in ``uv.lock`` to 2026.11.20, which drops the ``emSign ECC Root CA - G3`` root, under which intermediate CA keys were compromised (GHSA-6q48-6c7w-9gw2) - `PR 736`_
 * Add support for Python 3.15; drop support for end-of-life Python 3.10 - supported versions are now Python 3.11-3.15 (``requires-python >= 3.11``)
 * Fix ``<h1>`` headings in HTML extracts causing ``RecursionError``, catastrophic backtracking on runs of spaces in HTML headings, wrong nesting of sections when heading levels are skipped, and unusable ``Retry-After`` values and deeply nested JSON raising non-library exceptions - `PR 756`_
 * Dependabot: update the ``pre-commit`` hooks weekly, update ``gitleaks`` to v8.30.1, drop the ``prettier`` hook, whose repository is archived, and remove ``make update-pre-commit`` - `PR 748`_
@@ -23,6 +24,7 @@ Changelog
 .. _PR 737: https://github.com/martin-majlis/Wikipedia-API/pull/737
 .. _PR 734: https://github.com/martin-majlis/Wikipedia-API/pull/734
 .. _PR 735: https://github.com/martin-majlis/Wikipedia-API/pull/735
+.. _PR 736: https://github.com/martin-majlis/Wikipedia-API/pull/736
 .. _PR 733: https://github.com/martin-majlis/Wikipedia-API/pull/733
 
 0.16.0

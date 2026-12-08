@@ -4,7 +4,9 @@ name: Re-run jobs that never got a runner
 # capacity. The job then fails after ~15 minutes with "The job was not acquired
 # by Runner of type hosted even after multiple attempts" without running a
 # single step. This workflow re-runs the failed jobs of such a run, but only
-# when every failure is of that kind, and at most twice per run.
+# when every failure is of that kind, and at most four times per run (five attempts in total):
+# the oldest and newest CPython must be tested on macOS, so a capacity
+# shortage should not fail the run after one or two unlucky attempts.
 #
 # No code from the triggering run is checked out or executed; the job only
 # reads job annotations and calls the re-run API.
@@ -30,8 +32,13 @@ jobs:
     name: Re-run unacquired jobs
     if: >
       github.event.workflow_run.conclusion == 'failure' &&
-      github.event.workflow_run.run_attempt < 3
+      github.event.workflow_run.run_attempt < 5
     runs-on: ubuntu-latest
+    concurrency:
+      group: rerun-${{ github.event.workflow_run.id }}
+      cancel-in-progress: false
+    # Room for the back-off sleep below (at most 10 minutes) plus the API calls.
+    timeout-minutes: 15
     permissions:
       actions: write # list the run's jobs and re-run the failed ones
       checks: read # read the job annotations
@@ -50,11 +57,17 @@ jobs:
         run: |
           JOBS=$(gh api "repos/$REPO/actions/runs/$RUN_ID/attempts/$ATTEMPT/jobs?per_page=100" \
             --jq '.jobs[] | select(.conclusion == "failure" or .conclusion == "cancelled")
-                  | [.id, .conclusion] | @tsv')
+                  | [.id, .conclusion, .name] | @tsv')
           UNACQUIRED=0
           OTHER_FAILURES=0
-          while IFS=$'\t' read -r JOB_ID CONCLUSION; do
+          while IFS=$'\t' read -r JOB_ID CONCLUSION JOB_NAME; do
             [ -n "$JOB_ID" ] || continue
+            # Aggregator jobs only fail because a matrix job did not succeed;
+            # they are re-run together with it, so they are not real failures.
+            if [ "$JOB_NAME" = "All tests passed" ]; then
+              echo "Skipping aggregator job $JOB_ID"
+              continue
+            fi
             if gh api "repos/$REPO/check-runs/$JOB_ID/annotations" --jq '.[].message' \
                 | grep -q "was not acquired by Runner"; then
               echo "Not acquired: job $JOB_ID"
@@ -70,6 +83,21 @@ jobs:
           elif [ "$OTHER_FAILURES" -gt 0 ]; then
             echo "::warning::run $RUN_ID has $OTHER_FAILURES real failure(s) - not re-running."
           else
+            # Back off before retrying (5, then 10 minutes), so macOS capacity
+            # has time to recover; GitHub's own ~15 minute acquire timeout
+            # cannot be configured.
+            DELAY=$((ATTEMPT * 300))
+            [ "$DELAY" -le 600 ] || DELAY=600
+            echo "Waiting ${DELAY}s before re-running."
+            sleep "$DELAY"
+            # Someone may have re-run the run (or a newer attempt may exist)
+            # while we slept; then there is nothing left for us to do.
+            CURRENT=$(gh api "repos/$REPO/actions/runs/$RUN_ID" \
+              --jq '[.run_attempt, .status] | @tsv')
+            if [ "$CURRENT" != "$(printf '%s\tcompleted' "$ATTEMPT")" ]; then
+              echo "Run $RUN_ID changed while waiting - not re-running."
+              exit 0
+            fi
             echo "Re-running $UNACQUIRED unacquired job(s) of run $RUN_ID (attempt $ATTEMPT)."
             gh run rerun "$RUN_ID" --failed --repo "$REPO"
           fi
