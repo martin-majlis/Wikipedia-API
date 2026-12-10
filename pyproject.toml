@@ -39,14 +39,14 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "coverage==7.16.2",
+    "coverage==7.18.0",
     "ruff==0.17.6",
     "ty==0.0.114",
-    "pre-commit==4.6.2",
+    "pre-commit==4.7.0",
     "pygments==2.21.0",
-    "pyupgrade==3.21.2",
+    "pyupgrade==3.22.0",
     "pytest-cov==7.1.0",
-    "tox==4.65.0",
+    "tox==4.67.21",
     "types-setuptools==84.2.0.20261122",
     {include-group = "testing"},
 ]
