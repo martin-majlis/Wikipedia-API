@@ -47,7 +47,7 @@ dev = [
     "pyupgrade==3.22.0",
     "pytest-cov==7.1.0",
     "tox==4.67.21",
-    "types-setuptools==84.2.0.20261122",
+    "types-setuptools==84.2.0.20261204",
     {include-group = "testing"},
 ]
 doc = [
