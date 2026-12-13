@@ -1,85 +1,85 @@
 {
-"totalhits": 6123,
+"totalhits": 6121,
 "pages": [
 {
-"title": "TensorFlow Hub",
-"pageid": 81330704,
-"size": 5052,
-"wordcount": 409,
-"timestamp": "2026-11-29T00:29:58Z",
-"snippet": " 2018 (2018-03-06) Stable release 0.16.1 / January 30, 2024 Written in <span class=\"searchmatch\">Python</span> Operating system cross-platform Platform TensorFlow Type Machine learning"
+"title": "C standard library",
+"pageid": 324378,
+"size": 42161,
+"wordcount": 4027,
+"timestamp": "2026-11-25T00:35:03Z",
+"snippet": "library, sometimes referred to as libc, is the standard library for the C <span class=\"searchmatch\">programming</span> language specified in the ISO C standard. Starting from the original"
 },
 {
-"title": "Peter Murphy (musician)",
-"pageid": 6391602,
-"size": 84664,
-"wordcount": 10253,
-"timestamp": "2026-11-22T02:08:18Z",
-"snippet": "Secret Camera&quot; with Eddie Branch. One of the tracks called &quot;Socrates The <span class=\"searchmatch\">Python</span>&quot; was improvised. Rogers explained this improvisation: &quot;That was pretty much"
+"title": "Getopt",
+"pageid": 24881187,
+"size": 22631,
+"wordcount": 2475,
+"timestamp": "2026-07-29T23:39:20Z",
+"snippet": "<span class=\"searchmatch\">programming</span> language has two separate derivatives of getopt in its standard library: Getopt::Long and Getopt::Std. PHP: has a getopt function. <span class=\"searchmatch\">Python</span>"
 },
 {
-"title": "Multiple inheritance",
-"pageid": 19550,
-"size": 21414,
-"wordcount": 2491,
-"timestamp": "2026-07-09T20:32:23Z",
-"snippet": "Multiple inheritance is a feature of some object-oriented computer <span class=\"searchmatch\">programming</span> languages in which an object or class can inherit features from more than"
+"title": "Program analysis",
+"pageid": 161905,
+"size": 10411,
+"wordcount": 1324,
+"timestamp": "2026-10-07T17:05:31Z",
+"snippet": "is accepted by the type system. Type checking is used in <span class=\"searchmatch\">programming</span> to limit how <span class=\"searchmatch\">programming</span> objects are used and what can they do. This is done by the"
 },
 {
-"title": "Twitch Plays Pokémon",
-"pageid": 41975031,
-"size": 87568,
-"wordcount": 5886,
-"timestamp": "2026-12-03T22:02:56Z",
-"snippet": "colloquially known as the &quot;Streamer&quot;, consisting of an IRC bot written in <span class=\"searchmatch\">Python</span> and the Game Boy emulator VisualBoyAdvance. The script captures specific"
+"title": "Phantom (character)",
+"pageid": 28260564,
+"size": 71133,
+"wordcount": 8641,
+"timestamp": "2026-10-25T19:51:02Z",
+"snippet": "commander Skul, warmonger General Bababu, and international terrorist The <span class=\"searchmatch\">Python</span>. Antagonists in the Team Fantomen stories include larcenous art collector"
 },
 {
-"title": "User story",
-"pageid": 2656549,
-"size": 32410,
-"wordcount": 3200,
-"timestamp": "2026-12-03T20:55:29Z",
-"snippet": "published the first edition of the book Extreme <span class=\"searchmatch\">Programming</span> Explained, introducing Extreme <span class=\"searchmatch\">Programming</span> (XP), and the usage of user stories in the planning"
+"title": "ABC (programming language)",
+"pageid": 147585,
+"size": 6995,
+"wordcount": 649,
+"timestamp": "2025-12-06T09:50:27Z",
+"snippet": "5 December 2025. Hamilton, Naomi (2008-05-08). &quot;The A-Z of <span class=\"searchmatch\">Programming</span> Languages: <span class=\"searchmatch\">Python</span>&quot;. Computerworld. IDG Communications. Archived from the original"
 },
 {
-"title": "Comparison of parser generators",
-"pageid": 3959734,
-"size": 54567,
-"wordcount": 1185,
-"timestamp": "2026-11-09T03:11:49Z",
-"snippet": "&quot;The REX Parser Generator supports C, C++, Java, JavaScript, C#, Go, Haxe, <span class=\"searchmatch\">Python</span>, Scala, Typescript, XQuery, and XSLT&quot;. &quot;The SLK Parser Generator supports"
+"title": "Forwarding (object-oriented programming)",
+"pageid": 50037451,
+"size": 10270,
+"wordcount": 1233,
+"timestamp": "2026-11-09T22:45:56Z",
+"snippet": "In object-oriented <span class=\"searchmatch\">programming</span>, forwarding means that using a member of an object (either a property or a method) results in actually using the corresponding"
 },
 {
-"title": "De Wolfe Music",
-"pageid": 15164295,
-"size": 18746,
-"wordcount": 2072,
-"timestamp": "2026-06-12T05:23:42Z",
-"snippet": "library has been used in a number of well-known productions, including Monty <span class=\"searchmatch\">Python</span>, Emmanuelle, Dawn of the Dead, American Gangster, The Simpsons Movie, Death"
+"title": "ClanLib",
+"pageid": 1187667,
+"size": 3401,
+"wordcount": 208,
+"timestamp": "2026-11-28T17:49:26Z",
+"snippet": "<span class=\"searchmatch\">Programming</span>, published June 2007, dedicates a chapter to &quot;Learn how to use the ClanLib library to make 2D games&quot;. Also Game <span class=\"searchmatch\">Programming</span> with <span class=\"searchmatch\">Python</span>,"
 },
 {
-"title": "Television Centre, London",
-"pageid": 670465,
-"size": 62467,
-"wordcount": 6868,
-"timestamp": "2026-11-12T08:51:41Z",
-"snippet": "Britain&#039;s best known television programmes including Fawlty Towers, Monty <span class=\"searchmatch\">Python&#039;s</span> Flying Circus, Blue Peter, Absolutely Fabulous, the original Doctor Who"
+"title": "Operator-precedence parser",
+"pageid": 1301946,
+"size": 16323,
+"wordcount": 1793,
+"timestamp": "2026-10-04T04:53:40Z",
+"snippet": "Parsing Technique&quot; (2024) by William Rågstad Tutorial using <span class=\"searchmatch\">Python</span>: &quot;Simple Top-Down Parsing in <span class=\"searchmatch\">Python</span>&quot; (2008) by Fredrik Lundh Archived 2015-02-28 at the Wayback"
 },
 {
-"title": "Node.js",
-"pageid": 26415635,
-"size": 42164,
-"wordcount": 3875,
-"timestamp": "2026-11-28T20:34:27Z",
-"snippet": "development around a single <span class=\"searchmatch\">programming</span> language, as opposed to using different languages for the server- versus client-side <span class=\"searchmatch\">programming</span>. Node.js has an event-driven"
+"title": "SAP IQ",
+"pageid": 8057461,
+"size": 26595,
+"wordcount": 3225,
+"timestamp": "2026-11-28T19:06:47Z",
+"snippet": "there are database drivers for a variety of <span class=\"searchmatch\">programming</span> languages such as JAVA, C/C++m PHP, PERL, <span class=\"searchmatch\">Python</span>, Ruby, and ADO.Net. SAP IQ is an analytics engine"
 },
 {
-"title": "Jeepney",
-"pageid": 884965,
-"size": 44232,
-"wordcount": 4549,
-"timestamp": "2026-10-24T12:30:25Z",
-"snippet": "Cup, in particular the Manila host city logo, features a jeepney. Monty <span class=\"searchmatch\">Python</span> member Michael Palin drove a jeepney while in the Philippines for his 1997"
+"title": "Hollywood Bowl",
+"pageid": 237540,
+"size": 52150,
+"wordcount": 5592,
+"timestamp": "2026-12-04T16:37:22Z",
+"snippet": "the venue in 1972. 1980: The Monty <span class=\"searchmatch\">Python</span> comedy troupe performs. A filmed performance is released as Monty <span class=\"searchmatch\">Python</span> Live at the Hollywood Bowl. March 1989:"
 }
 ],
 "suggestion": "python programing"

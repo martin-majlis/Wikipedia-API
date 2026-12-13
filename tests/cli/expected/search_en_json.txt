@@ -1,12 +1,12 @@
 {
-"totalhits": 6123,
+"totalhits": 6121,
 "pages": [
 {
 "title": "Python (programming language)",
 "pageid": 23862,
-"size": 139371,
-"wordcount": 11037,
-"timestamp": "2026-12-07T18:46:33Z",
+"size": 139604,
+"wordcount": 11044,
+"timestamp": "2026-12-13T08:14:19Z",
 "snippet": " and garbage collection. <span class=\"searchmatch\">Python</span> supports multiple <span class=\"searchmatch\">programming</span> paradigms but with an emphasis on object-oriented <span class=\"searchmatch\">programming</span> and dynamic typing. Guido"
 },
 {
@@ -22,7 +22,7 @@
 "pageid": 21356332,
 "size": 59890,
 "wordcount": 4348,
-"timestamp": "2026-12-04T03:23:36Z",
+"timestamp": "2026-12-10T10:13:13Z",
 "snippet": "The <span class=\"searchmatch\">programming</span> language <span class=\"searchmatch\">Python</span> was conceived in the late 1980s, and its implementation was started in December 1989 by Guido van Rossum at CWI in the"
 },
 {
@@ -50,12 +50,12 @@
 "snippet": "Stackless <span class=\"searchmatch\">Python</span>, or Stackless, is a discontinued <span class=\"searchmatch\">Python</span> <span class=\"searchmatch\">programming</span> language interpreter. Its GitHub repository has been archived since February 2025"
 },
 {
-"title": "Zen of Python",
-"pageid": 46448252,
-"size": 11211,
-"wordcount": 1130,
-"timestamp": "2026-03-11T00:04:23Z",
-"snippet": "<span class=\"searchmatch\">Python</span> is a collection of 19 &quot;guiding principles&quot; for writing computer <span class=\"searchmatch\">programs</span> that influence the design of the <span class=\"searchmatch\">Python</span> <span class=\"searchmatch\">programming</span> language. <span class=\"searchmatch\">Python</span> code"
+"title": "Mod python",
+"pageid": 794677,
+"size": 3036,
+"wordcount": 310,
+"timestamp": "2021-03-30T04:22:06Z",
+"snippet": "mod_<span class=\"searchmatch\">python</span> is an Apache HTTP Server module that integrates the <span class=\"searchmatch\">Python</span> <span class=\"searchmatch\">programming</span> language with the server. It is intended to provide a <span class=\"searchmatch\">Python</span> language"
 },
 {
 "title": "Core Python Programming",
@@ -66,12 +66,12 @@
 "snippet": "Core <span class=\"searchmatch\">Python</span> <span class=\"searchmatch\">Programming</span> is a textbook on the <span class=\"searchmatch\">Python</span> <span class=\"searchmatch\">programming</span> language, written by Wesley J. Chun. The first edition of the book was released on December"
 },
 {
-"title": "Mod python",
-"pageid": 794677,
-"size": 3036,
-"wordcount": 310,
-"timestamp": "2021-03-30T04:22:06Z",
-"snippet": "mod_<span class=\"searchmatch\">python</span> is an Apache HTTP Server module that integrates the <span class=\"searchmatch\">Python</span> <span class=\"searchmatch\">programming</span> language with the server. It is intended to provide a <span class=\"searchmatch\">Python</span> language"
+"title": "Zen of Python",
+"pageid": 46448252,
+"size": 11211,
+"wordcount": 1130,
+"timestamp": "2026-03-11T00:04:23Z",
+"snippet": "<span class=\"searchmatch\">Python</span> is a collection of 19 &quot;guiding principles&quot; for writing computer <span class=\"searchmatch\">programs</span> that influence the design of the <span class=\"searchmatch\">Python</span> <span class=\"searchmatch\">programming</span> language. <span class=\"searchmatch\">Python</span> code"
 },
 {
 "title": "General-purpose programming language",
