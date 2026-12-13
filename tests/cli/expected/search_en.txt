@@ -1,4 +1,4 @@
-Total hits: 6123
+Total hits: 6121
 Suggestion: python programing
 
 Python (programming language)
@@ -7,7 +7,7 @@ History of Python
 Python syntax and semantics
 Mojo (programming language)
 Stackless Python
-Zen of Python
-Core Python Programming
 Mod python
+Core Python Programming
+Zen of Python
 General-purpose programming language

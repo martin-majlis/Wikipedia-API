@@ -194,6 +194,7 @@
 2009 in the United Kingdom
 2010 EU65
 2010 GB174
+2010 WD81
 2010 in science
 2010s in science and technology
 2011 HM102
@@ -242,6 +243,7 @@
 2015 in science
 2015 in spaceflight
 2016 in science
+2017 HT119
 2017 OF201
 2018 AG37
 2018 VG18
@@ -590,7 +592,6 @@ Draft:2025 EA16
 Draft:Hangorer Kanna
 Draft:List of arachnoids on Venus
 Draft:Minnie's Midnight Massacre (2026 horror film)
-Draft:SDSS J074521.78+734336.1
 Draft:The list of dwarf planet candidates
 Draft:William M. Grundy
 Dragonaut: The Resonance
@@ -674,6 +675,7 @@ File:Why, Vector 2022, why?.png
 First observation of gravitational waves
 Five-planet Nice model
 Flagstaff, Arizona
+Flutterfoot the Rabbit
 Flyby (spaceflight)
 Flywrench
 Focus (geometry)
@@ -904,7 +906,6 @@ KinetX
 Kirk (crater)
 Kirkwood gap
 Kitt Peak National Observatory
-Knickerbocker Club
 Ko Arimatsu
 Kozai mechanism
 Krafft Arnold Ehricke
@@ -1412,6 +1413,7 @@ Pluto Kuiper Express
 Pluto Planet Day
 Pluto debate
 Pluto in fiction
+Pluto is a planet
 Pluto mass
 Pluto planetary status controversy
 Pluto radius
@@ -1558,7 +1560,6 @@ Portal:Outer space/Selected article/30
 Portal:Outer space/Selected article/34
 Portal:Outer space/Selected article/39
 Portal:Outer space/Selected article/7
-Portal:Physics
 Portal:Physics/2012 Selected pictures
 Portal:Physics/News/Archive
 Portal:Physics/Selected images
@@ -1895,6 +1896,7 @@ Talk:Junko Tabei
 Talk:Jupiter/Archive 1
 Talk:Jupiter/Archive 5
 Talk:Kerberos (moon)
+Talk:Knickerbocker Club
 Talk:Kosovo/Archive 15
 Talk:Kuiper belt/Archive 1
 Talk:Kuiper belt/Archive 2
@@ -2361,6 +2363,7 @@ User talk:Plutonix/Experiments
 User talk:Pmanderson/Archive 9
 User talk:Poeticmuse
 User talk:Professor marginalia/talk renames
+User talk:Puppy1273/sandbox
 User talk:Purz12/Books/Pluto
 User talk:RM2DL
 User talk:RUGBY13
@@ -3899,7 +3902,6 @@ User:Ryanho0001
 User:S MD AMJAD/Books/solar system
 User:S-man/Userboxes
 User:SANTABABES
-User:SDZeroBot/AfD grid
 User:SDZeroBot/Featured articles
 User:SDZeroBot/Featured articles: maindate2
 User:SEJAMc
@@ -4118,7 +4120,6 @@ User:Tbhotch/W2
 User:Tcncv/Broken table sort articles
 User:Teak the Kiwi/About Me
 User:Teh Rote~enwiki
-User:Tehran/sandbox
 User:Telecineguy/sandbox
 User:Tenchi Muyo
 User:Teomat~enwiki
@@ -4511,6 +4512,7 @@ Wikipedia talk:WikiProject Languages/Archive 3
 Wikipedia talk:WikiProject Law/Archive 18
 Wikipedia talk:WikiProject Mathematics/Archive/2011/Sep
 Wikipedia talk:WikiProject Medicine/Archive 152
+Wikipedia talk:WikiProject Portals/Design/Archive 3
 Wikipedia talk:WikiProject Solar System/Archive 1
 Wikipedia talk:WikiProject Solar System/Archive 3
 Wikipedia talk:WikiProject Spaceflight/Timeline of spaceflight working group/Archive 1

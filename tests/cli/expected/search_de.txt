@@ -1,4 +1,4 @@
-Total hits: 936
+Total hits: 935
 
 Python (Programmiersprache)
 Python Software Foundation
@@ -7,6 +7,6 @@ IronPython
 Guido van Rossum
 Python
 Nuitka
-Eric (Software)
 Monty Python
 MicroPython
+Eric (Software)
