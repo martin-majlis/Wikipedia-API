@@ -1571,15 +1571,15 @@ wheels = [
 
 [[package]]
 name = "vcrpy"
-version = "8.5.0"
+version = "9.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyyaml" },
     { name = "wrapt" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/82/ec/69ad8ab945540ab11b507fd8ccdbfc9f30e1b4b71f8f42e670f84fb0492a/vcrpy-8.5.0.tar.gz", hash = "sha256:93b65a1512d92c3985a3b731c5a9a4bc1447103d76b896c7d031b3b105e312b9", size = 103228, upload-time = "2026-10-25T20:07:06.705Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1a/41/8dc8359ffee99a6e762bf4d55081944c354bfadff62c72b05d59c69c3e04/vcrpy-9.4.2.tar.gz", hash = "sha256:2ffc051adf50d9a83326c8d365c29929cd6788cef647326b55502b59276d443a", size = 123096, upload-time = "2026-11-02T20:24:46.692Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/66/cb/e4a5f56261ec2a86f1c26f61d5919486a6eafb583694a1639df9a373bfc7/vcrpy-8.5.0-py3-none-any.whl", hash = "sha256:cebe4bf4f30f89a8f27525e7b7eca6eeb3231fa8427bbd117540f645dbadf951", size = 48999, upload-time = "2026-10-25T20:07:04.919Z" },
+    { url = "https://files.pythonhosted.org/packages/1a/96/f52f4a4c664fc3f9680fc6590bbdaf032833a3e1cefaed33d2b3c8b8be0a/vcrpy-9.4.2-py3-none-any.whl", hash = "sha256:ae6644e018e0663d4afd7cb232e029b4557ffccac2473b9ad4717f135b010b75", size = 57930, upload-time = "2026-11-02T20:24:45.152Z" },
 ]
 
 [[package]]
@@ -1688,7 +1688,7 @@ dev = [
     { name = "tox", specifier = "==4.67.21" },
     { name = "ty", specifier = "==0.0.114" },
     { name = "types-setuptools", specifier = "==84.2.0.20261204" },
-    { name = "vcrpy", specifier = "==8.5.0" },
+    { name = "vcrpy", specifier = "==9.4.2" },
 ]
 doc = [{ name = "sphinx", marker = "python_full_version >= '3.12'", specifier = "==9.1.0" }]
 fuzz = [{ name = "atheris", marker = "python_full_version >= '3.12' and platform_machine == 'x86_64' and sys_platform == 'linux'", specifier = "==3.1.0" }]
@@ -1698,7 +1698,7 @@ testing = [
     { name = "pytest-asyncio", specifier = "==1.5.0" },
     { name = "pytest-recording", specifier = "==0.15.0" },
     { name = "respx", specifier = "==0.23.1" },
-    { name = "vcrpy", specifier = "==8.5.0" },
+    { name = "vcrpy", specifier = "==9.4.2" },
 ]
 
 [[package]]
