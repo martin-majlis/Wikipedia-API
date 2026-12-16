@@ -71,7 +71,7 @@ testing = [
     "pytest-asyncio==1.5.0",
     "pytest-recording==0.15.0",
     "respx==0.23.1",
-    "vcrpy==8.5.0",
+    "vcrpy==9.4.2",
 ]
 
 [project.urls]
