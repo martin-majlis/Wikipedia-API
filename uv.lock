@@ -72,11 +72,11 @@ wheels = [
 
 [[package]]
 name = "cachetools"
-version = "7.3.5"
+version = "8.0.5"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/75/54/cb16a0e0818c1de51cd52ebc496310028ffd857fdc9140687f8045c2b660/cachetools-7.3.5.tar.gz", hash = "sha256:9007c4cc5355af447bf43df8154c1ab4ba411db5372711c9294825fc8ddfa35a", size = 53456, upload-time = "2026-11-29T20:04:34.194Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/70/8f/a366660659cbbb76e9667021694495a74d4078074320cd6d757aeaa79fa2/cachetools-8.0.5.tar.gz", hash = "sha256:cc2dbc2ee6c37e275b479eb2d3600582ac084a2018c19d2365be32f039264300", size = 55050, upload-time = "2026-12-01T22:56:24.833Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/45/76/55adde99b844aca8c738d9b92a912cf4f12f82ca7bc98a471a6905108801/cachetools-7.3.5-py3-none-any.whl", hash = "sha256:a004ca6b06dd5580c14e5654bf62cf9ccd150d331d7e9fc049d4f2e5ed4ed1bf", size = 20546, upload-time = "2026-11-29T20:04:32.799Z" },
+    { url = "https://files.pythonhosted.org/packages/57/5b/ccd719f903d8b6afef153162b51d90fb39fd3fa839203f717b61b6bf1594/cachetools-8.0.5-py3-none-any.whl", hash = "sha256:bfde872a3964b249d4d8ff61a426010e44b2fa95c1984685831f84ceb678dca6", size = 19843, upload-time = "2026-12-01T22:56:23.294Z" },
 ]
 
 [[package]]
