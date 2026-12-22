@@ -353,7 +353,7 @@ April–June 2020 in science
 Apsis
 Arabic and Islamic names of Moon craters
 Arctic Planetary Science Institute
-Are There Men on the Moon?
+Are There Men in the Moon?
 Arecibo message
 Ariel (moon)
 Armin Otto Leuschner
@@ -592,6 +592,7 @@ Draft:2025 EA16
 Draft:Hangorer Kanna
 Draft:List of arachnoids on Venus
 Draft:Minnie's Midnight Massacre (2026 horror film)
+Draft:Persephone
 Draft:The list of dwarf planet candidates
 Draft:William M. Grundy
 Dragonaut: The Resonance
@@ -923,7 +924,6 @@ Lagrange point
 Laniakea Supercluster
 Las Cruces, New Mexico
 Late Heavy Bombardment
-Lego Rock Raiders
 Leif Erland Andersson
 Leuschner Observatory
 Lexx
@@ -1099,6 +1099,7 @@ List of unnumbered trans-Neptunian objects: 2020
 List of unnumbered trans-Neptunian objects: 2021
 List of unnumbered trans-Neptunian objects: 2022
 List of unnumbered trans-Neptunian objects: 2023
+List of unnumbered trans-Neptunian objects: 2024
 List of unnumbered trans-Neptunian objects: 2025
 List of unnumbered trans-Neptunian objects: 2026
 List of works influenced by the Cthulhu Mythos
@@ -2363,7 +2364,6 @@ User talk:Plutonix/Experiments
 User talk:Pmanderson/Archive 9
 User talk:Poeticmuse
 User talk:Professor marginalia/talk renames
-User talk:Puppy1273/sandbox
 User talk:Purz12/Books/Pluto
 User talk:RM2DL
 User talk:RUGBY13
@@ -2491,8 +2491,6 @@ User:Abesam
 User:Abhishek.d.urunkar/Books/SOLAR SYSTEM & BEYOND.
 User:Abluescarab
 User:Acs4b/Userboxen
-User:Acturary
-User:Acturary/mastercopy/userboxes
 User:Adam Taaluma
 User:AdamJaz
 User:Admiralalexmann/Books/Space
@@ -2673,6 +2671,7 @@ User:Bhree
 User:BigBrotherIsWatchingYou/Userboxes
 User:Billiot
 User:Bismuthdistrict
+User:Biteof57
 User:BitterMan/Blast pit
 User:Bizcayen
 User:Bka9/Books/A
@@ -2816,6 +2815,7 @@ User:ClumsyOwlet
 User:Cmglee/2011
 User:Cmglee/HTML
 User:Cmglee/drawing
+User:Cmjw AledJayU
 User:Coal On Toast
 User:Cobaltbluetony/userboxes
 User:Coffeeandcrumbs/Selected anniversaries/April 25
@@ -3109,7 +3109,6 @@ User:Goawayfast
 User:Gobaith
 User:GodRocks127
 User:Goddess Washu
-User:Goldendroplets
 User:Goldione
 User:Gordon Ecker
 User:Graeme Bartlett/DYK hooks
@@ -3353,7 +3352,6 @@ User:Justarandomgeek
 User:JustinTime55/sandbox/Spacecraft
 User:Justmeonhere
 User:Justmihir
-User:Juzekxx02/sandbox
 User:Jvbishop
 User:Jxtor
 User:K50 Dude/Userboxes
@@ -3565,8 +3563,6 @@ User:Meta Marx
 User:Metawade/sandbox
 User:Mgasparin/Userboxes (personal)
 User:Miaers
-User:Mibble92/sandbox/FAnoms.2007
-User:Mibble92/sandbox/WBFAN
 User:Michael Barera/reading schedule
 User:MichaelSchoenitzer/Books/Trans-Neptunian Objects
 User:Michaelk08
@@ -3904,6 +3900,7 @@ User:S-man/Userboxes
 User:SANTABABES
 User:SDZeroBot/Featured articles
 User:SDZeroBot/Featured articles: maindate2
+User:SDZeroBot/Pending AfC submissions
 User:SEJAMc
 User:SKTH
 User:SOF03EE/sandbox
@@ -4469,11 +4466,11 @@ Wikipedia talk:Naming conventions (common names)/Archive 3
 Wikipedia talk:Neutral point of view/Archive 52
 Wikipedia talk:No original research
 Wikipedia talk:No original research/Archive 51
+Wikipedia talk:On this day/August 20
+Wikipedia talk:On this day/January 5
+Wikipedia talk:On this day/March 19
 Wikipedia talk:Reference desk/Guidelines/Archive 2
 Wikipedia talk:Requests for arbitration/Highways 2/Proposed decision
-Wikipedia talk:Selected anniversaries/August 20
-Wikipedia talk:Selected anniversaries/January 5
-Wikipedia talk:Selected anniversaries/March 19
 Wikipedia talk:Special:MostRevisions
 Wikipedia talk:Spoiler warning/Guideline status2
 Wikipedia talk:Today's featured article/Archive 8
@@ -4512,7 +4509,6 @@ Wikipedia talk:WikiProject Languages/Archive 3
 Wikipedia talk:WikiProject Law/Archive 18
 Wikipedia talk:WikiProject Mathematics/Archive/2011/Sep
 Wikipedia talk:WikiProject Medicine/Archive 152
-Wikipedia talk:WikiProject Portals/Design/Archive 3
 Wikipedia talk:WikiProject Solar System/Archive 1
 Wikipedia talk:WikiProject Solar System/Archive 3
 Wikipedia talk:WikiProject Spaceflight/Timeline of spaceflight working group/Archive 1
@@ -4787,6 +4783,10 @@ Wikipedia:Naming conventions (astronomical objects)
 Wikipedia:Neutral point of view/Noticeboard/Archive 30
 Wikipedia:Non-free content review/Archive 15
 Wikipedia:Non-free content review/Archive 72
+Wikipedia:On this day/August 20
+Wikipedia:On this day/August 24
+Wikipedia:On this day/July 14
+Wikipedia:On this day/June 22
 Wikipedia:Peer review/Definition of planet/archive1
 Wikipedia:Peer review/Enceladus (moon)/archive1
 Wikipedia:Pending changes/Metrics/Anonymous edit quality
@@ -4935,10 +4935,6 @@ Wikipedia:Requests for adminship/OlEnglish
 Wikipedia:Requests for checkuser/Case/Nixer
 Wikipedia:Requests for comment/Deployment of Vector (2022)
 Wikipedia:Requests for page protection/Archive/2025/05
-Wikipedia:Selected anniversaries/August 20
-Wikipedia:Selected anniversaries/August 24
-Wikipedia:Selected anniversaries/July 14
-Wikipedia:Selected anniversaries/June 22
 Wikipedia:Teahouse/Questions/Archive 1297
 Wikipedia:Templates for deletion/Log/2007 April 9
 Wikipedia:Templates for deletion/Log/2008 September 16

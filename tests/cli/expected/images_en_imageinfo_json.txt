@@ -784,12 +784,12 @@
 "descriptionshorturl": "https://en.wikipedia.org/wiki/Special:Redirect/page/33285608",
 "width": 750,
 "height": 500,
-"size": 60255,
+"size": 155900,
 "mime": "image/svg+xml",
 "mediatype": "DRAWING",
-"sha1": "1e2483fe8aac2e0b9e4bcccb0eb112dba6477ec5",
-"timestamp": "2016-06-10T21:04:50Z",
-"user": "Topbanana"
+"sha1": "74282630c92cd0c990c0c32f09352a1ad927a342",
+"timestamp": "2026-12-21T18:14:47Z",
+"user": "Ahecht"
 },
 "File:Flag of Turkey.svg": {
 "title": "File:Flag of Turkey.svg",

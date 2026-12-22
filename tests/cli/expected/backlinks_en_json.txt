@@ -1774,8 +1774,8 @@
 "language": "en",
 "ns": 0
 },
-"Are There Men on the Moon?": {
-"title": "Are There Men on the Moon?",
+"Are There Men in the Moon?": {
+"title": "Are There Men in the Moon?",
 "language": "en",
 "ns": 0
 },
@@ -2966,6 +2966,11 @@
 },
 "Draft:Minnie's Midnight Massacre (2026 horror film)": {
 "title": "Draft:Minnie's Midnight Massacre (2026 horror film)",
+"language": "en",
+"ns": 118
+},
+"Draft:Persephone": {
+"title": "Draft:Persephone",
 "language": "en",
 "ns": 118
 },
@@ -4624,11 +4629,6 @@
 "language": "en",
 "ns": 0
 },
-"Lego Rock Raiders": {
-"title": "Lego Rock Raiders",
-"language": "en",
-"ns": 0
-},
 "Leif Erland Andersson": {
 "title": "Leif Erland Andersson",
 "language": "en",
@@ -5501,6 +5501,11 @@
 },
 "List of unnumbered trans-Neptunian objects: 2023": {
 "title": "List of unnumbered trans-Neptunian objects: 2023",
+"language": "en",
+"ns": 0
+},
+"List of unnumbered trans-Neptunian objects: 2024": {
+"title": "List of unnumbered trans-Neptunian objects: 2024",
 "language": "en",
 "ns": 0
 },
@@ -11824,11 +11829,6 @@
 "language": "en",
 "ns": 3
 },
-"User talk:Puppy1273/sandbox": {
-"title": "User talk:Puppy1273/sandbox",
-"language": "en",
-"ns": 3
-},
 "User talk:Purz12/Books/Pluto": {
 "title": "User talk:Purz12/Books/Pluto",
 "language": "en",
@@ -12461,16 +12461,6 @@
 },
 "User:Acs4b/Userboxen": {
 "title": "User:Acs4b/Userboxen",
-"language": "en",
-"ns": 2
-},
-"User:Acturary": {
-"title": "User:Acturary",
-"language": "en",
-"ns": 2
-},
-"User:Acturary/mastercopy/userboxes": {
-"title": "User:Acturary/mastercopy/userboxes",
 "language": "en",
 "ns": 2
 },
@@ -13374,6 +13364,11 @@
 "language": "en",
 "ns": 2
 },
+"User:Biteof57": {
+"title": "User:Biteof57",
+"language": "en",
+"ns": 2
+},
 "User:BitterMan/Blast pit": {
 "title": "User:BitterMan/Blast pit",
 "language": "en",
@@ -14086,6 +14081,11 @@
 },
 "User:Cmglee/drawing": {
 "title": "User:Cmglee/drawing",
+"language": "en",
+"ns": 2
+},
+"User:Cmjw AledJayU": {
+"title": "User:Cmjw AledJayU",
 "language": "en",
 "ns": 2
 },
@@ -15554,11 +15554,6 @@
 "language": "en",
 "ns": 2
 },
-"User:Goldendroplets": {
-"title": "User:Goldendroplets",
-"language": "en",
-"ns": 2
-},
 "User:Goldione": {
 "title": "User:Goldione",
 "language": "en",
@@ -16774,11 +16769,6 @@
 "language": "en",
 "ns": 2
 },
-"User:Juzekxx02/sandbox": {
-"title": "User:Juzekxx02/sandbox",
-"language": "en",
-"ns": 2
-},
 "User:Jvbishop": {
 "title": "User:Jvbishop",
 "language": "en",
@@ -17831,16 +17821,6 @@
 },
 "User:Miaers": {
 "title": "User:Miaers",
-"language": "en",
-"ns": 2
-},
-"User:Mibble92/sandbox/FAnoms.2007": {
-"title": "User:Mibble92/sandbox/FAnoms.2007",
-"language": "en",
-"ns": 2
-},
-"User:Mibble92/sandbox/WBFAN": {
-"title": "User:Mibble92/sandbox/WBFAN",
 "language": "en",
 "ns": 2
 },
@@ -19526,6 +19506,11 @@
 },
 "User:SDZeroBot/Featured articles: maindate2": {
 "title": "User:SDZeroBot/Featured articles: maindate2",
+"language": "en",
+"ns": 2
+},
+"User:SDZeroBot/Pending AfC submissions": {
+"title": "User:SDZeroBot/Pending AfC submissions",
 "language": "en",
 "ns": 2
 },
@@ -22354,6 +22339,21 @@
 "language": "en",
 "ns": 5
 },
+"Wikipedia talk:On this day/August 20": {
+"title": "Wikipedia talk:On this day/August 20",
+"language": "en",
+"ns": 5
+},
+"Wikipedia talk:On this day/January 5": {
+"title": "Wikipedia talk:On this day/January 5",
+"language": "en",
+"ns": 5
+},
+"Wikipedia talk:On this day/March 19": {
+"title": "Wikipedia talk:On this day/March 19",
+"language": "en",
+"ns": 5
+},
 "Wikipedia talk:Reference desk/Guidelines/Archive 2": {
 "title": "Wikipedia talk:Reference desk/Guidelines/Archive 2",
 "language": "en",
@@ -22361,21 +22361,6 @@
 },
 "Wikipedia talk:Requests for arbitration/Highways 2/Proposed decision": {
 "title": "Wikipedia talk:Requests for arbitration/Highways 2/Proposed decision",
-"language": "en",
-"ns": 5
-},
-"Wikipedia talk:Selected anniversaries/August 20": {
-"title": "Wikipedia talk:Selected anniversaries/August 20",
-"language": "en",
-"ns": 5
-},
-"Wikipedia talk:Selected anniversaries/January 5": {
-"title": "Wikipedia talk:Selected anniversaries/January 5",
-"language": "en",
-"ns": 5
-},
-"Wikipedia talk:Selected anniversaries/March 19": {
-"title": "Wikipedia talk:Selected anniversaries/March 19",
 "language": "en",
 "ns": 5
 },
@@ -22566,11 +22551,6 @@
 },
 "Wikipedia talk:WikiProject Medicine/Archive 152": {
 "title": "Wikipedia talk:WikiProject Medicine/Archive 152",
-"language": "en",
-"ns": 5
-},
-"Wikipedia talk:WikiProject Portals/Design/Archive 3": {
-"title": "Wikipedia talk:WikiProject Portals/Design/Archive 3",
 "language": "en",
 "ns": 5
 },
@@ -23944,6 +23924,26 @@
 "language": "en",
 "ns": 4
 },
+"Wikipedia:On this day/August 20": {
+"title": "Wikipedia:On this day/August 20",
+"language": "en",
+"ns": 4
+},
+"Wikipedia:On this day/August 24": {
+"title": "Wikipedia:On this day/August 24",
+"language": "en",
+"ns": 4
+},
+"Wikipedia:On this day/July 14": {
+"title": "Wikipedia:On this day/July 14",
+"language": "en",
+"ns": 4
+},
+"Wikipedia:On this day/June 22": {
+"title": "Wikipedia:On this day/June 22",
+"language": "en",
+"ns": 4
+},
 "Wikipedia:Peer review/Definition of planet/archive1": {
 "title": "Wikipedia:Peer review/Definition of planet/archive1",
 "language": "en",
@@ -24681,26 +24681,6 @@
 },
 "Wikipedia:Requests for page protection/Archive/2025/05": {
 "title": "Wikipedia:Requests for page protection/Archive/2025/05",
-"language": "en",
-"ns": 4
-},
-"Wikipedia:Selected anniversaries/August 20": {
-"title": "Wikipedia:Selected anniversaries/August 20",
-"language": "en",
-"ns": 4
-},
-"Wikipedia:Selected anniversaries/August 24": {
-"title": "Wikipedia:Selected anniversaries/August 24",
-"language": "en",
-"ns": 4
-},
-"Wikipedia:Selected anniversaries/July 14": {
-"title": "Wikipedia:Selected anniversaries/July 14",
-"language": "en",
-"ns": 4
-},
-"Wikipedia:Selected anniversaries/June 22": {
-"title": "Wikipedia:Selected anniversaries/June 22",
 "language": "en",
 "ns": 4
 },

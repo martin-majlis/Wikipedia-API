@@ -5,8 +5,8 @@ Python Software Foundation
 Anaconda (Python-Distribution)
 IronPython
 Guido van Rossum
-Python
 Nuitka
-Monty Python
-MicroPython
+Python
 Eric (Software)
+MicroPython
+Monty Python
