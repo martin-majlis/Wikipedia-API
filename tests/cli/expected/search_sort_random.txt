@@ -1,85 +1,85 @@
 {
-"totalhits": 6121,
+"totalhits": 6117,
 "pages": [
 {
-"title": "C standard library",
-"pageid": 324378,
-"size": 42161,
-"wordcount": 4027,
-"timestamp": "2026-11-25T00:35:03Z",
-"snippet": "library, sometimes referred to as libc, is the standard library for the C <span class=\"searchmatch\">programming</span> language specified in the ISO C standard. Starting from the original"
+"title": "Kerala",
+"pageid": 4349459,
+"size": 324228,
+"wordcount": 29139,
+"timestamp": "2026-12-20T22:28:25Z",
+"snippet": "are also found in the forests. Reptiles include the king cobra, viper, <span class=\"searchmatch\">python</span>, and mugger crocodile. Kerala&#039;s birds include the Malabar trogon, the great"
 },
 {
-"title": "Getopt",
-"pageid": 24881187,
-"size": 22631,
-"wordcount": 2475,
-"timestamp": "2026-07-29T23:39:20Z",
-"snippet": "<span class=\"searchmatch\">programming</span> language has two separate derivatives of getopt in its standard library: Getopt::Long and Getopt::Std. PHP: has a getopt function. <span class=\"searchmatch\">Python</span>"
+"title": "Jean-Loup Chrétien",
+"pageid": 30876459,
+"size": 12664,
+"wordcount": 1450,
+"timestamp": "2026-12-05T12:41:58Z",
+"snippet": "Gurbanov, <span class=\"searchmatch\">Programming</span> with <span class=\"searchmatch\">Python</span> in Minecraft, Moscow, Litres, 2020, 148 p. ISBN 978-5-532-99551-2 Jean-Loup Chrétien, Roman Gurbanov, <span class=\"searchmatch\">Python</span> from Scratch"
 },
 {
-"title": "Program analysis",
-"pageid": 161905,
-"size": 10411,
-"wordcount": 1324,
-"timestamp": "2026-10-07T17:05:31Z",
-"snippet": "is accepted by the type system. Type checking is used in <span class=\"searchmatch\">programming</span> to limit how <span class=\"searchmatch\">programming</span> objects are used and what can they do. This is done by the"
+"title": "Moscow Zoo",
+"pageid": 685838,
+"size": 12524,
+"wordcount": 1043,
+"timestamp": "2026-12-18T00:32:37Z",
+"snippet": "Yellow-bellied slider Green iguana Bearded dragon Royal <span class=\"searchmatch\">python</span> Indian <span class=\"searchmatch\">python</span> Reticulated <span class=\"searchmatch\">python</span> Corn snake Clownfish Palette surgeonfish Yellow tang Goldfish"
 },
 {
-"title": "Phantom (character)",
-"pageid": 28260564,
-"size": 71133,
-"wordcount": 8641,
-"timestamp": "2026-10-25T19:51:02Z",
-"snippet": "commander Skul, warmonger General Bababu, and international terrorist The <span class=\"searchmatch\">Python</span>. Antagonists in the Team Fantomen stories include larcenous art collector"
+"title": "Firearm",
+"pageid": 11966,
+"size": 150126,
+"wordcount": 17260,
+"timestamp": "2026-12-20T22:52:20Z",
+"snippet": "Single Action Army, Smith &amp; Wesson Model 10, Colt Official Police, Colt <span class=\"searchmatch\">Python</span>, New Nambu M60, and Mateba Autorevolver. Examples of derringers include"
 },
 {
-"title": "ABC (programming language)",
-"pageid": 147585,
-"size": 6995,
-"wordcount": 649,
-"timestamp": "2025-12-06T09:50:27Z",
-"snippet": "5 December 2025. Hamilton, Naomi (2008-05-08). &quot;The A-Z of <span class=\"searchmatch\">Programming</span> Languages: <span class=\"searchmatch\">Python</span>&quot;. Computerworld. IDG Communications. Archived from the original"
+"title": "SmartPLS",
+"pageid": 45002547,
+"size": 9683,
+"wordcount": 791,
+"timestamp": "2026-11-28T21:57:59Z",
+"snippet": "and covariance-based structural equation modeling). Since SmartPLS is <span class=\"searchmatch\">programmed</span> in Java, it can be executed and run on different computer operating systems"
 },
 {
-"title": "Forwarding (object-oriented programming)",
-"pageid": 50037451,
-"size": 10270,
-"wordcount": 1233,
-"timestamp": "2026-11-09T22:45:56Z",
-"snippet": "In object-oriented <span class=\"searchmatch\">programming</span>, forwarding means that using a member of an object (either a property or a method) results in actually using the corresponding"
+"title": "OpenCV",
+"pageid": 2056516,
+"size": 11832,
+"wordcount": 1016,
+"timestamp": "2026-11-28T18:08:23Z",
+"snippet": "the <span class=\"searchmatch\">programming</span> language C++, as is its primary interface. There are language bindings in <span class=\"searchmatch\">Python</span>, Java, and MATLAB/Octave. The application <span class=\"searchmatch\">programming</span> interface"
 },
 {
-"title": "ClanLib",
-"pageid": 1187667,
-"size": 3401,
-"wordcount": 208,
-"timestamp": "2026-11-28T17:49:26Z",
-"snippet": "<span class=\"searchmatch\">Programming</span>, published June 2007, dedicates a chapter to &quot;Learn how to use the ClanLib library to make 2D games&quot;. Also Game <span class=\"searchmatch\">Programming</span> with <span class=\"searchmatch\">Python</span>,"
+"title": "Worcester Polytechnic Institute",
+"pageid": 288123,
+"size": 40305,
+"wordcount": 3775,
+"timestamp": "2026-12-18T16:48:21Z",
+"snippet": "documentation used for <span class=\"searchmatch\">programming</span> and controlling robots in the FIRST Robotics Competition and FIRST Tech Challenge. It uses three <span class=\"searchmatch\">programming</span> languages, which"
 },
 {
-"title": "Operator-precedence parser",
-"pageid": 1301946,
-"size": 16323,
-"wordcount": 1793,
-"timestamp": "2026-10-04T04:53:40Z",
-"snippet": "Parsing Technique&quot; (2024) by William Rågstad Tutorial using <span class=\"searchmatch\">Python</span>: &quot;Simple Top-Down Parsing in <span class=\"searchmatch\">Python</span>&quot; (2008) by Fredrik Lundh Archived 2015-02-28 at the Wayback"
+"title": "GPlates",
+"pageid": 47243366,
+"size": 18329,
+"wordcount": 1837,
+"timestamp": "2026-11-28T22:05:34Z",
+"snippet": "on SourceForge. The GPlates <span class=\"searchmatch\">Python</span> library (pyGPlates) enables access to GPlates functionality via the <span class=\"searchmatch\">Python</span> <span class=\"searchmatch\">programming</span> language. It allows users to"
 },
 {
-"title": "SAP IQ",
-"pageid": 8057461,
-"size": 26595,
-"wordcount": 3225,
-"timestamp": "2026-11-28T19:06:47Z",
-"snippet": "there are database drivers for a variety of <span class=\"searchmatch\">programming</span> languages such as JAVA, C/C++m PHP, PERL, <span class=\"searchmatch\">Python</span>, Ruby, and ADO.Net. SAP IQ is an analytics engine"
+"title": "Wildlife of Cameroon",
+"pageid": 10946073,
+"size": 28576,
+"wordcount": 3273,
+"timestamp": "2026-05-23T03:30:02Z",
+"snippet": "antelope. Reptiles Prominent reptiles reported include the African rock <span class=\"searchmatch\">python</span> (<span class=\"searchmatch\">Python</span> sebae), the green bush viper (Atheris squamigera) and the African slender-snouted"
 },
 {
-"title": "Hollywood Bowl",
-"pageid": 237540,
-"size": 52150,
-"wordcount": 5592,
-"timestamp": "2026-12-04T16:37:22Z",
-"snippet": "the venue in 1972. 1980: The Monty <span class=\"searchmatch\">Python</span> comedy troupe performs. A filmed performance is released as Monty <span class=\"searchmatch\">Python</span> Live at the Hollywood Bowl. March 1989:"
+"title": "Let's Dance (Slovak TV series) season 2",
+"pageid": 82909134,
+"size": 26036,
+"wordcount": 647,
+"timestamp": "2026-05-25T11:25:25Z",
+"snippet": "Eliminated 35 (9,9,9,8) Slowfox &quot;Always Look on the Bright Side of Life&quot; — Monty <span class=\"searchmatch\">Python</span> Jozef &amp; Katarína 25 (7,6,6,6) Waltz &quot;Imagine&quot; — John Lennon Safe 21 (7,5"
 }
 ],
 "suggestion": "python programing"

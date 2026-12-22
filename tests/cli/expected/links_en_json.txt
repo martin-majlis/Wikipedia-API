@@ -519,8 +519,8 @@
 "language": "en",
 "ns": 0
 },
-"Atmospheric science": {
-"title": "Atmospheric science",
+"Atmospheric sciences": {
+"title": "Atmospheric sciences",
 "language": "en",
 "ns": 0
 },
