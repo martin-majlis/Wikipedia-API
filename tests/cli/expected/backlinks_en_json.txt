@@ -1559,6 +1559,11 @@
 "language": "en",
 "ns": 0
 },
+"99942 Apophis": {
+"title": "99942 Apophis",
+"language": "en",
+"ns": 0
+},
 "A Glastonbury Romance": {
 "title": "A Glastonbury Romance",
 "language": "en",
@@ -22551,6 +22556,11 @@
 },
 "Wikipedia talk:WikiProject Medicine/Archive 152": {
 "title": "Wikipedia talk:WikiProject Medicine/Archive 152",
+"language": "en",
+"ns": 5
+},
+"Wikipedia talk:WikiProject Portals/Design/Archive 3": {
+"title": "Wikipedia talk:WikiProject Portals/Design/Archive 3",
 "language": "en",
 "ns": 5
 },

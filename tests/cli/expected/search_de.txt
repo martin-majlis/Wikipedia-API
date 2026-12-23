@@ -3,10 +3,10 @@ Total hits: 935
 Python (Programmiersprache)
 Python Software Foundation
 Anaconda (Python-Distribution)
-IronPython
 Guido van Rossum
-Nuitka
 Python
-Eric (Software)
-MicroPython
+IronPython
 Monty Python
+MicroPython
+IDLE
+Eric (Software)
