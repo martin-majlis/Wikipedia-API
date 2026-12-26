@@ -2,84 +2,84 @@
 "totalhits": 6117,
 "pages": [
 {
-"title": "Largest differencing method",
-"pageid": 65877237,
-"size": 15634,
-"wordcount": 2128,
-"timestamp": "2026-09-15T16:27:25Z",
-"snippet": "algorithm is used to combine different testimonies about the same loan. <span class=\"searchmatch\">Python</span>: The prtpy library contains implementations of the Karmarkar-Karp algorithm"
+"title": "Disk Usage Analyzer",
+"pageid": 34099274,
+"size": 5670,
+"wordcount": 410,
+"timestamp": "2026-11-28T21:10:21Z",
+"snippet": "a new <span class=\"searchmatch\">program</span> called Usage was presented. &quot;Release 50.0&quot;. 13 March 2026. Retrieved 18 April 2026. Bunn, Tristan (26 April 2021). Learn <span class=\"searchmatch\">Python</span> Visually:"
 },
 {
-"title": "List of Curious George episodes",
-"pageid": 16922138,
-"size": 251320,
-"wordcount": 988,
-"timestamp": "2026-11-08T14:43:04Z",
-"snippet": "Debacle/Hundley&#039;s Truffle Trouble - New Hampshire PBS&quot;.{{cite web}}: CS1 maint: deprecated archival service (link) &quot;Schedule <span class=\"searchmatch\">Program</span> - WGTE Public Media&quot;."
+"title": "LGBTQ themes in Western animation",
+"pageid": 73196284,
+"size": 325745,
+"wordcount": 29849,
+"timestamp": "2026-12-25T03:57:12Z",
+"snippet": "30, 2021. Short, Dan (February 28, 2020). &quot;The Blazing Dragons of Monty <span class=\"searchmatch\">Python&#039;s</span> Terry Jones&quot;. Animated Views. Archived from the original on June 16, 2020"
 },
 {
-"title": "Matt Stone",
-"pageid": 365192,
-"size": 88488,
-"wordcount": 7778,
-"timestamp": "2026-12-22T16:10:05Z",
-"snippet": "Parker, and the pair bonded over anti-authoritarian ethos and love of Monty <span class=\"searchmatch\">Python</span>. They studied with the experimental filmmaker Stan Brakhage, whom they cast"
+"title": "Cyn.in",
+"pageid": 8384084,
+"size": 11729,
+"wordcount": 1132,
+"timestamp": "2026-11-28T19:08:52Z",
+"snippet": "built on top of Plone a content management system written in the <span class=\"searchmatch\">Python</span> <span class=\"searchmatch\">programming</span> language which is a layer above Zope. Cyn.in is developed by Cynapse"
 },
 {
-"title": "May Company California",
-"pageid": 6436620,
-"size": 106134,
-"wordcount": 10449,
-"timestamp": "2026-12-14T05:00:11Z",
-"snippet": "animals including a cassowary, a sun bear, an orangutan, a 28 ft (8.5 m)-long <span class=\"searchmatch\">python</span>, monkeys and iridescent birds. The store continued to expand until it took"
+"title": "Scannerless parsing",
+"pageid": 3235935,
+"size": 4402,
+"wordcount": 498,
+"timestamp": "2026-10-29T01:14:27Z",
+"snippet": "grammars feature of the general purpose <span class=\"searchmatch\">programming</span> language Raku. PyParsing is a scannerless parser written in pure <span class=\"searchmatch\">Python</span>. META II Has built in token parsers"
 },
 {
-"title": "Autologistic actor attribute models",
-"pageid": 63809732,
-"size": 8797,
-"wordcount": 1056,
-"timestamp": "2026-11-02T08:47:26Z",
-"snippet": "ALAAMs is available from https://github.com/johankoskinen/ALAAM. ALAAMEE is <span class=\"searchmatch\">Python</span> software for ALAAM parameter estimation, simulation, and goodness-of-fit"
+"title": "Fityk",
+"pageid": 4006412,
+"size": 3296,
+"wordcount": 279,
+"timestamp": "2026-11-28T18:36:04Z",
+"snippet": "as a command line <span class=\"searchmatch\">program</span> or with a graphical user interface. It is written in C++, using wxWidgets, and providing bindings for <span class=\"searchmatch\">Python</span> and other scripting"
 },
 {
-"title": "Bali",
-"pageid": 4147,
-"size": 139424,
-"wordcount": 13115,
-"timestamp": "2026-12-17T08:58:01Z",
-"snippet": "and black giant squirrel. Snakes include the king cobra and reticulated <span class=\"searchmatch\">python</span>. The water monitor can grow to at least 1.5 m (4.9 ft) in length and 50 kg"
+"title": "Multiple inheritance",
+"pageid": 19550,
+"size": 21414,
+"wordcount": 2491,
+"timestamp": "2026-07-09T20:32:23Z",
+"snippet": "Multiple inheritance is a feature of some object-oriented computer <span class=\"searchmatch\">programming</span> languages in which an object or class can inherit features from more than"
 },
 {
-"title": "Centripetal Catmull–Rom spline",
-"pageid": 40760845,
-"size": 14789,
-"wordcount": 1700,
-"timestamp": "2026-11-30T17:02:49Z",
-"snippet": "splines. The following is an implementation of the Catmull–Rom spline in <span class=\"searchmatch\">Python</span> that produces the plot shown beneath. import numpy import matplotlib.pyplot"
+"title": "Miles O'Keeffe",
+"pageid": 947337,
+"size": 4796,
+"wordcount": 495,
+"timestamp": "2026-07-29T01:47:40Z",
+"snippet": "Man (1987) Waxwork (1988) The Drifter (1988) Phantom Raiders (1988), as <span class=\"searchmatch\">Python</span> Dead On: Relentless II (1992) Zero Tolerance (1994) Millennium Day (1995)"
 },
 {
-"title": "Extromatica Network Monitor",
-"pageid": 26720177,
-"size": 5290,
-"wordcount": 535,
-"timestamp": "2026-11-28T20:36:04Z",
-"snippet": "supported by the operating system (Active Scripting). For example: Active <span class=\"searchmatch\">Python</span>, ActivePerl. Monitors a process on local or remote machines by its process"
+"title": "Tsetlin machine",
+"pageid": 57316019,
+"size": 31718,
+"wordcount": 2619,
+"timestamp": "2026-12-23T13:02:00Z",
+"snippet": "Tsetlin Machines for PyTorch. Tsetlin Machine in C, <span class=\"searchmatch\">Python</span>, multithreaded <span class=\"searchmatch\">Python</span>, CUDA, Julia (<span class=\"searchmatch\">programming</span> language) Convolutional Tsetlin Machine Weighted"
 },
 {
-"title": "Libxml2",
-"pageid": 3775452,
-"size": 7651,
-"wordcount": 561,
-"timestamp": "2026-11-28T18:33:36Z",
-"snippet": "XSLT-1.0 stylesheets. Written in the C <span class=\"searchmatch\">programming</span> language, libxml2 provides bindings to C++, Ch, XSH, C#, <span class=\"searchmatch\">Python</span>, Swift, Kylix/Delphi and other Pascals"
+"title": "Unevenly spaced time series",
+"pageid": 34321107,
+"size": 7366,
+"wordcount": 660,
+"timestamp": "2026-07-07T12:22:49Z",
+"snippet": "spectrum from such time series without any data alterations. Traces is a <span class=\"searchmatch\">Python</span> library for analysis of unevenly spaced time series in their unaltered form"
 },
 {
-"title": "Project Management Body of Knowledge",
-"pageid": 203637,
-"size": 15435,
-"wordcount": 1566,
-"timestamp": "2026-11-07T06:00:47Z",
-"snippet": "Electrical and electronics engineering Outlines Software development Computer <span class=\"searchmatch\">programming</span> <span class=\"searchmatch\">Programming</span> languages C C++ C# Java JavaScript Perl <span class=\"searchmatch\">Python</span> Rust v t e"
+"title": "Ovide and the Gang",
+"pageid": 3697361,
+"size": 16770,
+"wordcount": 759,
+"timestamp": "2026-11-27T10:28:10Z",
+"snippet": "18. Cy Sly (voiced by A.J. Henderson): A vain, scheming, megalomaniacal <span class=\"searchmatch\">python</span> who is the primary antagonist of the series, he is jealous of Ovide and"
 }
 ],
 "suggestion": "python programing"

@@ -593,7 +593,7 @@ Draft:2025 EA16
 Draft:Hangorer Kanna
 Draft:List of arachnoids on Venus
 Draft:Minnie's Midnight Massacre (2026 horror film)
-Draft:Persephone
+Draft:Persephone (spacecraft)
 Draft:The list of dwarf planet candidates
 Draft:William M. Grundy
 Dragonaut: The Resonance
@@ -1781,6 +1781,7 @@ Talk:1988–89 South-West Indian Ocean cyclone season
 Talk:1988–89 South-West Indian Ocean cyclone season/GA1
 Talk:2008 Jerusalem bulldozer attack
 Talk:2012/Archive 1
+Talk:2015
 Talk:2015/Archive 1
 Talk:2016 in science
 Talk:2060 Chiron
@@ -2707,7 +2708,6 @@ User:Bogbody03
 User:Bogdan u Gabriel
 User:Bolegash
 User:BonesBrigade/Userboxes
-User:BorisJohnson129/sandbox
 User:Botpo
 User:Bouncingnewsgreen
 User:Boyangcheng
@@ -2719,7 +2719,6 @@ User:Brainist/MeSH articles
 User:Brambleberry of RiverClan/The Odd Editor
 User:Brandonwamsley1
 User:Brandonwamsley1/sandbox
-User:BretonLim/sandbox
 User:Brianshapiro/Drafts/History of medicinal creosote
 User:Bubba73
 User:Bubbles02
@@ -2816,7 +2815,6 @@ User:ClumsyOwlet
 User:Cmglee/2011
 User:Cmglee/HTML
 User:Cmglee/drawing
-User:Cmjw AledJayU
 User:Coal On Toast
 User:Cobaltbluetony/userboxes
 User:Coffeeandcrumbs/Selected anniversaries/April 25
@@ -3694,7 +3692,6 @@ User:Onion1996
 User:Onore Baka Sama
 User:Oobleckman
 User:Orangepilled
-User:OrdinaryGiraffe/Books/Vital/L2/A
 User:Oren neu dag
 User:Oren0
 User:Orinoco-w
@@ -4583,6 +4580,7 @@ Wikipedia:Articles for deletion/Super Galaxy
 Wikipedia:Articles for deletion/Uranian
 Wikipedia:Articles for improvement
 Wikipedia:Articles for improvement/Accomplishments
+Wikipedia:Articles for improvement/Archives
 Wikipedia:Bilorv's Challenges
 Wikipedia:Bots/Requests for approval/OAbot
 Wikipedia:Categories for deletion/Log/2006 August 24

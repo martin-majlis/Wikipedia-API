@@ -8,6 +8,6 @@ Python syntax and semantics
 Core Python Programming
 Mojo (programming language)
 Zen of Python
-List of Python software
 Python
-Flask (web framework)
+List of Python software
+Guido van Rossum
