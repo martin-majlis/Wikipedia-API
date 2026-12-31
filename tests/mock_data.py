@@ -1777,6 +1777,24 @@ _CLI_MOCK_DATA: dict[str, Any] = {
             ],
         },
     },
+    "en:action=query&format=json&list=search&redirects=1&srinfo=totalhits&srlimit=10&srnamespace=0&srprop=size|wordcount&srqiprofile=engine_autoselect&srsearch=test&srsort=relevance&srwhat=text&": {
+        "batchcomplete": "",
+        "query": {
+            "searchinfo": {"totalhits": 13308},
+            "search": [
+                {"ns": 0, "title": "Test page", "pageid": 12345, "size": 5000, "wordcount": 250}
+            ],
+        },
+    },
+    "en:action=query&format=json&list=search&redirects=1&srinfo=totalhits|suggestion&srlimit=10&srnamespace=0&srprop=size|wordcount&srqiprofile=engine_autoselect&srsearch=test&srsort=relevance&srwhat=text&": {
+        "batchcomplete": "",
+        "query": {
+            "searchinfo": {"totalhits": 13308},
+            "search": [
+                {"ns": 0, "title": "Test page", "pageid": 12345, "size": 5000, "wordcount": 250}
+            ],
+        },
+    },
     "en:action=query&format=json&list=search&redirects=1&srinfo=totalhits&srprop=size|wordcount&srsearch=python&srlimit=3&srwhat=title&srsort=lasteditdesc&": {
         "batchcomplete": "",
         "query": {
