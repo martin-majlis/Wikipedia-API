@@ -85,6 +85,8 @@ exclude_patterns = [
     ".DS_Store",
     "venv",
     ".tox",
+    ".claude",
+    ".venv",
     ".mypy_cache",
 ]
 
