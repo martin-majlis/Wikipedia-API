@@ -104,7 +104,7 @@ TESTS=(
 
     # ── section command ──────────────────────────────────────────────────────
     "section_en|${UV_CMD} section Earth 'Crust' ${RETRY_PARAMS}"
-    "section_cs|${UV_CMD} section Země 'Vznik Země' --language cs ${RETRY_PARAMS}"
+    "section_cs|${UV_CMD} section Země 'Vznik planety' --language cs ${RETRY_PARAMS}"
 
     # ── links command ────────────────────────────────────────────────────────
     "links_en|${UV_CMD} links Earth ${RETRY_PARAMS}"
@@ -258,7 +258,7 @@ filter_tests() {
     # Filter tests by name (case-insensitive)
     for entry in "${TESTS[@]}"; do
         local name="${entry%%|*}"
-        if echo "$name" | grep -iq "$pattern"; then
+        if grep -iq "$pattern" <<<"$name"; then
             echo "$entry"
         fi
     done
