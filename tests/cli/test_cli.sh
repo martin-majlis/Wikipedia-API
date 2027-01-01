@@ -258,7 +258,7 @@ filter_tests() {
     # Filter tests by name (case-insensitive)
     for entry in "${TESTS[@]}"; do
         local name="${entry%%|*}"
-        if echo "$name" | grep -iq "$pattern"; then
+        if grep -iq "$pattern" <<<"$name"; then
             echo "$entry"
         fi
     done
