@@ -51,10 +51,10 @@ dev = [
     {include-group = "testing"},
 ]
 doc = [
-    "sphinx==9.1.0; python_version >= '3.12'",
+    "sphinx==9.2.0; python_version >= '3.13'",
 ]
 build = [
-    "docutils==0.22.4",
+    "docutils==0.23.1",
     "setuptools==84.2.1",
     "twine==7.0.0",
     "wheel==0.48.0",
@@ -84,7 +84,7 @@ wikipedia-api = "wikipediaapi.cli:main"
 
 # Tool-specific Python version requirements
 [tool.doc-build]
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 
 [tool.hatch.build]
 include = [
